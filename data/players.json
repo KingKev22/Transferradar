@@ -132,6 +132,10 @@
    "qid": "Q357984"
   }
  },
+ "de klassieker|ajax": {
+  "checked": "2026-11-29T16:05:32+00:00",
+  "player": null
+ },
  "de kuip|feyenoord": {
   "checked": "2026-11-24T22:17:37+00:00",
   "player": null
@@ -229,6 +233,21 @@
  "geelen|ajax": {
   "checked": "2026-11-25T17:19:09+00:00",
   "player": null
+ },
+ "gernot trauner": {
+  "checked": "2026-11-29T16:05:35+00:00",
+  "player": {
+   "name": "Gernot Trauner",
+   "photo": {
+    "artist": "Steindy (talk) 23:20, 4 September 2018 (UTC)",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:FC_Admira_Wacker_M%C3%B6dling_vs._LASK_Linz_2018-08-12_(060).jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/FC_Admira_Wacker_M%C3%B6dling_vs._LASK_Linz_2018-08-12_%28060%29.jpg/960px-FC_Admira_Wacker_M%C3%B6dling_vs._LASK_Linz_2018-08-12_%28060%29.jpg",
+    "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/FC_Admira_Wacker_M%C3%B6dling_vs._LASK_Linz_2018-08-12_%28060%29.jpg/500px-FC_Admira_Wacker_M%C3%B6dling_vs._LASK_Linz_2018-08-12_%28060%29.jpg"
+   },
+   "qid": "Q1514453"
+  }
  },
  "gertjan verbeek": {
   "checked": "2026-11-28T13:24:45+00:00",
