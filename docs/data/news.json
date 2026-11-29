@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T16:05:27Z",
+ "updated": "2026-11-29T17:08:17Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -107,6 +107,17 @@
   }
  ],
  "items": [
+  {
+   "id": "97e74a38f964",
+   "title": "Ajax-sterkhouder trekt boetekleed aan na De Klassieker: 'Ik was verrast dat...'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2164446/brandt-baalt-van-cruciale-fout-tegen-feyenoord.html",
+   "published": "2026-11-29T16:54:53Z",
+   "clubs": [
+    "ajax"
+   ],
+   "player": null
+  },
   {
    "id": "7bf992df10c5",
    "title": "Ajax-sterkhouder trekt harde conclusie na De Klassieker: 'We zakten door het ijs'",
