@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T17:08:17Z",
+ "updated": "2026-11-29T19:18:00Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -107,6 +107,17 @@
   }
  ],
  "items": [
+  {
+   "id": "5071eda015c7",
+   "title": "Kieft haalt uit na Feyenoord - Ajax: 'Die twee speelden ver onder niveau'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2164504/kieft-haalt-hard-uit-na-feyenoord-ajax.html",
+   "published": "2026-11-29T19:07:03Z",
+   "clubs": [
+    "ajax",
+    "feyenoord"
+   ]
+  },
   {
    "id": "97e74a38f964",
    "title": "Ajax-sterkhouder trekt boetekleed aan na De Klassieker: 'Ik was verrast dat...'",
