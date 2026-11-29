@@ -433,6 +433,21 @@
   "checked": "2026-11-22T11:58:39+00:00",
   "player": null
  },
+ "kwakman|az": {
+  "checked": "2026-11-29T23:05:42+00:00",
+  "player": {
+   "name": "Kees Kwakman",
+   "photo": {
+    "artist": "Rickazio",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Keeskwakman11.jpg",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Keeskwakman11.jpg",
+    "src_small": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Keeskwakman11.jpg"
+   },
+   "qid": "Q218048"
+  }
+ },
  "la liga|twente": {
   "checked": "2026-11-26T22:16:27+00:00",
   "player": null
@@ -669,6 +684,10 @@
  },
  "rvc|feyenoord": {
   "checked": "2026-11-27T17:25:41+00:00",
+  "player": null
+ },
+ "samenvatting|ado,utrecht": {
+  "checked": "2026-11-29T23:05:44+00:00",
   "player": null
  },
  "schaken|feyenoord": {

@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T22:07:30Z",
+ "updated": "2026-11-29T23:05:35Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -108,6 +108,28 @@
  ],
  "items": [
   {
+   "id": "906087dd55d7",
+   "title": "Kwakman ziet dé perfecte aanwinst voor AZ: 'Precies wat ze nodig hebben'",
+   "source": "VI",
+   "link": "https://www.vi.nl/nieuws/kwakman-ziet-de-perfecte-aanwinst-voor-az-precies-wat-ze-nodig-hebben",
+   "published": "2026-11-29T22:35:15Z",
+   "clubs": [
+    "az"
+   ],
+   "player": {
+    "name": "Kees Kwakman",
+    "qid": "Q218048",
+    "photo": {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Keeskwakman11.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Keeskwakman11.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Keeskwakman11.jpg",
+     "artist": "Rickazio",
+     "license": "CC BY-SA 3.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+   }
+  },
+  {
    "id": "3476a963143e",
    "title": "Perez haalt hard uit naar Feyenoord-schlemiel: 'Algehele niveau was rampzalig'",
    "source": "Voetbalprimeur",
@@ -127,6 +149,18 @@
    "clubs": [
     "ajax",
     "feyenoord"
+   ],
+   "player": null
+  },
+  {
+   "id": "7460b0680323",
+   "title": "Samenvatting: FC Utrecht trekt in doelpuntenfestijn tegen ADO aan langste eind",
+   "source": "VI",
+   "link": "https://www.vi.nl/video/samenvatting-fc-utrecht-trekt-in-doelpuntenfestijn-tegen-ado-aan-langste-eind",
+   "published": "2026-11-29T19:00:00Z",
+   "clubs": [
+    "utrecht",
+    "ado"
    ],
    "player": null
   },
