@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T07:40:15Z",
+ "updated": "2026-11-29T09:10:34Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -115,7 +115,8 @@
    "published": "2026-11-29T07:10:00Z",
    "clubs": [
     "ajax"
-   ]
+   ],
+   "player": null
   },
   {
    "id": "f5b6df22c7a1",
