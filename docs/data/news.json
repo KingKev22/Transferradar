@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T10:12:01Z",
+ "updated": "2026-11-29T12:05:44Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -107,6 +107,16 @@
   }
  ],
  "items": [
+  {
+   "id": "a15521b127d4",
+   "title": "Kraay snapt niets van Feyenoord-transfer: 'Heeft niemand dat tegen Rigaux gezegd?'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2164309/kraay-tipt-rigaux-en-feyenoord-zul-je-niet-naar-drommel-kijken.html",
+   "published": "2026-11-29T12:00:06Z",
+   "clubs": [
+    "feyenoord"
+   ]
+  },
   {
    "id": "328ce0db8413",
    "title": "Feyenoorders zijn niet jaloers op de aanwinsten van Ajax: 'Die man is oud'",
