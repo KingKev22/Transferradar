@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T19:18:00Z",
+ "updated": "2026-11-29T21:07:56Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -116,7 +116,8 @@
    "clubs": [
     "ajax",
     "feyenoord"
-   ]
+   ],
+   "player": null
   },
   {
    "id": "97e74a38f964",
