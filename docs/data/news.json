@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T12:05:44Z",
+ "updated": "2026-11-29T13:25:23Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -108,6 +108,29 @@
  ],
  "items": [
   {
+   "id": "9b9e3734cebb",
+   "title": "Perez haalt verschil tussen Feyenoord en Ajax aan: 'Brengen gelijk een dvd uit'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2164338/perez-als-feyenoord-van-ajax-wint-brengen-ze-gelijk-een-dvd-uit.html",
+   "published": "2026-11-29T12:49:16Z",
+   "clubs": [
+    "ajax",
+    "feyenoord"
+   ],
+   "player": null
+  },
+  {
+   "id": "f7c9e7f1e79b",
+   "title": "Ajax-aanvaller bevestigt gesprekken over transfer: 'Er is contact geweest'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2164323/dolberg-bevestigt-gesprekken-over-ajax-exit-en-midtjylland.html",
+   "published": "2026-11-29T12:27:51Z",
+   "clubs": [
+    "ajax"
+   ],
+   "player": null
+  },
+  {
    "id": "a15521b127d4",
    "title": "Kraay snapt niets van Feyenoord-transfer: 'Heeft niemand dat tegen Rigaux gezegd?'",
    "source": "Voetbalprimeur",
@@ -115,7 +138,8 @@
    "published": "2026-11-29T12:00:06Z",
    "clubs": [
     "feyenoord"
-   ]
+   ],
+   "player": null
   },
   {
    "id": "328ce0db8413",

@@ -70,6 +70,10 @@
   "checked": "2026-11-26T07:45:14+00:00",
   "player": null
  },
+ "brengen|ajax,feyenoord": {
+  "checked": "2026-11-29T13:25:29+00:00",
+  "player": null
+ },
  "bruggink|ajax": {
   "checked": "2026-11-22T17:03:51+00:00",
   "player": null
@@ -285,6 +289,10 @@
   "checked": "2026-11-26T22:16:25+00:00",
   "player": null
  },
+ "heeft|feyenoord": {
+  "checked": "2026-11-29T13:25:34+00:00",
+  "player": null
+ },
  "heel|feyenoord": {
   "checked": "2026-11-27T11:12:06+00:00",
   "player": null
@@ -388,6 +396,10 @@
  },
  "klassieker|ajax,feyenoord": {
   "checked": "2026-11-28T15:05:52+00:00",
+  "player": null
+ },
+ "kraay|feyenoord": {
+  "checked": "2026-11-29T13:25:31+00:00",
   "player": null
  },
  "kuip|feyenoord": {
@@ -527,6 +539,10 @@
    "qid": "Q20978395"
   }
  },
+ "perez|ajax,feyenoord": {
+  "checked": "2026-11-29T13:25:27+00:00",
+  "player": null
+ },
  "peter bosz": {
   "checked": "2026-11-28T08:24:15+00:00",
   "player": {
@@ -549,6 +565,10 @@
  },
  "resterend|ajax,az,feyenoord,psv,twente": {
   "checked": "2026-11-23T15:28:04+00:00",
+  "player": null
+ },
+ "rigaux|feyenoord": {
+  "checked": "2026-11-29T13:25:36+00:00",
   "player": null
  },
  "robin peter": {
