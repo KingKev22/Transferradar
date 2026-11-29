@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T21:07:56Z",
+ "updated": "2026-11-29T22:07:30Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -107,6 +107,17 @@
   }
  ],
  "items": [
+  {
+   "id": "3476a963143e",
+   "title": "Perez haalt hard uit naar Feyenoord-schlemiel: 'Algehele niveau was rampzalig'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2164574/perez-haalt-uit-naar-feyenoorder-ferri-als-een-amateur.html",
+   "published": "2026-11-29T22:06:00Z",
+   "clubs": [
+    "feyenoord"
+   ],
+   "player": null
+  },
   {
    "id": "5071eda015c7",
    "title": "Kieft haalt uit na Feyenoord - Ajax: 'Die twee speelden ver onder niveau'",

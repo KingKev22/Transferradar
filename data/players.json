@@ -11,6 +11,10 @@
   "checked": "2026-11-29T09:10:37+00:00",
   "player": null
  },
+ "algehele|feyenoord": {
+  "checked": "2026-11-29T22:07:36+00:00",
+  "player": null
+ },
  "als|twente": {
   "checked": "2026-11-19T01:36:49+00:00",
   "player": null
@@ -564,6 +568,10 @@
  },
  "perez|ajax,feyenoord": {
   "checked": "2026-11-29T13:25:27+00:00",
+  "player": null
+ },
+ "perez|feyenoord": {
+  "checked": "2026-11-29T22:07:34+00:00",
   "player": null
  },
  "peter bosz": {
