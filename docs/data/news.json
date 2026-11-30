@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T07:59:48Z",
+ "updated": "2026-11-30T09:45:57Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -107,6 +107,38 @@
   }
  ],
  "items": [
+  {
+   "id": "6f3c55fabc4f",
+   "title": "Kwakman dringt aan op AZ-transfer: 'Ik begrijp volledig waarom ze hem willen'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2164655/ik-snap-volledig-dat-az-thom-van-bergen-wil.html",
+   "published": "2026-11-30T08:59:12Z",
+   "clubs": [
+    "az"
+   ],
+   "player": {
+    "name": "Kees Kwakman",
+    "photo": {
+     "artist": "Rickazio",
+     "license": "CC BY-SA 3.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Keeskwakman11.jpg",
+     "src": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Keeskwakman11.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Keeskwakman11.jpg"
+    },
+    "qid": "Q218048"
+   }
+  },
+  {
+   "id": "d6406981ff45",
+   "title": "Schreuder dringt aan op winterse versterkingen bij NEC: 'Niet goed genoeg'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2164616/schreuder-dringt-aan-op-versterkingen-bij-nec.html",
+   "published": "2026-11-30T08:09:22Z",
+   "clubs": [
+    "nec"
+   ]
+  },
   {
    "id": "c1c3de663cfe",
    "title": "PSV wacht drukke transferwinter: 'Club denkt na over verkoop Pepi bij goed bod'",
