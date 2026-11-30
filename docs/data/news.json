@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T21:07:30Z",
+ "updated": "2026-11-30T22:24:46Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -107,6 +107,16 @@
   }
  ],
  "items": [
+  {
+   "id": "00782ba10485",
+   "title": "Gullit razend enthousiast over PSV-transfer: 'Echt een cadeautje als je hem haalt'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2165003/alderweireld-en-gullit-razend-enthousiast-over-psv-transfer-de-bruyne.html",
+   "published": "2026-11-30T21:54:22Z",
+   "clubs": [
+    "psv"
+   ]
+  },
   {
    "id": "397717e9f15d",
    "title": "Vraagtekens bij Ajax-transfer: 'Waarom haal je dan iemand met zoveel risico?'",
