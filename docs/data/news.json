@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T13:45:46Z",
+ "updated": "2026-11-30T15:28:18Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -107,6 +107,39 @@
   }
  ],
  "items": [
+  {
+   "id": "28a975f19dd5",
+   "title": "Broertjes Van der Kerkhof vrezen PSV-vertrek: 'Als iemand 60, 70 miljoen biedt...'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2164851/broertjes-van-der-kerkhof-prijzen-van-bommel-bij-psv.html",
+   "published": "2026-11-30T14:24:19Z",
+   "clubs": [
+    "psv"
+   ],
+   "player": null
+  },
+  {
+   "id": "daab458b006f",
+   "title": "'Ajax denkt aan viervoudig Argentijns international als opvolger Ter Stegen'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2164830/ajax-denkt-aan-argentijn-juan-musso-als-opvolger-van-ter-stegen.html",
+   "published": "2026-11-30T13:53:08Z",
+   "clubs": [
+    "ajax"
+   ],
+   "player": {
+    "name": "Marc-André ter Stegen",
+    "photo": {
+     "artist": "Government of Catalonia",
+     "license": "CC0",
+     "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+     "page": "https://commons.wikimedia.org/wiki/File:Marc-Andre_Ter_Stegen_ACCI_FCBARCELONA_Turisme_Catalunya_gira_pretemporada_CATPRESS.jpg",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Marc-Andre_Ter_Stegen_ACCI_FCBARCELONA_Turisme_Catalunya_gira_pretemporada_CATPRESS.jpg/960px-Marc-Andre_Ter_Stegen_ACCI_FCBARCELONA_Turisme_Catalunya_gira_pretemporada_CATPRESS.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Marc-Andre_Ter_Stegen_ACCI_FCBARCELONA_Turisme_Catalunya_gira_pretemporada_CATPRESS.jpg/500px-Marc-Andre_Ter_Stegen_ACCI_FCBARCELONA_Turisme_Catalunya_gira_pretemporada_CATPRESS.jpg"
+    },
+    "qid": "Q160472"
+   }
+  },
   {
    "id": "6f3c55fabc4f",
    "title": "Kwakman dringt aan op AZ-transfer: 'Ik begrijp volledig waarom ze hem willen'",
