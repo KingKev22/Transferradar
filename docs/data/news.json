@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T23:05:35Z",
+ "updated": "2026-11-30T07:59:48Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -107,6 +107,16 @@
   }
  ],
  "items": [
+  {
+   "id": "c1c3de663cfe",
+   "title": "PSV wacht drukke transferwinter: 'Club denkt na over verkoop Pepi bij goed bod'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2164631/pepi-is-niet-opgegeven-maar-psv-zal-nadenken-over-verkoop.html",
+   "published": "2026-11-30T07:54:32Z",
+   "clubs": [
+    "psv"
+   ]
+  },
   {
    "id": "906087dd55d7",
    "title": "Kwakman ziet dé perfecte aanwinst voor AZ: 'Precies wat ze nodig hebben'",
