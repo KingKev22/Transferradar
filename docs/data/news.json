@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T15:28:18Z",
+ "updated": "2026-11-30T19:29:19Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -107,6 +107,36 @@
   }
  ],
  "items": [
+  {
+   "id": "d0b88cc9331a",
+   "title": "De Telegraaf: PSV'er van 30 miljoen maakt deze winter geen transfer",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2164977/telegraaf-pepi-vertrekt-deze-winter-niet-naar-bayern.html",
+   "published": "2026-11-30T19:16:09Z",
+   "clubs": [
+    "psv"
+   ]
+  },
+  {
+   "id": "5fac49d79524",
+   "title": "'Feyenoord heeft bijzondere clausule opgenomen in contract van St. Juste'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2164962/jeremiah-st-juste-kan-contract-bij-feyenoord-automatisch-verlengen.html",
+   "published": "2026-11-30T18:28:00Z",
+   "clubs": [
+    "feyenoord"
+   ]
+  },
+  {
+   "id": "9dd6bf35fc8d",
+   "title": "Trauner hoopt op terugkeer bij Feyenoord in nieuwe rol: 'Dat zou geweldig zijn'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2164939/gernot-trauner-over-eventueel-trainerschap-en-terugkeer-bij-feyenoord.html",
+   "published": "2026-11-30T17:43:27Z",
+   "clubs": [
+    "feyenoord"
+   ]
+  },
   {
    "id": "28a975f19dd5",
    "title": "Broertjes Van der Kerkhof vrezen PSV-vertrek: 'Als iemand 60, 70 miljoen biedt...'",
