@@ -66,6 +66,21 @@
   "checked": "2026-11-26T07:45:17+00:00",
   "player": null
  },
+ "ayase ueda": {
+  "checked": "2026-12-01T19:08:40+00:00",
+  "player": {
+   "name": "Ayase Ueda",
+   "photo": {
+    "artist": "Carlo Bruil Fotografie",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Go_Ahead_Eagles_-_Feyenoord_-_53679351240_(Ayase_Ueda).jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Go_Ahead_Eagles_-_Feyenoord_-_53679351240_%28Ayase_Ueda%29.jpg/960px-Go_Ahead_Eagles_-_Feyenoord_-_53679351240_%28Ayase_Ueda%29.jpg",
+    "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Go_Ahead_Eagles_-_Feyenoord_-_53679351240_%28Ayase_Ueda%29.jpg/500px-Go_Ahead_Eagles_-_Feyenoord_-_53679351240_%28Ayase_Ueda%29.jpg"
+   },
+   "qid": "Q62085431"
+  }
+ },
  "bakker|ajax": {
   "checked": "2026-12-01T00:08:49+00:00",
   "player": null
@@ -193,6 +208,10 @@
  },
  "driessen|ajax": {
   "checked": "2026-11-24T04:22:04+00:00",
+  "player": null
+ },
+ "drie|feyenoord": {
+  "checked": "2026-12-01T19:08:42+00:00",
   "player": null
  },
  "duurste nederlandse": {
@@ -371,6 +390,10 @@
   "checked": "2026-11-27T11:12:20+00:00",
   "player": null
  },
+ "historisch|nec": {
+  "checked": "2026-12-01T19:08:37+00:00",
+  "player": null
+ },
  "hofstede|telstar": {
   "checked": "2026-11-19T21:09:33+00:00",
   "player": null
@@ -414,6 +437,14 @@
   "checked": "2026-11-23T15:28:15+00:00",
   "player": null
  },
+ "jordi cruijff": {
+  "checked": "2026-12-01T19:08:31+00:00",
+  "player": {
+   "name": "Jordi Cruijff",
+   "photo": null,
+   "qid": "Q294593"
+  }
+ },
  "jorthy mokio": {
   "checked": "2026-11-23T15:28:12+00:00",
   "player": {
@@ -431,6 +462,10 @@
  },
  "juste|feyenoord": {
   "checked": "2026-12-01T00:09:01+00:00",
+  "player": null
+ },
+ "kamp jordi cruijff": {
+  "checked": "2026-12-01T19:08:26+00:00",
   "player": null
  },
  "kans|nec,twente": {
@@ -563,6 +598,10 @@
  },
  "moet var": {
   "checked": "2026-11-22T11:58:42+00:00",
+  "player": null
+ },
+ "moet|ajax": {
+  "checked": "2026-12-01T19:08:28+00:00",
   "player": null
  },
  "mokio|ajax": {
@@ -850,6 +889,21 @@
  "toe|fortuna": {
   "checked": "2026-11-18T16:23:19+00:00",
   "player": null
+ },
+ "tolu arokodare": {
+  "checked": "2026-12-01T19:08:35+00:00",
+  "player": {
+   "name": "Tolu Arokodare",
+   "photo": {
+    "artist": "Mtjonenfa",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Tolu_Arokodare_2026.jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Tolu_Arokodare_2026.jpg/960px-Tolu_Arokodare_2026.jpg",
+    "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Tolu_Arokodare_2026.jpg/500px-Tolu_Arokodare_2026.jpg"
+   },
+   "qid": "Q98509530"
+  }
  },
  "tolu|ajax": {
   "checked": "2026-11-19T13:42:19+00:00",

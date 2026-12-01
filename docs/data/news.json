@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T17:08:36Z",
+ "updated": "2026-12-01T19:08:23Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -108,6 +108,17 @@
  ],
  "items": [
   {
+   "id": "c8a68a56bb0b",
+   "title": "Moet Ajax vrezen? Kamp Jordi Cruijff reageert op geruchten over Manchester United",
+   "source": "FCUpdate",
+   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/jordi-cruijff-reactie-geruchten-manchester-united",
+   "published": "2026-12-01T19:03:02Z",
+   "clubs": [
+    "ajax"
+   ],
+   "player": null
+  },
+  {
    "id": "4b311dcd6e70",
    "title": "Ajax heeft transferklus voor Jordi Cruijff: dit kost het om Tolu Arokodare te behouden",
    "source": "FCUpdate",
@@ -115,7 +126,19 @@
    "published": "2026-12-01T16:25:02Z",
    "clubs": [
     "ajax"
-   ]
+   ],
+   "player": {
+    "name": "Tolu Arokodare",
+    "qid": "Q98509530",
+    "photo": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Tolu_Arokodare_2026.jpg/960px-Tolu_Arokodare_2026.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Tolu_Arokodare_2026.jpg/500px-Tolu_Arokodare_2026.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Tolu_Arokodare_2026.jpg",
+     "artist": "Mtjonenfa",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+   }
   },
   {
    "id": "d7f10b721a07",
@@ -125,7 +148,8 @@
    "published": "2026-12-01T15:24:00Z",
    "clubs": [
     "nec"
-   ]
+   ],
+   "player": null
   },
   {
    "id": "0021900da35e",
@@ -135,7 +159,8 @@
    "published": "2026-12-01T15:14:00Z",
    "clubs": [
     "nec"
-   ]
+   ],
+   "player": null
   },
   {
    "id": "3bd6ac0e330e",
@@ -145,7 +170,12 @@
    "published": "2026-12-01T12:55:00Z",
    "clubs": [
     "ajax"
-   ]
+   ],
+   "player": {
+    "name": "Jordi Cruijff",
+    "qid": "Q294593",
+    "photo": null
+   }
   },
   {
    "id": "da7a39118f4c",
@@ -155,7 +185,19 @@
    "published": "2026-12-01T12:01:00Z",
    "clubs": [
     "feyenoord"
-   ]
+   ],
+   "player": {
+    "name": "Ayase Ueda",
+    "qid": "Q62085431",
+    "photo": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Go_Ahead_Eagles_-_Feyenoord_-_53679351240_%28Ayase_Ueda%29.jpg/960px-Go_Ahead_Eagles_-_Feyenoord_-_53679351240_%28Ayase_Ueda%29.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Go_Ahead_Eagles_-_Feyenoord_-_53679351240_%28Ayase_Ueda%29.jpg/500px-Go_Ahead_Eagles_-_Feyenoord_-_53679351240_%28Ayase_Ueda%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Go_Ahead_Eagles_-_Feyenoord_-_53679351240_(Ayase_Ueda).jpg",
+     "artist": "Carlo Bruil Fotografie",
+     "license": "CC BY 2.0",
+     "license_url": "https://creativecommons.org/licenses/by/2.0"
+    }
+   }
   },
   {
    "id": "61df778fe9ce",
@@ -176,7 +218,8 @@
    "published": "2026-12-01T11:30:00Z",
    "clubs": [
     "groningen"
-   ]
+   ],
+   "player": null
   },
   {
    "id": "eca72d45e32b",
@@ -186,7 +229,8 @@
    "published": "2026-12-01T11:00:00Z",
    "clubs": [
     "feyenoord"
-   ]
+   ],
+   "player": null
   },
   {
    "id": "e584206dcdcb",
