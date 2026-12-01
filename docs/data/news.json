@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T00:08:41Z",
+ "updated": "2026-12-01T02:19:47Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -192,7 +192,19 @@
    "published": "2026-11-30T17:43:27Z",
    "clubs": [
     "feyenoord"
-   ]
+   ],
+   "player": {
+    "name": "Gernot Trauner",
+    "photo": {
+     "artist": "Steindy (talk) 23:20, 4 September 2018 (UTC)",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:FC_Admira_Wacker_M%C3%B6dling_vs._LASK_Linz_2018-08-12_(060).jpg",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/FC_Admira_Wacker_M%C3%B6dling_vs._LASK_Linz_2018-08-12_%28060%29.jpg/960px-FC_Admira_Wacker_M%C3%B6dling_vs._LASK_Linz_2018-08-12_%28060%29.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/FC_Admira_Wacker_M%C3%B6dling_vs._LASK_Linz_2018-08-12_%28060%29.jpg/500px-FC_Admira_Wacker_M%C3%B6dling_vs._LASK_Linz_2018-08-12_%28060%29.jpg"
+    },
+    "qid": "Q1514453"
+   }
   },
   {
    "id": "28a975f19dd5",
