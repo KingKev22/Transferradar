@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T08:52:14Z",
+ "updated": "2026-12-01T11:33:17Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -107,6 +107,17 @@
   }
  ],
  "items": [
+  {
+   "id": "e584206dcdcb",
+   "title": "Witschge ziet ideale aanwinst voor Ajax: 'Kan hetzelfde als Zidane, dat meen ik'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2165057/witschge-vergelijkt-noa-lang-met-zinedine-zidane.html",
+   "published": "2026-12-01T09:00:37Z",
+   "clubs": [
+    "ajax"
+   ],
+   "player": null
+  },
   {
    "id": "51d1d5fe5e3f",
    "title": "Tegengeluid rondom Ajax-aanwinst: 'Ik heb hem gezien, hij is heel beperkt'",

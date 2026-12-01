@@ -437,6 +437,10 @@
   "checked": "2026-11-27T11:12:08+00:00",
   "player": null
  },
+ "kan|ajax": {
+  "checked": "2026-12-01T11:33:23+00:00",
+  "player": null
+ },
  "kan|feyenoord": {
   "checked": "2026-11-23T19:23:21+00:00",
   "player": null
@@ -927,12 +931,20 @@
   "checked": "2026-11-23T19:23:19+00:00",
   "player": null
  },
+ "witschge|ajax": {
+  "checked": "2026-12-01T11:33:21+00:00",
+  "player": null
+ },
  "witte|ajax": {
   "checked": "2026-11-25T09:36:09+00:00",
   "player": null
  },
  "youth league": {
   "checked": "2026-11-25T22:19:37+00:00",
+  "player": null
+ },
+ "zidane|ajax": {
+  "checked": "2026-12-01T11:33:26+00:00",
   "player": null
  },
  "ziedende|ajax": {
