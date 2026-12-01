@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T02:19:47Z",
+ "updated": "2026-12-01T08:52:14Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -108,6 +108,72 @@
  ],
  "items": [
   {
+   "id": "51d1d5fe5e3f",
+   "title": "Tegengeluid rondom Ajax-aanwinst: 'Ik heb hem gezien, hij is heel beperkt'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/videos/2164951/arokodare-gekraakt-na-klassieker-tussen-feyenoord-en-ajax.html",
+   "published": "2026-12-01T08:44:55Z",
+   "clubs": [
+    "ajax"
+   ],
+   "player": null
+  },
+  {
+   "id": "4df62d720f96",
+   "title": "Twente-talent tekent contract, Ten Hag verheugd: 'Mooi, voorbeeld voor anderen'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2165053/jip-meilink-tekent-contract-bij-fc-twente.html",
+   "published": "2026-12-01T08:42:00Z",
+   "clubs": [
+    "twente"
+   ],
+   "player": {
+    "name": "Erik ten Hag",
+    "qid": "Q2844569",
+    "photo": {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/f/fc/%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D1%82%D0%B0%D1%8F_%D1%82%D1%80%D0%B5%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B0_%C2%AB%D0%90%D1%8F%D0%BA%D1%81%D0%B0%C2%BB_%D0%BF%D0%B5%D1%80%D0%B5%D0%B4_%D0%BC%D0%B0%D1%82%D1%87%D0%B5%D0%BC_%D1%81_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB._27_%D0%B0%D0%B2%D0%B3%D1%83%D1%81%D1%82%D0%B0_2018_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_900304_%28Erik_ten_Hag%29.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/f/fc/%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D1%82%D0%B0%D1%8F_%D1%82%D1%80%D0%B5%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B0_%C2%AB%D0%90%D1%8F%D0%BA%D1%81%D0%B0%C2%BB_%D0%BF%D0%B5%D1%80%D0%B5%D0%B4_%D0%BC%D0%B0%D1%82%D1%87%D0%B5%D0%BC_%D1%81_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB._27_%D0%B0%D0%B2%D0%B3%D1%83%D1%81%D1%82%D0%B0_2018_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_900304_%28Erik_ten_Hag%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D1%82%D0%B0%D1%8F_%D1%82%D1%80%D0%B5%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B0_%C2%AB%D0%90%D1%8F%D0%BA%D1%81%D0%B0%C2%BB_%D0%BF%D0%B5%D1%80%D0%B5%D0%B4_%D0%BC%D0%B0%D1%82%D1%87%D0%B5%D0%BC_%D1%81_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB._27_%D0%B0%D0%B2%D0%B3%D1%83%D1%81%D1%82%D0%B0_2018_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_900304_(Erik_ten_Hag).jpg",
+     "artist": "Olga Shcherbytska",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+   }
+  },
+  {
+   "id": "0692a1808368",
+   "title": "'Feyenoord wil contract van een van de 'fysiek sterkste spelers' verlengen'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2165037/feyenoord-wil-contract-kraaijeveld-verlengen.html",
+   "published": "2026-12-01T07:14:55Z",
+   "clubs": [
+    "feyenoord"
+   ],
+   "player": null
+  },
+  {
+   "id": "36aa609720b9",
+   "title": "Stam geeft transferadvies aan Twente-parel Nijstad: 'Dan krijg je minder tijd...'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2165023/stam-geeft-transferadvies-aan-fc-twente-parel-nijstad.html",
+   "published": "2026-12-01T06:11:00Z",
+   "clubs": [
+    "twente"
+   ],
+   "player": {
+    "name": "Ruud Nijstad",
+    "photo": {
+     "artist": "BasFCT",
+     "license": "CC0",
+     "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+     "page": "https://commons.wikimedia.org/wiki/File:Ruud_Nijstad_2025.jpg",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Ruud_Nijstad_2025.jpg/960px-Ruud_Nijstad_2025.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Ruud_Nijstad_2025.jpg/500px-Ruud_Nijstad_2025.jpg"
+    },
+    "qid": "Q136294994"
+   }
+  },
+  {
    "id": "47ae776f98fb",
    "title": "Voormalig Ajax-coach Bakker moet weg bij vrouwenploeg AC Milan",
    "source": "NOS",
@@ -128,6 +194,21 @@
     "ajax"
    ],
    "player": null
+  },
+  {
+   "id": "4a304b5dd525",
+   "title": "Voormalig Ajax-trainer Suzanne Bakker weg bij AC Milan Vrouwen",
+   "source": "NU.nl",
+   "link": "https://www.nu.nl/voetbal/6418353/voormalig-ajax-trainer-suzanne-bakker-weg-bij-ac-milan-vrouwen.html",
+   "published": "2026-11-30T22:40:19Z",
+   "clubs": [
+    "ajax"
+   ],
+   "player": {
+    "name": "Suzanne Bakker",
+    "qid": "Q2328439",
+    "photo": null
+   }
   },
   {
    "id": "00782ba10485",
