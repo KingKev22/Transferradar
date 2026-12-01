@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T11:33:17Z",
+ "updated": "2026-12-01T14:29:43Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -107,6 +107,17 @@
   }
  ],
  "items": [
+  {
+   "id": "61df778fe9ce",
+   "title": "'Feyenoord moet opschieten: clubs uit vijf grootste competities tonen interesse'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2165164/feyenoord-verdediger-kraaijeveld-gelinkt-aan-buitenlandse-transfer.html",
+   "published": "2026-12-01T11:57:00Z",
+   "clubs": [
+    "feyenoord"
+   ],
+   "player": null
+  },
   {
    "id": "e584206dcdcb",
    "title": "Witschge ziet ideale aanwinst voor Ajax: 'Kan hetzelfde als Zidane, dat meen ik'",
