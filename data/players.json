@@ -62,6 +62,10 @@
   "checked": "2026-11-26T07:45:17+00:00",
   "player": null
  },
+ "bakker|ajax": {
+  "checked": "2026-12-01T00:08:49+00:00",
+  "player": null
+ },
  "bayern|psv": {
   "checked": "2026-11-25T11:17:36+00:00",
   "player": null
@@ -150,6 +154,10 @@
  },
  "de kuip|feyenoord": {
   "checked": "2026-11-24T22:17:37+00:00",
+  "player": null
+ },
+ "de telegraaf|psv": {
+  "checked": "2026-12-01T00:08:58+00:00",
   "player": null
  },
  "dick lukkien": {
@@ -288,6 +296,21 @@
   "checked": "2026-11-25T11:17:40+00:00",
   "player": null
  },
+ "gullit|psv": {
+  "checked": "2026-12-01T00:08:53+00:00",
+  "player": {
+   "name": "Ruud Gullit",
+   "photo": {
+    "artist": "Barcex",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:25th_Laureus_World_Sports_Awards_-_Ruud_Gullit_-_240422_131911_(cropped).jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/25th_Laureus_World_Sports_Awards_-_Ruud_Gullit_-_240422_131911_%28cropped%29.jpg/960px-25th_Laureus_World_Sports_Awards_-_Ruud_Gullit_-_240422_131911_%28cropped%29.jpg",
+    "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/25th_Laureus_World_Sports_Awards_-_Ruud_Gullit_-_240422_131911_%28cropped%29.jpg/500px-25th_Laureus_World_Sports_Awards_-_Ruud_Gullit_-_240422_131911_%28cropped%29.jpg"
+   },
+   "qid": "Q173972"
+  }
+ },
  "guth|fortuna": {
   "checked": "2026-11-19T21:09:55+00:00",
   "player": null
@@ -397,6 +420,10 @@
    },
    "qid": "Q125130980"
   }
+ },
+ "juste|feyenoord": {
+  "checked": "2026-12-01T00:09:01+00:00",
+  "player": null
  },
  "kans|nec,twente": {
   "checked": "2026-11-27T11:12:08+00:00",
@@ -841,8 +868,16 @@
   "checked": "2026-11-28T15:05:49+00:00",
   "player": null
  },
+ "voormalig|ajax": {
+  "checked": "2026-12-01T00:08:47+00:00",
+  "player": null
+ },
  "voormalig|az,feyenoord": {
   "checked": "2026-11-23T15:27:55+00:00",
+  "player": null
+ },
+ "vraagtekens|ajax": {
+  "checked": "2026-12-01T00:08:56+00:00",
   "player": null
  },
  "wellicht|ajax,feyenoord": {
