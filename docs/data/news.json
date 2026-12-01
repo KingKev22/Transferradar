@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T14:29:43Z",
+ "updated": "2026-12-01T17:08:36Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -108,6 +108,56 @@
  ],
  "items": [
   {
+   "id": "4b311dcd6e70",
+   "title": "Ajax heeft transferklus voor Jordi Cruijff: dit kost het om Tolu Arokodare te behouden",
+   "source": "FCUpdate",
+   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/tolu-arokodare-ajax-transfer-behouden",
+   "published": "2026-12-01T16:25:02Z",
+   "clubs": [
+    "ajax"
+   ]
+  },
+  {
+   "id": "d7f10b721a07",
+   "title": "NEC presenteert miljoenenwinst na 'beste seizoen ooit'",
+   "source": "VI",
+   "link": "https://www.vi.nl/nieuws/nec-presenteert-miljoenenwinst-na-beste-seizoen-ooit",
+   "published": "2026-12-01T15:24:00Z",
+   "clubs": [
+    "nec"
+   ]
+  },
+  {
+   "id": "0021900da35e",
+   "title": "NEC presenteert jaarverslag: 'Historisch seizoen op én naast het veld'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2165249/nec-presenteert-historisch-jaarverslag-van-seizoen-2025-2026.html",
+   "published": "2026-12-01T15:14:00Z",
+   "clubs": [
+    "nec"
+   ]
+  },
+  {
+   "id": "3bd6ac0e330e",
+   "title": "Jordi Cruijff wordt plotseling gelinkt aan spoedig vertrek bij Ajax",
+   "source": "FCUpdate",
+   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/jordi-cruijff-wordt-plotseling-gelinkt-aan-spoedig-vertrek-bij-ajax",
+   "published": "2026-12-01T12:55:00Z",
+   "clubs": [
+    "ajax"
+   ]
+  },
+  {
+   "id": "da7a39118f4c",
+   "title": "Ayase Ueda spreekt zich heel eerlijk uit over terugkeer naar Feyenoord",
+   "source": "FCUpdate",
+   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/ayase-ueda-sluit-terugkeer-feyenoord",
+   "published": "2026-12-01T12:01:00Z",
+   "clubs": [
+    "feyenoord"
+   ]
+  },
+  {
    "id": "61df778fe9ce",
    "title": "'Feyenoord moet opschieten: clubs uit vijf grootste competities tonen interesse'",
    "source": "Voetbalprimeur",
@@ -117,6 +167,26 @@
     "feyenoord"
    ],
    "player": null
+  },
+  {
+   "id": "2ee0082af968",
+   "title": "'FC Groningen-vertrek aanstaande: ervaren kracht heeft laatste wedstrijd mogelijk al gespeeld'",
+   "source": "FCUpdate",
+   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/fc-groningen-vertrek-aanstaande-marco-rente-heeft-laatste-wedstrijd-mogelijk-al-gespeeld",
+   "published": "2026-12-01T11:30:00Z",
+   "clubs": [
+    "groningen"
+   ]
+  },
+  {
+   "id": "eca72d45e32b",
+   "title": "Drie maanden na vertrek bij Feyenoord stopt talent per direct met voetballen",
+   "source": "FCUpdate",
+   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/sam-ringeling-20-zet-kort-na-transfer-naar-de-graafschap-punt-achter-carriere",
+   "published": "2026-12-01T11:00:00Z",
+   "clubs": [
+    "feyenoord"
+   ]
   },
   {
    "id": "e584206dcdcb",
