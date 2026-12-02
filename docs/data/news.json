@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T19:08:23Z",
+ "updated": "2026-12-02T08:54:04Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -107,6 +107,16 @@
   }
  ],
  "items": [
+  {
+   "id": "d08ed1d89b3e",
+   "title": "'Nieuwe transfer lonkt voor Van Brederode, die eerder nog in beeld was bij Ajax'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2165373/panathinaikos-aast-op-myron-van-brederode-van-kv-mechelen.html",
+   "published": "2026-12-02T07:57:00Z",
+   "clubs": [
+    "ajax"
+   ]
+  },
   {
    "id": "c8a68a56bb0b",
    "title": "Moet Ajax vrezen? Kamp Jordi Cruijff reageert op geruchten over Manchester United",
