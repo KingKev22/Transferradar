@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T11:35:00Z",
+ "updated": "2026-12-02T14:38:54Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -107,6 +107,28 @@
   }
  ],
  "items": [
+  {
+   "id": "c990dbf28b43",
+   "title": "'Probleem voor Barcelona biedt mogelijkheden voor Ajax in zaak Ter Stegen'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2165574/barcelona-wil-peperdure-ter-stegen-in-zomer-slijten.html",
+   "published": "2026-12-02T14:27:33Z",
+   "clubs": [
+    "ajax"
+   ],
+   "player": {
+    "name": "Marc-André ter Stegen",
+    "photo": {
+     "artist": "Government of Catalonia",
+     "license": "CC0",
+     "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+     "page": "https://commons.wikimedia.org/wiki/File:Marc-Andre_Ter_Stegen_ACCI_FCBARCELONA_Turisme_Catalunya_gira_pretemporada_CATPRESS.jpg",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Marc-Andre_Ter_Stegen_ACCI_FCBARCELONA_Turisme_Catalunya_gira_pretemporada_CATPRESS.jpg/960px-Marc-Andre_Ter_Stegen_ACCI_FCBARCELONA_Turisme_Catalunya_gira_pretemporada_CATPRESS.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Marc-Andre_Ter_Stegen_ACCI_FCBARCELONA_Turisme_Catalunya_gira_pretemporada_CATPRESS.jpg/500px-Marc-Andre_Ter_Stegen_ACCI_FCBARCELONA_Turisme_Catalunya_gira_pretemporada_CATPRESS.jpg"
+    },
+    "qid": "Q160472"
+   }
+  },
   {
    "id": "cdbe89947dc8",
    "title": "Kodai Sano doet eerlijke onthulling over transfer en overstap naar PSV: 'Dacht dat...'",
