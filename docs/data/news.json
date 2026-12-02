@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T20:22:49Z",
+ "updated": "2026-12-02T23:07:54Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -107,6 +107,26 @@
   }
  ],
  "items": [
+  {
+   "id": "8f8d462ecae7",
+   "title": "Hard oordeel van trainer over 'negeerde' Ajax-huurling: 'Zijn kansen niet gepakt'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2165748/kopenhagen-trainer-kritisch-op-ajax-huurling-carrizo.html",
+   "published": "2026-12-02T23:05:00Z",
+   "clubs": [
+    "ajax"
+   ]
+  },
+  {
+   "id": "1c301a8a2e4f",
+   "title": "PSV-target De Bruyne krijgt steun: 'Zij hebben geen manieren, sorry hoor'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2165595/silvio-proto-verdedigt-kevin-de-bruyne-en-hekelt-napoli-fans.html",
+   "published": "2026-12-02T22:00:00Z",
+   "clubs": [
+    "psv"
+   ]
+  },
   {
    "id": "f56e6f4a1638",
    "title": "Kritiek op Feyenoord-transfers: 'Die 15 miljoen hadden ze anders kunnen besteden'",
