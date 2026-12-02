@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T08:54:04Z",
+ "updated": "2026-12-02T11:35:00Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -108,6 +108,39 @@
  ],
  "items": [
   {
+   "id": "cdbe89947dc8",
+   "title": "Kodai Sano doet eerlijke onthulling over transfer en overstap naar PSV: 'Dacht dat...'",
+   "source": "FCUpdate",
+   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/kodai-sano-terugblik-transfer-psv",
+   "published": "2026-12-02T10:59:02Z",
+   "clubs": [
+    "psv"
+   ],
+   "player": {
+    "name": "Kodai Sano",
+    "qid": "Q110969381",
+    "photo": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Kodai_Sano.JPG/960px-Kodai_Sano.JPG",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Kodai_Sano.JPG/500px-Kodai_Sano.JPG",
+     "page": "https://commons.wikimedia.org/wiki/File:Kodai_Sano.JPG",
+     "artist": "Hans Reefman",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+   }
+  },
+  {
+   "id": "c153b7451f55",
+   "title": "PSV-aanwinst verrast: 'Ik dacht dat het moeilijker zou zijn om me aan te passen'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2165455/psv-middenvelder-sano-heeft-bernardo-silva-als-voorbeeld.html",
+   "published": "2026-12-02T09:46:16Z",
+   "clubs": [
+    "psv"
+   ],
+   "player": null
+  },
+  {
    "id": "d08ed1d89b3e",
    "title": "'Nieuwe transfer lonkt voor Van Brederode, die eerder nog in beeld was bij Ajax'",
    "source": "Voetbalprimeur",
@@ -115,7 +148,8 @@
    "published": "2026-12-02T07:57:00Z",
    "clubs": [
     "ajax"
-   ]
+   ],
+   "player": null
   },
   {
    "id": "c8a68a56bb0b",

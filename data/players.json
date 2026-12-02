@@ -507,6 +507,21 @@
   "checked": "2026-11-28T15:05:52+00:00",
   "player": null
  },
+ "kodai sano": {
+  "checked": "2026-12-02T11:35:06+00:00",
+  "player": {
+   "name": "Kodai Sano",
+   "photo": {
+    "artist": "Hans Reefman",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Kodai_Sano.JPG",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Kodai_Sano.JPG/960px-Kodai_Sano.JPG",
+    "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Kodai_Sano.JPG/500px-Kodai_Sano.JPG"
+   },
+   "qid": "Q110969381"
+  }
+ },
  "kraay|feyenoord": {
   "checked": "2026-11-29T13:25:31+00:00",
   "player": null
@@ -931,6 +946,10 @@
  },
  "van bommel|psv": {
   "checked": "2026-11-18T03:10:40+00:00",
+  "player": null
+ },
+ "van brederode|ajax": {
+  "checked": "2026-12-02T11:35:09+00:00",
   "player": null
  },
  "van bronkchorst|excelsior": {
