@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T17:19:41Z",
+ "updated": "2026-12-02T20:22:49Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -107,6 +107,26 @@
   }
  ],
  "items": [
+  {
+   "id": "f56e6f4a1638",
+   "title": "Kritiek op Feyenoord-transfers: 'Die 15 miljoen hadden ze anders kunnen besteden'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2165669/kritiek-op-transferbeleid-feyenoord-ernst-eigenlijk-al-mislukt.html",
+   "published": "2026-12-02T19:26:14Z",
+   "clubs": [
+    "feyenoord"
+   ]
+  },
+  {
+   "id": "3b11ab87c099",
+   "title": "'Voor deze Ajax-spelers lonkt een basisplaats tegen FC Den Bosch'",
+   "source": "FCUpdate",
+   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/ajax-fc-den-bosch-opstelling-rotatie",
+   "published": "2026-12-02T19:00:00Z",
+   "clubs": [
+    "ajax"
+   ]
+  },
   {
    "id": "74b5e84b5164",
    "title": "Oud-Cambuur-spits heeft geen spijt van Heerenveen-transfer: 'Het is mijn werk'",
