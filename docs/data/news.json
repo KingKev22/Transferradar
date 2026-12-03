@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T18:18:01Z",
+ "updated": "2026-12-03T21:18:43Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -107,6 +107,28 @@
   }
  ],
  "items": [
+  {
+   "id": "85ceb74c0081",
+   "title": "FC Utrecht heeft smaak te pakken na vertrek Correia en klopt FC Emmen in beker",
+   "source": "NU.nl",
+   "link": "https://www.nu.nl/voetbal/6418699/fc-utrecht-heeft-smaak-te-pakken-na-vertrek-correia-en-klopt-fc-emmen-in-beker.html",
+   "published": "2026-12-03T19:51:38Z",
+   "clubs": [
+    "utrecht"
+   ],
+   "player": {
+    "name": "Anthony Correia",
+    "photo": {
+     "artist": "Michael Tjon En Fa",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Anthony_Correia.jpg",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Anthony_Correia.jpg/960px-Anthony_Correia.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Anthony_Correia.jpg/500px-Anthony_Correia.jpg"
+    },
+    "qid": "Q2106776"
+   }
+  },
   {
    "id": "12e4503ff5dd",
    "title": "TransferTalk | Excelsior heeft nieuwe rechtsback binnen, Litouwen heeft nieuwe bondscoach",
