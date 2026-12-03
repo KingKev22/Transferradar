@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T10:02:29Z",
+ "updated": "2026-12-03T12:38:22Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -107,6 +107,16 @@
   }
  ],
  "items": [
+  {
+   "id": "a4baa96344e5",
+   "title": "Tengstedt kent na vertrek bij Feyenoord historische start in Frankrijk",
+   "source": "VI",
+   "link": "https://www.vi.nl/nieuws/tengstedt-bloeit-na-feyenoord-vertrek-op-aan-de-zijde-van-jorgensen",
+   "published": "2026-12-03T10:58:47Z",
+   "clubs": [
+    "feyenoord"
+   ]
+  },
   {
    "id": "5eb74b7f9eb3",
    "title": "'Cruijff wil contracten van nog drie talenten uit Ajax-jeugd verlengen'",
