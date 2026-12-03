@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T06:45:37Z",
+ "updated": "2026-12-03T10:02:29Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -107,6 +107,46 @@
   }
  ],
  "items": [
+  {
+   "id": "5eb74b7f9eb3",
+   "title": "'Cruijff wil contracten van nog drie talenten uit Ajax-jeugd verlengen'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2165791/cruijff-wil-contracten-van-abdalla-nash-en-acheampong-verlengen-bij-ajax.html",
+   "published": "2026-12-03T09:46:30Z",
+   "clubs": [
+    "ajax"
+   ]
+  },
+  {
+   "id": "f6c1ab245230",
+   "title": "'Aan PSV gelinkte Vaz heeft concrete aanbieding uit Nederland na snel vertrek'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2165691/aan-psv-gelinkte-vaz-heeft-concrete-aanbieding-uit-nederland.html",
+   "published": "2026-12-03T09:04:08Z",
+   "clubs": [
+    "psv"
+   ]
+  },
+  {
+   "id": "0b7215bc4d64",
+   "title": "Ajax zet deze winter in op komst van nieuwe linksbuiten en spits",
+   "source": "FCUpdate",
+   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/ajax-transferplannen-winter-linksbuiten-spits",
+   "published": "2026-12-03T08:33:33Z",
+   "clubs": [
+    "ajax"
+   ]
+  },
+  {
+   "id": "28ccb27c093a",
+   "title": "9 spelers van Ajax dreigen te vertrekken",
+   "source": "FCUpdate",
+   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/ajax-spelers-aflopend-contract-vertrek",
+   "published": "2026-12-03T06:55:00Z",
+   "clubs": [
+    "ajax"
+   ]
+  },
   {
    "id": "565b0ab44bcd",
    "title": "Cruijff tussen United en Ajax: droomklus lonkt, maar missie wacht",
@@ -3185,21 +3225,6 @@
      "license": "CC BY-SA 4.0",
      "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
     }
-   }
-  },
-  {
-   "id": "4f48769acb82",
-   "title": "ADO Den Haag, de nieuwkomer in de Eredivisie, neemt afscheid van trainer Robin Peter",
-   "source": "Transfermarkt",
-   "link": "https://www.transfermarkt.nl/ado-den-haag-neemt-afscheid-van-promotiecoach-peter-dank-voor-buitengewone-prestatie-quot-/view/news/489929",
-   "published": "2026-11-03T07:30:00Z",
-   "clubs": [
-    "ado"
-   ],
-   "player": {
-    "name": "Robin Peter",
-    "qid": "Q130693618",
-    "photo": null
    }
   }
  ]
