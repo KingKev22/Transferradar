@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T12:38:22Z",
+ "updated": "2026-12-03T15:50:24Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -107,6 +107,66 @@
   }
  ],
  "items": [
+  {
+   "id": "5aea8f947580",
+   "title": "'Miljoenenaankoop NEC huurt Bentley zonder rijbewijs en maakt zich onmogelijk'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2165920/gelderlander-onthult-waarom-nec-klaar-is-met-thomas-19.html",
+   "published": "2026-12-03T15:48:12Z",
+   "clubs": [
+    "nec"
+   ]
+  },
+  {
+   "id": "2683e31d1594",
+   "title": "Feyenoord heeft gok gewaagd met vertrek Ueda: twijfels over Ferri en Van Persie",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2165933/zorgen-over-spitspositie-feyenoord-na-vertrek-ayase-ueda.html",
+   "published": "2026-12-03T15:46:06Z",
+   "clubs": [
+    "feyenoord"
+   ]
+  },
+  {
+   "id": "0f5a6b8d5552",
+   "title": "Voormalig Willem II-trainer Maes keert terug bij oude Belgische liefde",
+   "source": "VI",
+   "link": "https://www.vi.nl/nieuws/voormalig-willem-ii-trainer-maes-keert-terug-bij-oude-belgische-liefde",
+   "published": "2026-12-03T15:35:00Z",
+   "clubs": [
+    "willem2"
+   ]
+  },
+  {
+   "id": "5d3f7397f7d1",
+   "title": "Italiaanse media spreken elkaar tegen: Ajax kijkt met interesse naar situatie Neres",
+   "source": "FCUpdate",
+   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/david-neres-transfer-napoli-ajax",
+   "published": "2026-12-03T15:17:49Z",
+   "clubs": [
+    "ajax"
+   ]
+  },
+  {
+   "id": "1524f2a4eaf6",
+   "title": "Zelfs transferwaarde van B-keus Ajax is bijna 14 keer die van FC Den Bosch: ‘Maar stel dat Ajax twee rode kaarten krijgt...’",
+   "source": "AD",
+   "link": "https://www.ad.nl/voetbal/zelfs-transferwaarde-van-b-keus-ajax-is-bijna-14-keer-die-van-fc-den-bosch-maar-stel-dat-ajax-twee-rode-kaarten-krijgt~a2d2e021/",
+   "published": "2026-12-03T14:30:00Z",
+   "clubs": [
+    "ajax"
+   ]
+  },
+  {
+   "id": "238b40d176ab",
+   "title": "Ajax-huurling krijgt harde boodschap: 'Hij moet wel ontzettend slecht trainen'",
+   "source": "FCUpdate",
+   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/maher-carrizo-ajax-fc-kopenhagen",
+   "published": "2026-12-03T12:50:26Z",
+   "clubs": [
+    "ajax"
+   ]
+  },
   {
    "id": "a4baa96344e5",
    "title": "Tengstedt kent na vertrek bij Feyenoord historische start in Frankrijk",
