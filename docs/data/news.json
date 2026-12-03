@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T15:50:24Z",
+ "updated": "2026-12-03T18:18:01Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -108,6 +108,17 @@
  ],
  "items": [
   {
+   "id": "12e4503ff5dd",
+   "title": "TransferTalk | Excelsior heeft nieuwe rechtsback binnen, Litouwen heeft nieuwe bondscoach",
+   "source": "AD",
+   "link": "https://www.ad.nl/voetbal/transfertalk-excelsior-heeft-nieuwe-rechtsback-binnen-litouwen-heeft-nieuwe-bondscoach~abfbf81f/",
+   "published": "2026-12-03T17:34:00Z",
+   "clubs": [
+    "excelsior"
+   ],
+   "player": null
+  },
+  {
    "id": "5aea8f947580",
    "title": "'Miljoenenaankoop NEC huurt Bentley zonder rijbewijs en maakt zich onmogelijk'",
    "source": "Voetbalprimeur",
@@ -115,7 +126,8 @@
    "published": "2026-12-03T15:48:12Z",
    "clubs": [
     "nec"
-   ]
+   ],
+   "player": null
   },
   {
    "id": "2683e31d1594",
@@ -125,7 +137,19 @@
    "published": "2026-12-03T15:46:06Z",
    "clubs": [
     "feyenoord"
-   ]
+   ],
+   "player": {
+    "name": "Ayase Ueda",
+    "photo": {
+     "artist": "Carlo Bruil Fotografie",
+     "license": "CC BY 2.0",
+     "license_url": "https://creativecommons.org/licenses/by/2.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Go_Ahead_Eagles_-_Feyenoord_-_53679351240_(Ayase_Ueda).jpg",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Go_Ahead_Eagles_-_Feyenoord_-_53679351240_%28Ayase_Ueda%29.jpg/960px-Go_Ahead_Eagles_-_Feyenoord_-_53679351240_%28Ayase_Ueda%29.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Go_Ahead_Eagles_-_Feyenoord_-_53679351240_%28Ayase_Ueda%29.jpg/500px-Go_Ahead_Eagles_-_Feyenoord_-_53679351240_%28Ayase_Ueda%29.jpg"
+    },
+    "qid": "Q62085431"
+   }
   },
   {
    "id": "0f5a6b8d5552",
@@ -135,7 +159,8 @@
    "published": "2026-12-03T15:35:00Z",
    "clubs": [
     "willem2"
-   ]
+   ],
+   "player": null
   },
   {
    "id": "5d3f7397f7d1",
@@ -145,7 +170,8 @@
    "published": "2026-12-03T15:17:49Z",
    "clubs": [
     "ajax"
-   ]
+   ],
+   "player": null
   },
   {
    "id": "1524f2a4eaf6",
@@ -155,7 +181,8 @@
    "published": "2026-12-03T14:30:00Z",
    "clubs": [
     "ajax"
-   ]
+   ],
+   "player": null
   },
   {
    "id": "238b40d176ab",
@@ -165,7 +192,8 @@
    "published": "2026-12-03T12:50:26Z",
    "clubs": [
     "ajax"
-   ]
+   ],
+   "player": null
   },
   {
    "id": "a4baa96344e5",
@@ -175,7 +203,8 @@
    "published": "2026-12-03T10:58:47Z",
    "clubs": [
     "feyenoord"
-   ]
+   ],
+   "player": null
   },
   {
    "id": "5eb74b7f9eb3",
@@ -185,7 +214,12 @@
    "published": "2026-12-03T09:46:30Z",
    "clubs": [
     "ajax"
-   ]
+   ],
+   "player": {
+    "name": "Jesjua Angoy i Cruijff",
+    "qid": "Q16727324",
+    "photo": null
+   }
   },
   {
    "id": "f6c1ab245230",
@@ -195,7 +229,8 @@
    "published": "2026-12-03T09:04:08Z",
    "clubs": [
     "psv"
-   ]
+   ],
+   "player": null
   },
   {
    "id": "0b7215bc4d64",
@@ -205,7 +240,8 @@
    "published": "2026-12-03T08:33:33Z",
    "clubs": [
     "ajax"
-   ]
+   ],
+   "player": null
   },
   {
    "id": "28ccb27c093a",
@@ -215,7 +251,8 @@
    "published": "2026-12-03T06:55:00Z",
    "clubs": [
     "ajax"
-   ]
+   ],
+   "player": null
   },
   {
    "id": "565b0ab44bcd",
@@ -225,7 +262,12 @@
    "published": "2026-12-03T06:25:09Z",
    "clubs": [
     "ajax"
-   ]
+   ],
+   "player": {
+    "name": "Jesjua Angoy i Cruijff",
+    "qid": "Q16727324",
+    "photo": null
+   }
   },
   {
    "id": "8f8d462ecae7",
