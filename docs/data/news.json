@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T03:55:04Z",
+ "updated": "2026-12-03T06:45:37Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -107,6 +107,16 @@
   }
  ],
  "items": [
+  {
+   "id": "565b0ab44bcd",
+   "title": "Cruijff tussen United en Ajax: droomklus lonkt, maar missie wacht",
+   "source": "FCUpdate",
+   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/jordi-cruijff-kandidaat-manchester-united-ajax",
+   "published": "2026-12-03T06:25:09Z",
+   "clubs": [
+    "ajax"
+   ]
+  },
   {
    "id": "8f8d462ecae7",
    "title": "Hard oordeel van trainer over 'negeerde' Ajax-huurling: 'Zijn kansen niet gepakt'",
