@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T22:12:06Z",
+ "updated": "2026-12-04T23:15:02Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -117,6 +117,16 @@
     "feyenoord"
    ],
    "player": null
+  },
+  {
+   "id": "61ee0eea9e35",
+   "title": "Groningen treurt, Telstar haalt opgelucht adem: \"Groningen-thuis een punt, daar teken ik voor\"",
+   "source": "ESPN",
+   "link": "https://www.espn.nl/voetbal/artikel/_/id/17601766/koeman-tevreden-met-punt-telstar-groningen-treurt",
+   "published": "2026-12-04T21:29:56Z",
+   "clubs": [
+    "telstar"
+   ]
   },
   {
    "id": "426f48ca7124",
