@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T19:34:59Z",
+ "updated": "2026-12-04T21:11:10Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -107,6 +107,36 @@
   }
  ],
  "items": [
+  {
+   "id": "426f48ca7124",
+   "title": "Flick geeft Ajax-transferdoelwit duidelijke waarschuwing: 'Je hebt een tweede kans'",
+   "source": "FCUpdate",
+   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/jesse-bisiwu-hansi-flick-waarschuwing-barcelona-ajax",
+   "published": "2026-12-04T21:02:09Z",
+   "clubs": [
+    "ajax"
+   ]
+  },
+  {
+   "id": "936b808493ac",
+   "title": "'Topclubs uit grote competities willen Van Bommel, PSV zet in op recordtransfer'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2166433/ac-milan-en-bayern-munchen-volgen-psv-er-ruben-van-bommel.html",
+   "published": "2026-12-04T20:05:34Z",
+   "clubs": [
+    "psv"
+   ]
+  },
+  {
+   "id": "4717075256cd",
+   "title": "PSV zet in op recordtransfer: 'Minimaal zestig miljoen euro voor Van Bommel'",
+   "source": "FCUpdate",
+   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/ruben-van-bommel-psv-vraagprijs-recordtransfer-zestig-miljoen",
+   "published": "2026-12-04T19:50:29Z",
+   "clubs": [
+    "psv"
+   ]
+  },
   {
    "id": "451f911a18df",
    "title": "René Hake heeft na Feyenoord-vertrek nieuwe club en gaat bijzonder avontuur aan",
