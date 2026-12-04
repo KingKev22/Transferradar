@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T12:24:24Z",
+ "updated": "2026-12-04T14:37:25Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -107,6 +107,48 @@
   }
  ],
  "items": [
+  {
+   "id": "88a7863cf6e8",
+   "title": "Van Bronckhorst over mogelijke vertrekwens bij Feyenoord: 'Naar mijn weten niet'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/videos/2166320/sem-steijn-heeft-nog-geen-vertrekwens-neergelegd-bij-feyenoord.html",
+   "published": "2026-12-04T14:05:00Z",
+   "clubs": [
+    "feyenoord"
+   ]
+  },
+  {
+   "id": "5e468ec18816",
+   "title": "Ajax haalt zoon van Feyenoord-kampioen Eljero Elia binnen",
+   "source": "FCUpdate",
+   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/ajax-zoon-eljero-elia-dream-elia-jeugdopleiding",
+   "published": "2026-12-04T13:21:00Z",
+   "clubs": [
+    "ajax",
+    "feyenoord"
+   ]
+  },
+  {
+   "id": "3943db7b7dc4",
+   "title": "Peter Bosz bevestigt: ervaren speler keert terug bij PSV voor topper tegen AZ",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/videos/2166276/ivan-perisic-keert-terug-bij-wedstrijdselectie-van-psv-tegen-az.html",
+   "published": "2026-12-04T12:59:27Z",
+   "clubs": [
+    "psv",
+    "az"
+   ]
+  },
+  {
+   "id": "0d265fdd0308",
+   "title": "Schorsing Linssen biedt Sierhuis kans bij NEC: 'Kijken of het verstandig is'",
+   "source": "VI",
+   "link": "https://www.vi.nl/nieuws/schorsing-linssen-biedt-sierhuis-kans-bij-nec-kijken-of-het-verstandig-is",
+   "published": "2026-12-04T12:37:54Z",
+   "clubs": [
+    "nec"
+   ]
+  },
   {
    "id": "d47fbd4bec5c",
    "title": "'Voor Ajax-target Bisiwu lonkt kans bij Barcelona na blessure van Yamal'",
