@@ -93,6 +93,10 @@
   "checked": "2026-11-25T11:17:36+00:00",
   "player": null
  },
+ "beker|ajax,feyenoord": {
+  "checked": "2026-12-04T19:35:16+00:00",
+  "player": null
+ },
  "belgische|willem2": {
   "checked": "2026-12-03T18:18:20+00:00",
   "player": null
@@ -119,6 +123,14 @@
  },
  "bologna|az": {
   "checked": "2026-11-26T07:45:14+00:00",
+  "player": null
+ },
+ "bosz|az": {
+  "checked": "2026-12-04T19:35:18+00:00",
+  "player": null
+ },
+ "brandt|ajax": {
+  "checked": "2026-12-04T19:35:13+00:00",
   "player": null
  },
  "brengen|ajax,feyenoord": {
@@ -250,6 +262,10 @@
   "checked": "2026-11-18T03:10:48+00:00",
   "player": null
  },
+ "echt|ajax": {
+  "checked": "2026-12-04T19:35:09+00:00",
+  "player": null
+ },
  "eindhovenaren|psv": {
   "checked": "2026-11-26T07:45:11+00:00",
   "player": null
@@ -324,6 +340,10 @@
    "photo": null,
    "qid": "Q19898898"
   }
+ },
+ "friese|cambuur,heerenveen": {
+  "checked": "2026-12-04T19:35:23+00:00",
+  "player": null
  },
  "geelen|ajax": {
   "checked": "2026-11-25T17:19:09+00:00",
@@ -751,6 +771,10 @@
   "checked": "2026-11-19T21:09:41+00:00",
   "player": null
  },
+ "ouazane|ajax": {
+  "checked": "2026-12-04T19:35:11+00:00",
+  "player": null
+ },
  "owen wijndal": {
   "checked": "2026-11-28T10:11:07+00:00",
   "player": {
@@ -805,6 +829,21 @@
  "priske|az,feyenoord": {
   "checked": "2026-11-23T15:27:58+00:00",
   "player": null
+ },
+ "rene hake": {
+  "checked": "2026-12-04T19:35:04+00:00",
+  "player": {
+   "name": "René Hake",
+   "photo": {
+    "artist": "Martijn Kleingeerts",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Rene_hake-1573418484.jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Rene_hake-1573418484.jpg/960px-Rene_hake-1573418484.jpg",
+    "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Rene_hake-1573418484.jpg/500px-Rene_hake-1573418484.jpg"
+   },
+   "qid": "Q2791432"
+  }
  },
  "resterend|ajax,az,feyenoord,psv,twente": {
   "checked": "2026-11-23T15:28:04+00:00",
@@ -1112,8 +1151,20 @@
   "checked": "2026-12-01T00:08:56+00:00",
   "player": null
  },
+ "vrouw|cambuur,heerenveen": {
+  "checked": "2026-12-04T19:35:25+00:00",
+  "player": null
+ },
+ "was|az": {
+  "checked": "2026-12-04T19:35:21+00:00",
+  "player": null
+ },
  "wellicht|ajax,feyenoord": {
   "checked": "2026-11-23T19:23:19+00:00",
+  "player": null
+ },
+ "wijndal|ajax": {
+  "checked": "2026-12-04T19:35:07+00:00",
   "player": null
  },
  "witschge|ajax": {

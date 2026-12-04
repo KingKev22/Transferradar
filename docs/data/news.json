@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T18:16:54Z",
+ "updated": "2026-12-04T19:34:59Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -108,6 +108,72 @@
  ],
  "items": [
   {
+   "id": "451f911a18df",
+   "title": "René Hake heeft na Feyenoord-vertrek nieuwe club en gaat bijzonder avontuur aan",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2166426/rene-hake-nieuwe-trainer-pafos.html",
+   "published": "2026-12-04T19:29:47Z",
+   "clubs": [
+    "feyenoord"
+   ],
+   "player": {
+    "name": "René Hake",
+    "qid": "Q2791432",
+    "photo": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Rene_hake-1573418484.jpg/960px-Rene_hake-1573418484.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Rene_hake-1573418484.jpg/500px-Rene_hake-1573418484.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Rene_hake-1573418484.jpg",
+     "artist": "Martijn Kleingeerts",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+   }
+  },
+  {
+   "id": "7bd27a347355",
+   "title": "René Hake tekent voor 2,5 jaar en maakt verrassende stap na Feyenoord-vertrek",
+   "source": "FCUpdate",
+   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/rene-hake-nieuwe-trainer-pafos-fc-cyprus",
+   "published": "2026-12-04T19:11:00Z",
+   "clubs": [
+    "feyenoord"
+   ],
+   "player": {
+    "name": "René Hake",
+    "qid": "Q2791432",
+    "photo": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Rene_hake-1573418484.jpg/960px-Rene_hake-1573418484.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Rene_hake-1573418484.jpg/500px-Rene_hake-1573418484.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Rene_hake-1573418484.jpg",
+     "artist": "Martijn Kleingeerts",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+   }
+  },
+  {
+   "id": "fe4217a5182a",
+   "title": "Driessen wijst opvolger Wijndal aan bij Ajax: 'Echt doodzonde...'",
+   "source": "FCUpdate",
+   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/ajax-valentijn-driessen-oleksandr-zinchenko-opvolger-owen-wijndal",
+   "published": "2026-12-04T18:55:00Z",
+   "clubs": [
+    "ajax"
+   ],
+   "player": null
+  },
+  {
+   "id": "2c9d8f2a90e4",
+   "title": "'Hij loopt Ouazane en Brandt in de weg bij Ajax. Hij heeft zo weinig kwaliteit'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2166416/driessen-kritisch-op-ajax-back-gaaei.html",
+   "published": "2026-12-04T18:47:11Z",
+   "clubs": [
+    "ajax"
+   ],
+   "player": null
+  },
+  {
    "id": "feef66ce703a",
    "title": "Klassieker lonkt in achtste finales KNVB Beker: Ajax treft mogelijk Feyenoord",
    "source": "FCUpdate",
@@ -116,7 +182,8 @@
    "clubs": [
     "ajax",
     "feyenoord"
-   ]
+   ],
+   "player": null
   },
   {
    "id": "341d48d3f88f",
@@ -126,7 +193,8 @@
    "published": "2026-12-04T15:39:10Z",
    "clubs": [
     "az"
-   ]
+   ],
+   "player": null
   },
   {
    "id": "3e8ccf3d0f82",
@@ -137,7 +205,8 @@
    "clubs": [
     "heerenveen",
     "cambuur"
-   ]
+   ],
+   "player": null
   },
   {
    "id": "4523a06ae541",
@@ -147,7 +216,8 @@
    "published": "2026-12-04T14:55:00Z",
    "clubs": [
     "az"
-   ]
+   ],
+   "player": null
   },
   {
    "id": "88a7863cf6e8",
