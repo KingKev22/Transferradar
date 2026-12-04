@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T00:03:09Z",
+ "updated": "2026-12-04T08:42:50Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -107,6 +107,50 @@
   }
  ],
  "items": [
+  {
+   "id": "3c8ba4489f5c",
+   "title": "Excelsior haalt Bijl terug naar de Eredivisie",
+   "source": "VI",
+   "link": "https://www.vi.nl/nieuws/excelsior-haalt-bijl-terug-naar-de-eredivisie",
+   "published": "2026-12-04T08:08:14Z",
+   "clubs": [
+    "excelsior"
+   ],
+   "player": null
+  },
+  {
+   "id": "447b6f27aa73",
+   "title": "Míchel ziet 'enorm potentieel' bij Ajax-talent en trekt vergelijking met Mokio",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2166160/michel-prijst-ajax-talent-mohamed-abdalla-en-trekt-vergelijking-met-mokio.html",
+   "published": "2026-12-04T07:50:02Z",
+   "clubs": [
+    "ajax"
+   ],
+   "player": {
+    "name": "Míchel",
+    "photo": {
+     "artist": "HulkMadridista",
+     "license": "CC BY-SA 3.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Michel09.jpg",
+     "src": "https://upload.wikimedia.org/wikipedia/commons/9/90/Michel09.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/9/90/Michel09.jpg"
+    },
+    "qid": "Q558689"
+   }
+  },
+  {
+   "id": "c93f33586eda",
+   "title": "De Wit leeft op onder nieuwe trainer bij FC Utrecht: 'Dit voelt fijn en goed'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2166149/dani-de-wit-profiteert-van-tactische-veranderingen-onder-otten-bij-fc-utrecht.html",
+   "published": "2026-12-04T07:17:23Z",
+   "clubs": [
+    "utrecht"
+   ],
+   "player": null
+  },
   {
    "id": "d68852df45f9",
    "title": "Lukkien speelde belangrijke rol bij FC Groningen-transfer: 'Toch maar gereageerd'",
