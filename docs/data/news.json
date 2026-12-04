@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T21:18:43Z",
+ "updated": "2026-12-04T00:03:09Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -107,6 +107,28 @@
   }
  ],
  "items": [
+  {
+   "id": "d68852df45f9",
+   "title": "Lukkien speelde belangrijke rol bij FC Groningen-transfer: 'Toch maar gereageerd'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2166098/lukkien-speelde-belangrijke-rol-bij-fc-groningen-transfer-hateboer.html",
+   "published": "2026-12-03T21:20:00Z",
+   "clubs": [
+    "groningen"
+   ],
+   "player": {
+    "name": "Dick Lukkien",
+    "photo": {
+     "artist": "Hans Reefman",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Dick_lukkien-1702301307.JPG",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Dick_lukkien-1702301307.JPG/960px-Dick_lukkien-1702301307.JPG",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Dick_lukkien-1702301307.JPG/500px-Dick_lukkien-1702301307.JPG"
+    },
+    "qid": "Q20972402"
+   }
+  },
   {
    "id": "85ceb74c0081",
    "title": "FC Utrecht heeft smaak te pakken na vertrek Correia en klopt FC Emmen in beker",
