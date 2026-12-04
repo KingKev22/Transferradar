@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T16:23:57Z",
+ "updated": "2026-12-04T18:16:54Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -107,6 +107,17 @@
   }
  ],
  "items": [
+  {
+   "id": "feef66ce703a",
+   "title": "Klassieker lonkt in achtste finales KNVB Beker: Ajax treft mogelijk Feyenoord",
+   "source": "FCUpdate",
+   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/loting-knvb-beker-ajax-feyenoord-psv",
+   "published": "2026-12-04T16:50:45Z",
+   "clubs": [
+    "ajax",
+    "feyenoord"
+   ]
+  },
   {
    "id": "341d48d3f88f",
    "title": "Bosz haalt niks uit vorig duel met AZ: \"Was maar vijf minuten een wedstrijd\"",
