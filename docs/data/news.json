@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T08:42:50Z",
+ "updated": "2026-12-04T12:24:24Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -107,6 +107,28 @@
   }
  ],
  "items": [
+  {
+   "id": "d47fbd4bec5c",
+   "title": "'Voor Ajax-target Bisiwu lonkt kans bij Barcelona na blessure van Yamal'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2166260/ajax-target-bisiwu-traint-plots-mee-bij-barca-flick-volgt-hem.html",
+   "published": "2026-12-04T12:23:21Z",
+   "clubs": [
+    "ajax"
+   ],
+   "player": null
+  },
+  {
+   "id": "f4cedae0daf0",
+   "title": "Maduro voorspelt transfer Ajax-back: 'Hele interessante speler voor Europa'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2166246/ajax-back-anton-gaaei-is-heel-interessant-in-europa.html",
+   "published": "2026-12-04T11:43:26Z",
+   "clubs": [
+    "ajax"
+   ],
+   "player": null
+  },
   {
    "id": "3c8ba4489f5c",
    "title": "Excelsior haalt Bijl terug naar de Eredivisie",

@@ -105,6 +105,10 @@
   "checked": "2026-12-04T08:42:56+00:00",
   "player": null
  },
+ "bisiwu|ajax": {
+  "checked": "2026-12-04T12:24:28+00:00",
+  "player": null
+ },
  "blij|ajax": {
   "checked": "2026-11-19T01:36:54+00:00",
   "player": null
@@ -273,6 +277,10 @@
   "checked": "2026-11-26T07:45:20+00:00",
   "player": null
  },
+ "europa|ajax": {
+  "checked": "2026-12-04T12:24:37+00:00",
+  "player": null
+ },
  "europa|heerenveen": {
   "checked": "2026-11-27T11:12:04+00:00",
   "player": null
@@ -420,6 +428,10 @@
  },
  "heel|feyenoord": {
   "checked": "2026-11-27T11:12:06+00:00",
+  "player": null
+ },
+ "hele|ajax": {
+  "checked": "2026-12-04T12:24:35+00:00",
   "player": null
  },
  "hij|ajax": {
@@ -638,6 +650,10 @@
  },
  "maar|ajax": {
   "checked": "2026-11-28T10:11:09+00:00",
+  "player": null
+ },
+ "maduro|ajax": {
+  "checked": "2026-12-04T12:24:32+00:00",
   "player": null
  },
  "maduro|psv": {
@@ -1106,6 +1122,10 @@
  },
  "witte|ajax": {
   "checked": "2026-11-25T09:36:09+00:00",
+  "player": null
+ },
+ "yamal|ajax": {
+  "checked": "2026-12-04T12:24:30+00:00",
   "player": null
  },
  "youth league": {
