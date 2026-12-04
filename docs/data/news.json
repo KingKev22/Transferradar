@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T21:11:10Z",
+ "updated": "2026-12-04T22:12:06Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -108,6 +108,17 @@
  ],
  "items": [
   {
+   "id": "2594d709e3d6",
+   "title": "Van Hanegem hoopt op versterkingen bij Feyenoord: 'Maar dan moet er geld zijn'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/videos/2165976/van-hanegem-hoopt-op-winterse-versterkingen-bij-feyenoord.html",
+   "published": "2026-12-04T22:10:00Z",
+   "clubs": [
+    "feyenoord"
+   ],
+   "player": null
+  },
+  {
    "id": "426f48ca7124",
    "title": "Flick geeft Ajax-transferdoelwit duidelijke waarschuwing: 'Je hebt een tweede kans'",
    "source": "FCUpdate",
@@ -115,7 +126,8 @@
    "published": "2026-12-04T21:02:09Z",
    "clubs": [
     "ajax"
-   ]
+   ],
+   "player": null
   },
   {
    "id": "936b808493ac",
@@ -125,7 +137,19 @@
    "published": "2026-12-04T20:05:34Z",
    "clubs": [
     "psv"
-   ]
+   ],
+   "player": {
+    "name": "Ruben van Bommel",
+    "photo": {
+     "artist": "Carlo Bruil Fotografie",
+     "license": "CC BY 2.0",
+     "license_url": "https://creativecommons.org/licenses/by/2.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Ruben_van_Bommel_-_Go_Ahead_Eagles_-_AZ_-_53716563287_(2024).jpg",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Ruben_van_Bommel_-_Go_Ahead_Eagles_-_AZ_-_53716563287_%282024%29.jpg/960px-Ruben_van_Bommel_-_Go_Ahead_Eagles_-_AZ_-_53716563287_%282024%29.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Ruben_van_Bommel_-_Go_Ahead_Eagles_-_AZ_-_53716563287_%282024%29.jpg/500px-Ruben_van_Bommel_-_Go_Ahead_Eagles_-_AZ_-_53716563287_%282024%29.jpg"
+    },
+    "qid": "Q113472436"
+   }
   },
   {
    "id": "4717075256cd",
@@ -135,7 +159,19 @@
    "published": "2026-12-04T19:50:29Z",
    "clubs": [
     "psv"
-   ]
+   ],
+   "player": {
+    "name": "Ruben van Bommel",
+    "photo": {
+     "artist": "Carlo Bruil Fotografie",
+     "license": "CC BY 2.0",
+     "license_url": "https://creativecommons.org/licenses/by/2.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Ruben_van_Bommel_-_Go_Ahead_Eagles_-_AZ_-_53716563287_(2024).jpg",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Ruben_van_Bommel_-_Go_Ahead_Eagles_-_AZ_-_53716563287_%282024%29.jpg/960px-Ruben_van_Bommel_-_Go_Ahead_Eagles_-_AZ_-_53716563287_%282024%29.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Ruben_van_Bommel_-_Go_Ahead_Eagles_-_AZ_-_53716563287_%282024%29.jpg/500px-Ruben_van_Bommel_-_Go_Ahead_Eagles_-_AZ_-_53716563287_%282024%29.jpg"
+    },
+    "qid": "Q113472436"
+   }
   },
   {
    "id": "451f911a18df",
@@ -257,7 +293,8 @@
    "published": "2026-12-04T14:05:00Z",
    "clubs": [
     "feyenoord"
-   ]
+   ],
+   "player": null
   },
   {
    "id": "5e468ec18816",
@@ -268,7 +305,19 @@
    "clubs": [
     "ajax",
     "feyenoord"
-   ]
+   ],
+   "player": {
+    "name": "Eljero Elia",
+    "qid": "Q201896",
+    "photo": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/HSV_ELJERO_ELIA.jpg/960px-HSV_ELJERO_ELIA.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/HSV_ELJERO_ELIA.jpg/500px-HSV_ELJERO_ELIA.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:HSV_ELJERO_ELIA.jpg",
+     "artist": "Sorodorin",
+     "license": "CC BY-SA 3.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+   }
   },
   {
    "id": "3943db7b7dc4",
@@ -279,7 +328,12 @@
    "clubs": [
     "psv",
     "az"
-   ]
+   ],
+   "player": {
+    "name": "Peter Bosz",
+    "photo": null,
+    "qid": "Q1029982"
+   }
   },
   {
    "id": "0d265fdd0308",
@@ -289,7 +343,8 @@
    "published": "2026-12-04T12:37:54Z",
    "clubs": [
     "nec"
-   ]
+   ],
+   "player": null
   },
   {
    "id": "d47fbd4bec5c",
