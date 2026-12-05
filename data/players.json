@@ -402,6 +402,10 @@
   "checked": "2026-11-27T11:12:01+00:00",
   "player": null
  },
+ "gezegd|ajax": {
+  "checked": "2026-12-05T10:18:31+00:00",
+  "player": null
+ },
  "groningen|fortuna": {
   "checked": "2026-11-18T16:23:03+00:00",
   "player": null
@@ -503,6 +507,10 @@
  },
  "hoop|feyenoord": {
   "checked": "2026-11-18T03:10:18+00:00",
+  "player": null
+ },
+ "ihattaren|fortuna": {
+  "checked": "2026-12-05T10:18:26+00:00",
   "player": null
  },
  "ijsselmeervogels|feyenoord,sparta": {
@@ -1226,6 +1234,10 @@
   "checked": "2026-12-04T19:35:07+00:00",
   "player": null
  },
+ "winterse|fortuna": {
+  "checked": "2026-12-05T10:18:24+00:00",
+  "player": null
+ },
  "witschge|ajax": {
   "checked": "2026-12-01T11:33:21+00:00",
   "player": null
@@ -1260,6 +1272,10 @@
  },
  "zijn|cambuur": {
   "checked": "2026-11-28T13:24:36+00:00",
+  "player": null
+ },
+ "zonder|fortuna": {
+  "checked": "2026-12-05T10:18:28+00:00",
   "player": null
  }
 }

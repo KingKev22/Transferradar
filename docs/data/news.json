@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T07:38:24Z",
+ "updated": "2026-12-05T10:18:20Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -108,6 +108,17 @@
  ],
  "items": [
   {
+   "id": "f20136e95af3",
+   "title": "Winterse transfer Ihattaren voorspeld: 'Zonder hem staat Fortuna vijftiende'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2166527/winters-vertrek-gouden-ei-ihattaren-verwacht-klaar-voor-nederlandse-top.html",
+   "published": "2026-12-05T09:46:42Z",
+   "clubs": [
+    "fortuna"
+   ],
+   "player": null
+  },
+  {
    "id": "6b50d11195cf",
    "title": "Flick richt zich tot 'Ajax-target': 'Gezegd dat hij tweede kans moet grijpen'",
    "source": "Voetbalprimeur",
@@ -115,7 +126,8 @@
    "published": "2026-12-05T06:43:00Z",
    "clubs": [
     "ajax"
-   ]
+   ],
+   "player": null
   },
   {
    "id": "2594d709e3d6",
