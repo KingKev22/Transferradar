@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T13:28:46Z",
+ "updated": "2026-12-05T15:01:57Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -107,6 +107,17 @@
   }
  ],
  "items": [
+  {
+   "id": "3f81473fddc7",
+   "title": "PSV houdt oren gespitst: Tillman mist ex-club en staat open voor terugkeer",
+   "source": "FCUpdate",
+   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/psv-malik-tillman-terugkeer-bayer-leverkusen-winterse-transfer",
+   "published": "2026-12-05T14:16:28Z",
+   "clubs": [
+    "psv"
+   ],
+   "player": null
+  },
   {
    "id": "dd72c88e06d9",
    "title": "'Details over schorsing Obi: Willem II-huurling had 'misverstand' met Streppel'",
