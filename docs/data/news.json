@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T23:15:02Z",
+ "updated": "2026-12-05T03:23:53Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -126,7 +126,8 @@
    "published": "2026-12-04T21:29:56Z",
    "clubs": [
     "telstar"
-   ]
+   ],
+   "player": null
   },
   {
    "id": "426f48ca7124",
