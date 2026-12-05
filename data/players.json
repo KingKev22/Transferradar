@@ -89,6 +89,10 @@
   "checked": "2026-12-01T00:08:49+00:00",
   "player": null
  },
+ "baouf|cambuur": {
+  "checked": "2026-12-05T17:10:38+00:00",
+  "player": null
+ },
  "bayern|psv": {
   "checked": "2026-11-25T11:17:36+00:00",
   "player": null
@@ -227,6 +231,10 @@
   "checked": "2026-12-04T08:42:58+00:00",
   "player": null
  },
+ "details|willem2": {
+  "checked": "2026-12-05T17:10:29+00:00",
+  "player": null
+ },
  "dick lukkien": {
   "checked": "2026-11-26T14:32:08+00:00",
   "player": {
@@ -359,6 +367,10 @@
    "photo": null,
    "qid": "Q19898898"
   }
+ },
+ "friese|cambuur": {
+  "checked": "2026-12-05T17:10:40+00:00",
+  "player": null
  },
  "friese|cambuur,heerenveen": {
   "checked": "2026-12-04T19:35:23+00:00",
@@ -810,6 +822,10 @@
   "checked": "2026-11-18T16:23:08+00:00",
   "player": null
  },
+ "obi|willem2": {
+  "checked": "2026-12-05T17:10:31+00:00",
+  "player": null
+ },
  "ontslagen correia": {
   "checked": "2026-11-23T15:28:02+00:00",
   "player": null
@@ -1015,6 +1031,14 @@
  },
  "steijn|ado,ajax": {
   "checked": "2026-11-21T15:06:10+00:00",
+  "player": null
+ },
+ "streppel|willem2": {
+  "checked": "2026-12-05T17:10:33+00:00",
+  "player": null
+ },
+ "surprise|cambuur": {
+  "checked": "2026-12-05T17:10:36+00:00",
   "player": null
  },
  "suzanne bakker": {

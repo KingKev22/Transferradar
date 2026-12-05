@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T15:01:57Z",
+ "updated": "2026-12-05T17:10:25Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -126,7 +126,8 @@
    "published": "2026-12-05T12:17:49Z",
    "clubs": [
     "willem2"
-   ]
+   ],
+   "player": null
   },
   {
    "id": "4090eadca026",
@@ -169,7 +170,8 @@
    "published": "2026-12-05T10:41:37Z",
    "clubs": [
     "cambuur"
-   ]
+   ],
+   "player": null
   },
   {
    "id": "a46e258cd412",
@@ -179,7 +181,19 @@
    "published": "2026-12-05T10:40:49Z",
    "clubs": [
     "cambuur"
-   ]
+   ],
+   "player": null
+  },
+  {
+   "id": "afb5c3e0e900",
+   "title": "Cambuur-smaakmaker Baouf verlengt contract tijdens laatste training voor Friese derby",
+   "source": "ESPN",
+   "link": "https://www.espn.nl/voetbal/artikel/_/id/17603489/ismael-baouf-verlengt-contract-bij-cambuur-op-training",
+   "published": "2026-12-05T10:35:03Z",
+   "clubs": [
+    "cambuur"
+   ],
+   "player": null
   },
   {
    "id": "f20136e95af3",
