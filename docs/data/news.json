@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T10:18:20Z",
+ "updated": "2026-12-05T12:10:14Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -107,6 +107,59 @@
   }
  ],
  "items": [
+  {
+   "id": "4090eadca026",
+   "title": "'PSV houdt oren gespitst: Tillman mist ex-club en staat open voor terugkeer'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2166564/tillman-staat-open-voor-terugkeer-naar-psv.html",
+   "published": "2026-12-05T11:28:31Z",
+   "clubs": [
+    "psv"
+   ],
+   "player": null
+  },
+  {
+   "id": "58d1f8f4bd72",
+   "title": "Nog meer zorgen om PSV-target Kevin De Bruyne, tijd begint te dringen voor Belg",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2166477/psv-target-kevin-de-bruyne-kampt-nog-altijd-met-blessure.html",
+   "published": "2026-12-05T10:50:00Z",
+   "clubs": [
+    "psv"
+   ],
+   "player": {
+    "name": "Kevin De Bruyne",
+    "photo": {
+     "artist": "Bryan Berlin",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_(cropped).jpg",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/960px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/500px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg"
+    },
+    "qid": "Q357984"
+   }
+  },
+  {
+   "id": "dd38d8a7aec9",
+   "title": "Surprise bij open training Cambuur voor derby: aanvoerder Baouf verlengt contract",
+   "source": "VI",
+   "link": "https://www.vi.nl/nieuws/surprise-bij-open-training-cambuur-voor-derby-aanvoerder-baouf-verlengt-contract",
+   "published": "2026-12-05T10:41:37Z",
+   "clubs": [
+    "cambuur"
+   ]
+  },
+  {
+   "id": "a46e258cd412",
+   "title": "Cambuur-steunpilaar tekent onder toeziend oog van duizenden fans nieuw contract",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2166550/cambuur-steunpilaar-verrast-fans-met-nieuw-contract.html",
+   "published": "2026-12-05T10:40:49Z",
+   "clubs": [
+    "cambuur"
+   ]
+  },
   {
    "id": "f20136e95af3",
    "title": "Winterse transfer Ihattaren voorspeld: 'Zonder hem staat Fortuna vijftiende'",
