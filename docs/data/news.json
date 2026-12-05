@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T19:17:21Z",
+ "updated": "2026-12-05T22:05:31Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -108,6 +108,29 @@
  ],
  "items": [
   {
+   "id": "5074c3bbc098",
+   "title": "PEC trekt knappe serie door in duel zonder veel hoogtepunten",
+   "source": "VI",
+   "link": "https://www.vi.nl/nieuws/pec-trekt-knappe-serie-door-in-duel-zonder-veel-hoogtepunten",
+   "published": "2026-12-05T21:51:00Z",
+   "clubs": [
+    "pec"
+   ],
+   "player": null
+  },
+  {
+   "id": "6ebf9d56ce03",
+   "title": "PSV slaat in chaotische slotfase toe tegen AZ en trekt overwinning over de streep",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2166773/psv-slaat-toe-in-chaotische-slotfase-tegen-az-en-dankt-matchwinner-obispo.html",
+   "published": "2026-12-05T21:39:14Z",
+   "clubs": [
+    "psv",
+    "az"
+   ],
+   "player": null
+  },
+  {
    "id": "a58949691406",
    "title": "Steijn geeft duidelijk signaal af na vraag over mogelijk vertrek bij Feyenoord",
    "source": "Voetbalprimeur",
@@ -115,7 +138,8 @@
    "published": "2026-12-05T18:50:00Z",
    "clubs": [
     "feyenoord"
-   ]
+   ],
+   "player": null
   },
   {
    "id": "64556812a073",
