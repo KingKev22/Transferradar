@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T18:01:45Z",
+ "updated": "2026-12-05T19:17:21Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -107,6 +107,16 @@
   }
  ],
  "items": [
+  {
+   "id": "a58949691406",
+   "title": "Steijn geeft duidelijk signaal af na vraag over mogelijk vertrek bij Feyenoord",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/videos/2166725/steijn-houdt-kaken-op-elkaar-over-eventuele-transfer-bij-feyenoord.html",
+   "published": "2026-12-05T18:50:00Z",
+   "clubs": [
+    "feyenoord"
+   ]
+  },
   {
    "id": "64556812a073",
    "title": "LIVE eredivisie | Bosz kiest voor koppel Til en Mijnans in kraker tegen AZ, Perisic keert terug in de basis",
