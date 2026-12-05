@@ -418,6 +418,10 @@
   "checked": "2026-12-05T10:18:31+00:00",
   "player": null
  },
+ "gozubuyuk|az": {
+  "checked": "2026-12-05T23:59:42+00:00",
+  "player": null
+ },
  "groningen|fortuna": {
   "checked": "2026-11-18T16:23:03+00:00",
   "player": null
@@ -652,6 +656,10 @@
    },
    "qid": "Q110969381"
   }
+ },
+ "koopmeiners|az": {
+  "checked": "2026-12-05T23:59:39+00:00",
+  "player": null
  },
  "kraay|feyenoord": {
   "checked": "2026-11-29T13:25:31+00:00",
@@ -1314,6 +1322,10 @@
  },
  "witte|ajax": {
   "checked": "2026-11-25T09:36:09+00:00",
+  "player": null
+ },
+ "word|az": {
+  "checked": "2026-12-05T23:59:44+00:00",
   "player": null
  },
  "yamal|ajax": {
