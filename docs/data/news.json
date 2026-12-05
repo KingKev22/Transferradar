@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T03:23:53Z",
+ "updated": "2026-12-05T07:38:24Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -107,6 +107,16 @@
   }
  ],
  "items": [
+  {
+   "id": "6b50d11195cf",
+   "title": "Flick richt zich tot 'Ajax-target': 'Gezegd dat hij tweede kans moet grijpen'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2166473/hansi-flick-richt-zich-tot-ajax-target-bisiwu-tweede-kans.html",
+   "published": "2026-12-05T06:43:00Z",
+   "clubs": [
+    "ajax"
+   ]
+  },
   {
    "id": "2594d709e3d6",
    "title": "Van Hanegem hoopt op versterkingen bij Feyenoord: 'Maar dan moet er geld zijn'",
