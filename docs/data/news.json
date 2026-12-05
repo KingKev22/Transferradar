@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T17:10:25Z",
+ "updated": "2026-12-05T18:01:45Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -107,6 +107,74 @@
   }
  ],
  "items": [
+  {
+   "id": "64556812a073",
+   "title": "LIVE eredivisie | Bosz kiest voor koppel Til en Mijnans in kraker tegen AZ, Perisic keert terug in de basis",
+   "source": "AD",
+   "link": "https://www.ad.nl/voetbal/live-eredivisie-bosz-kiest-voor-koppel-til-en-mijnans-in-kraker-tegen-az-perisic-keert-terug-in-de-basis~afed7bfc/",
+   "published": "2026-12-05T17:50:00Z",
+   "clubs": [
+    "az"
+   ],
+   "player": {
+    "name": "Ivan Perišić",
+    "qid": "Q161054",
+    "photo": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Ivan_Perisic_Croatia_v_Portugal_2_July_2026-033.jpg/960px-Ivan_Perisic_Croatia_v_Portugal_2_July_2026-033.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Ivan_Perisic_Croatia_v_Portugal_2_July_2026-033.jpg/500px-Ivan_Perisic_Croatia_v_Portugal_2_July_2026-033.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Ivan_Perisic_Croatia_v_Portugal_2_July_2026-033.jpg",
+     "artist": "Bryan Berlin",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+   }
+  },
+  {
+   "id": "1bbfa48428ec",
+   "title": "Praat mee op VP: Perisic keert terug in opstelling van PSV voor uitduel met AZ",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2166517/praat-mee-op-vp-az-psv.html",
+   "published": "2026-12-05T17:50:00Z",
+   "clubs": [
+    "psv",
+    "az"
+   ],
+   "player": {
+    "name": "Ivan Perišić",
+    "qid": "Q161054",
+    "photo": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Ivan_Perisic_Croatia_v_Portugal_2_July_2026-033.jpg/960px-Ivan_Perisic_Croatia_v_Portugal_2_July_2026-033.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Ivan_Perisic_Croatia_v_Portugal_2_July_2026-033.jpg/500px-Ivan_Perisic_Croatia_v_Portugal_2_July_2026-033.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Ivan_Perisic_Croatia_v_Portugal_2_July_2026-033.jpg",
+     "artist": "Bryan Berlin",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+   }
+  },
+  {
+   "id": "fd7d2feed50f",
+   "title": "Perisic keert terug bij PSV in kraker tegen AZ",
+   "source": "VI",
+   "link": "https://www.vi.nl/nieuws/perisic-keert-terug-bij-psv-in-kraker-tegen-az",
+   "published": "2026-12-05T17:49:25Z",
+   "clubs": [
+    "psv",
+    "az"
+   ],
+   "player": {
+    "name": "Ivan Perišić",
+    "qid": "Q161054",
+    "photo": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Ivan_Perisic_Croatia_v_Portugal_2_July_2026-033.jpg/960px-Ivan_Perisic_Croatia_v_Portugal_2_July_2026-033.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Ivan_Perisic_Croatia_v_Portugal_2_July_2026-033.jpg/500px-Ivan_Perisic_Croatia_v_Portugal_2_July_2026-033.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Ivan_Perisic_Croatia_v_Portugal_2_July_2026-033.jpg",
+     "artist": "Bryan Berlin",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+   }
+  },
   {
    "id": "3f81473fddc7",
    "title": "PSV houdt oren gespitst: Tillman mist ex-club en staat open voor terugkeer",

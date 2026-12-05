@@ -758,6 +758,10 @@
    "qid": "Q558689"
   }
  },
+ "mijnans|az": {
+  "checked": "2026-12-05T18:01:53+00:00",
+  "player": null
+ },
  "mijn|feyenoord": {
   "checked": "2026-11-24T11:12:52+00:00",
   "player": null
@@ -873,6 +877,36 @@
   "checked": "2026-11-29T22:07:34+00:00",
   "player": null
  },
+ "perisic|az": {
+  "checked": "2026-12-05T18:01:56+00:00",
+  "player": {
+   "name": "Ivan Perišić",
+   "photo": {
+    "artist": "Bryan Berlin",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ivan_Perisic_Croatia_v_Portugal_2_July_2026-033.jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Ivan_Perisic_Croatia_v_Portugal_2_July_2026-033.jpg/960px-Ivan_Perisic_Croatia_v_Portugal_2_July_2026-033.jpg",
+    "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Ivan_Perisic_Croatia_v_Portugal_2_July_2026-033.jpg/500px-Ivan_Perisic_Croatia_v_Portugal_2_July_2026-033.jpg"
+   },
+   "qid": "Q161054"
+  }
+ },
+ "perisic|az,psv": {
+  "checked": "2026-12-05T18:02:02+00:00",
+  "player": {
+   "name": "Ivan Perišić",
+   "photo": {
+    "artist": "Bryan Berlin",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ivan_Perisic_Croatia_v_Portugal_2_July_2026-033.jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Ivan_Perisic_Croatia_v_Portugal_2_July_2026-033.jpg/960px-Ivan_Perisic_Croatia_v_Portugal_2_July_2026-033.jpg",
+    "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Ivan_Perisic_Croatia_v_Portugal_2_July_2026-033.jpg/500px-Ivan_Perisic_Croatia_v_Portugal_2_July_2026-033.jpg"
+   },
+   "qid": "Q161054"
+  }
+ },
  "peter bosz": {
   "checked": "2026-11-28T08:24:15+00:00",
   "player": {
@@ -887,6 +921,10 @@
  },
  "praag|az,feyenoord": {
   "checked": "2026-11-23T15:28:00+00:00",
+  "player": null
+ },
+ "praat|az,psv": {
+  "checked": "2026-12-05T18:01:58+00:00",
   "player": null
  },
  "priske|az,feyenoord": {
@@ -1109,6 +1147,10 @@
  },
  "tillman|psv": {
   "checked": "2026-11-26T09:32:25+00:00",
+  "player": null
+ },
+ "til|az": {
+  "checked": "2026-12-05T18:01:50+00:00",
   "player": null
  },
  "toch|groningen": {
