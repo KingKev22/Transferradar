@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T06:15:29Z",
+ "updated": "2026-12-06T09:12:54Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -115,7 +115,19 @@
    "published": "2026-12-06T05:25:00Z",
    "clubs": [
     "psv"
-   ]
+   ],
+   "player": {
+    "name": "Ivan Perišić",
+    "qid": "Q161054",
+    "photo": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Ivan_Perisic_Croatia_v_Portugal_2_July_2026-033.jpg/960px-Ivan_Perisic_Croatia_v_Portugal_2_July_2026-033.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Ivan_Perisic_Croatia_v_Portugal_2_July_2026-033.jpg/500px-Ivan_Perisic_Croatia_v_Portugal_2_July_2026-033.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Ivan_Perisic_Croatia_v_Portugal_2_July_2026-033.jpg",
+     "artist": "Bryan Berlin",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+   }
   },
   {
    "id": "c010de097d6d",

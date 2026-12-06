@@ -541,6 +541,21 @@
   "checked": "2026-12-03T18:18:23+00:00",
   "player": null
  },
+ "ivan perisic": {
+  "checked": "2026-12-06T09:12:59+00:00",
+  "player": {
+   "name": "Ivan Perišić",
+   "photo": {
+    "artist": "Bryan Berlin",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ivan_Perisic_Croatia_v_Portugal_2_July_2026-033.jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Ivan_Perisic_Croatia_v_Portugal_2_July_2026-033.jpg/960px-Ivan_Perisic_Croatia_v_Portugal_2_July_2026-033.jpg",
+    "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Ivan_Perisic_Croatia_v_Portugal_2_July_2026-033.jpg/500px-Ivan_Perisic_Croatia_v_Portugal_2_July_2026-033.jpg"
+   },
+   "qid": "Q161054"
+  }
+ },
  "jerayno schaken": {
   "checked": "2026-11-27T11:11:59+00:00",
   "player": {
