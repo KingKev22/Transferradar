@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T18:01:57Z",
+ "updated": "2026-12-06T19:17:47Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -115,7 +115,8 @@
    "published": "2026-12-06T17:22:53Z",
    "clubs": [
     "twente"
-   ]
+   ],
+   "player": null
   },
   {
    "id": "56d17e3f3255",
@@ -125,7 +126,8 @@
    "published": "2026-12-06T12:02:00Z",
    "clubs": [
     "fortuna"
-   ]
+   ],
+   "player": null
   },
   {
    "id": "e921574d0c61",
