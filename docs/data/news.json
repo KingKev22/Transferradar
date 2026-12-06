@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T21:08:11Z",
+ "updated": "2026-12-06T22:07:38Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -108,6 +108,50 @@
  ],
  "items": [
   {
+   "id": "14f5b0bf61f8",
+   "title": "Kenneth Perez trekt vernietigende conclusie over Feyenoord: 'Hopeloos elftal'",
+   "source": "FCUpdate",
+   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/kenneth-perez-trekt-vernietigende-conclusie-over-feyenoord-hopeloos-elftal",
+   "published": "2026-12-06T21:23:29Z",
+   "clubs": [
+    "feyenoord"
+   ],
+   "player": {
+    "name": "Kenneth Pérez",
+    "qid": "Q525400",
+    "photo": {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Kenneth_Perez.jpg/500px-Kenneth_Perez.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Kenneth_Perez.jpg/500px-Kenneth_Perez.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Kenneth_Perez.jpg",
+     "artist": "Paul Blank",
+     "license": "CC BY 2.5",
+     "license_url": "https://creativecommons.org/licenses/by/2.5"
+    }
+   }
+  },
+  {
+   "id": "664e2c790c87",
+   "title": "Van der Vaart waarschuwt Ajax: 'Dan maakt hij geen grote transfer'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2167056/rafael-van-der-vaart-waarschuwt-ajax-voor-positiewissel-youri-baas.html",
+   "published": "2026-12-06T21:09:00Z",
+   "clubs": [
+    "ajax"
+   ],
+   "player": {
+    "name": "Rafael van der Vaart",
+    "qid": "Q163974",
+    "photo": {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Rafael_van_der_Vaart_Holland_crop.jpg/500px-Rafael_van_der_Vaart_Holland_crop.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Rafael_van_der_Vaart_Holland_crop.jpg/500px-Rafael_van_der_Vaart_Holland_crop.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Rafael_van_der_Vaart_Holland_crop.jpg",
+     "artist": "Tsutomu Takasu",
+     "license": "CC BY 2.0",
+     "license_url": "https://creativecommons.org/licenses/by/2.0"
+    }
+   }
+  },
+  {
    "id": "b0f91129602a",
    "title": "Perez haalt hard uit naar Míchel na beelden bij Ajax: 'Compleet crazy'",
    "source": "Voetbalprimeur",
@@ -115,7 +159,19 @@
    "published": "2026-12-06T20:27:11Z",
    "clubs": [
     "ajax"
-   ]
+   ],
+   "player": {
+    "name": "Míchel",
+    "photo": {
+     "artist": "HulkMadridista",
+     "license": "CC BY-SA 3.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Michel09.jpg",
+     "src": "https://upload.wikimedia.org/wikipedia/commons/9/90/Michel09.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/9/90/Michel09.jpg"
+    },
+    "qid": "Q558689"
+   }
   },
   {
    "id": "1b16ddfaa633",
@@ -1484,7 +1540,18 @@
    "clubs": [
     "feyenoord"
    ],
-   "player": null
+   "player": {
+    "name": "Kenneth Pérez",
+    "qid": "Q525400",
+    "photo": {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Kenneth_Perez.jpg/500px-Kenneth_Perez.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Kenneth_Perez.jpg/500px-Kenneth_Perez.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Kenneth_Perez.jpg",
+     "artist": "Paul Blank",
+     "license": "CC BY 2.5",
+     "license_url": "https://creativecommons.org/licenses/by/2.5"
+    }
+   }
   },
   {
    "id": "5071eda015c7",
@@ -1564,7 +1631,18 @@
     "ajax",
     "feyenoord"
    ],
-   "player": null
+   "player": {
+    "name": "Kenneth Pérez",
+    "qid": "Q525400",
+    "photo": {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Kenneth_Perez.jpg/500px-Kenneth_Perez.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Kenneth_Perez.jpg/500px-Kenneth_Perez.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Kenneth_Perez.jpg",
+     "artist": "Paul Blank",
+     "license": "CC BY 2.5",
+     "license_url": "https://creativecommons.org/licenses/by/2.5"
+    }
+   }
   },
   {
    "id": "f7c9e7f1e79b",
