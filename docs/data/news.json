@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T22:07:38Z",
+ "updated": "2026-12-06T23:04:42Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -107,6 +107,26 @@
   }
  ],
  "items": [
+  {
+   "id": "fcc1ab3d42bb",
+   "title": "Ajax-spits Tolu blokkeerde auto vanwege transfer: 'Hoe weet jij dat?!'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2166937/ajax-spits-tolu-blokkeerde-auto-van-genkse-ceo-voor-transfer-naar-wolves.html",
+   "published": "2026-12-06T23:02:00Z",
+   "clubs": [
+    "ajax"
+   ]
+  },
+  {
+   "id": "f0bfd133d0f2",
+   "title": "Ünüvar ziet gehuurde concurrent kans krijgen bij Ajax 1: 'Ik doe het goed'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2167138/emre-unuvar-over-kans-concurrent-diego-pugno-bij-ajax-1.html",
+   "published": "2026-12-06T22:59:00Z",
+   "clubs": [
+    "ajax"
+   ]
+  },
   {
    "id": "14f5b0bf61f8",
    "title": "Kenneth Perez trekt vernietigende conclusie over Feyenoord: 'Hopeloos elftal'",
