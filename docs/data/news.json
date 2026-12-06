@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T19:17:47Z",
+ "updated": "2026-12-06T21:08:11Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -107,6 +107,16 @@
   }
  ],
  "items": [
+  {
+   "id": "b0f91129602a",
+   "title": "Perez haalt hard uit naar Míchel na beelden bij Ajax: 'Compleet crazy'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2167085/perez-haalt-hard-uit-naar-michel-na-beelden-bij-ajax.html",
+   "published": "2026-12-06T20:27:11Z",
+   "clubs": [
+    "ajax"
+   ]
+  },
   {
    "id": "1b16ddfaa633",
    "title": "Zerrouki haalt hard uit na pijnlijke nederlaag FC Twente: 'Onacceptabel'",
