@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T23:59:35Z",
+ "updated": "2026-12-06T06:15:29Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -107,6 +107,16 @@
   }
  ],
  "items": [
+  {
+   "id": "e921574d0c61",
+   "title": "Bosnische media hopen op vertrek van Ivan Perisic bij PSV",
+   "source": "FCUpdate",
+   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/psv-ivan-perisic-transfer-as-roma-esmir-bajraktarevic",
+   "published": "2026-12-06T05:25:00Z",
+   "clubs": [
+    "psv"
+   ]
+  },
   {
    "id": "c010de097d6d",
    "title": "Koopmeiners haalt uit naar Gözübüyük na AZ-nederlaag: 'Word daar schijtziek van'",
