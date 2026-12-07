@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T21:19:36Z",
+ "updated": "2026-12-07T23:23:39Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -107,6 +107,16 @@
   }
  ],
  "items": [
+  {
+   "id": "41ecee663d22",
+   "title": "Ajax hoeft volgens huurling niet te vrezen in België: 'Moeten hier overheen lopen'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2167557/don-angelo-konadu-voorspelt-zege-ajax-op-stvv-in-conference-league.html",
+   "published": "2026-12-07T22:57:00Z",
+   "clubs": [
+    "ajax"
+   ]
+  },
   {
    "id": "7e8a48cd3cd1",
    "title": "Boulahrouz haalt snoeihard uit: 'Feyenoord-ploeggenoten slaan hem bewust over'",
