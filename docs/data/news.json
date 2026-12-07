@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T15:29:37Z",
+ "updated": "2026-12-07T17:23:22Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -107,6 +107,16 @@
   }
  ],
  "items": [
+  {
+   "id": "a8f387db4f97",
+   "title": "Feyenoord zonder Hadj Moussa naar Noorwegen, Zechiël keert terug",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2167452/feyenoord-mist-anis-hadj-moussa-tegen-viking.html",
+   "published": "2026-12-07T16:42:00Z",
+   "clubs": [
+    "feyenoord"
+   ]
+  },
   {
    "id": "0c6359a7563a",
    "title": "Transfervrije Paal duikt op bij PEC Zwolle en traint mee met beloften",
