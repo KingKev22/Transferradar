@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T19:50:17Z",
+ "updated": "2026-12-07T21:19:36Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -107,6 +107,39 @@
   }
  ],
  "items": [
+  {
+   "id": "7e8a48cd3cd1",
+   "title": "Boulahrouz haalt snoeihard uit: 'Feyenoord-ploeggenoten slaan hem bewust over'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2167543/boulahrouz-janssen-en-gullit-bekritiseren-spits-ferri-en-feyenoord-voorhoede.html",
+   "published": "2026-12-07T21:15:53Z",
+   "clubs": [
+    "feyenoord"
+   ],
+   "player": {
+    "name": "Khalid Boulahrouz",
+    "qid": "Q191848",
+    "photo": {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Khalid_Boulahrouz.jpg/500px-Khalid_Boulahrouz.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Khalid_Boulahrouz.jpg/500px-Khalid_Boulahrouz.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Khalid_Boulahrouz.jpg",
+     "artist": "Paul Blank",
+     "license": "CC BY 2.5",
+     "license_url": "https://creativecommons.org/licenses/by/2.5"
+    }
+   }
+  },
+  {
+   "id": "1c0d29e94ec4",
+   "title": "Tolu speelde rol bij vertrek Ajax-talent: 'Dat was ook al fijn om te horen'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2167454/don-angelo-konadu-kreeg-transferadvies-van-ajax-spits-tolu-arokodare.html",
+   "published": "2026-12-07T19:59:00Z",
+   "clubs": [
+    "ajax"
+   ],
+   "player": null
+  },
   {
    "id": "26accf148148",
    "title": "'NAC wil meewerken aan vroegtijdig vertrek van voormalig Ajax-parel'",

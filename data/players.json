@@ -133,6 +133,21 @@
   "checked": "2026-12-04T19:35:18+00:00",
   "player": null
  },
+ "boulahrouz|feyenoord": {
+  "checked": "2026-12-07T21:19:41+00:00",
+  "player": {
+   "name": "Khalid Boulahrouz",
+   "photo": {
+    "artist": "Paul Blank",
+    "license": "CC BY 2.5",
+    "license_url": "https://creativecommons.org/licenses/by/2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Khalid_Boulahrouz.jpg",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Khalid_Boulahrouz.jpg/500px-Khalid_Boulahrouz.jpg",
+    "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Khalid_Boulahrouz.jpg/500px-Khalid_Boulahrouz.jpg"
+   },
+   "qid": "Q191848"
+  }
+ },
  "brandt|ajax": {
   "checked": "2026-12-04T19:35:13+00:00",
   "player": null
