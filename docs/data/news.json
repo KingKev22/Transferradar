@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T17:23:22Z",
+ "updated": "2026-12-07T19:50:17Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -108,6 +108,28 @@
  ],
  "items": [
   {
+   "id": "26accf148148",
+   "title": "'NAC wil meewerken aan vroegtijdig vertrek van voormalig Ajax-parel'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2167483/gabriel-misehouy-lijkt-nac-breda-vroegtijdig-te-verlaten.html",
+   "published": "2026-12-07T17:53:00Z",
+   "clubs": [
+    "ajax"
+   ],
+   "player": null
+  },
+  {
+   "id": "e795b12ce76f",
+   "title": "NAC werkt mee aan versneld vertrek van voormalig Ajax-talent Misehouy",
+   "source": "VI",
+   "link": "https://www.vi.nl/nieuws/voormalig-ajax-talent-misehouy-ook-bij-nac-op-dood-spoor",
+   "published": "2026-12-07T17:37:00Z",
+   "clubs": [
+    "ajax"
+   ],
+   "player": null
+  },
+  {
    "id": "a8f387db4f97",
    "title": "Feyenoord zonder Hadj Moussa naar Noorwegen, Zechiël keert terug",
    "source": "Voetbalprimeur",
@@ -115,7 +137,8 @@
    "published": "2026-12-07T16:42:00Z",
    "clubs": [
     "feyenoord"
-   ]
+   ],
+   "player": null
   },
   {
    "id": "0c6359a7563a",
@@ -125,7 +148,8 @@
    "published": "2026-12-07T15:29:29Z",
    "clubs": [
     "pec"
-   ]
+   ],
+   "player": null
   },
   {
    "id": "578b4a72642c",
