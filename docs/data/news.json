@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T13:46:12Z",
+ "updated": "2026-12-07T15:29:37Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -107,6 +107,16 @@
   }
  ],
  "items": [
+  {
+   "id": "0c6359a7563a",
+   "title": "Transfervrije Paal duikt op bij PEC Zwolle en traint mee met beloften",
+   "source": "VI",
+   "link": "https://www.vi.nl/nieuws/transfervrije-paal-duikt-op-bij-pec-zwolle-en-traint-mee-met-beloften",
+   "published": "2026-12-07T15:29:29Z",
+   "clubs": [
+    "pec"
+   ]
+  },
   {
    "id": "578b4a72642c",
    "title": "Mark van Bommel acht kans groot dat De Bruyne in januari vertrekt: \"Zou bij PSV passen\"",
