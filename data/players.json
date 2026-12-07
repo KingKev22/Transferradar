@@ -781,6 +781,21 @@
   "checked": "2026-11-28T13:24:39+00:00",
   "player": null
  },
+ "mark van bommel": {
+  "checked": "2026-12-07T13:46:16+00:00",
+  "player": {
+   "name": "Mark van Bommel",
+   "photo": {
+    "artist": "Original: TBWABusted Derivative work: Kochel86",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:2010_Mark_van_Bommel.jpg_(cropped).jpg",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/2010_Mark_van_Bommel.jpg_%28cropped%29.jpg/500px-2010_Mark_van_Bommel.jpg_%28cropped%29.jpg",
+    "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/2010_Mark_van_Bommel.jpg_%28cropped%29.jpg/500px-2010_Mark_van_Bommel.jpg_%28cropped%29.jpg"
+   },
+   "qid": "Q151853"
+  }
+ },
  "merk|fortuna": {
   "checked": "2026-11-18T16:23:15+00:00",
   "player": null

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T00:01:55Z",
+ "updated": "2026-12-07T13:46:12Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -107,6 +107,28 @@
   }
  ],
  "items": [
+  {
+   "id": "578b4a72642c",
+   "title": "Mark van Bommel acht kans groot dat De Bruyne in januari vertrekt: \"Zou bij PSV passen\"",
+   "source": "ESPN",
+   "link": "https://www.espn.nl/voetbal/artikel/_/id/17612073/van-bommel-acht-kans-groot-dat-de-bruyne-in-januari-vertrekt-bij-napoli-en-ziet-psv-passen",
+   "published": "2026-12-07T08:37:34Z",
+   "clubs": [
+    "psv"
+   ],
+   "player": {
+    "name": "Mark van Bommel",
+    "qid": "Q151853",
+    "photo": {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/2010_Mark_van_Bommel.jpg_%28cropped%29.jpg/500px-2010_Mark_van_Bommel.jpg_%28cropped%29.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/2010_Mark_van_Bommel.jpg_%28cropped%29.jpg/500px-2010_Mark_van_Bommel.jpg_%28cropped%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:2010_Mark_van_Bommel.jpg_(cropped).jpg",
+     "artist": "Original: TBWABusted Derivative work: Kochel86",
+     "license": "CC BY 2.0",
+     "license_url": "https://creativecommons.org/licenses/by/2.0"
+    }
+   }
+  },
   {
    "id": "fcc1ab3d42bb",
    "title": "Ajax-spits Tolu blokkeerde auto vanwege transfer: 'Hoe weet jij dat?!'",
