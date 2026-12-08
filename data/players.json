@@ -246,6 +246,21 @@
   "checked": "2026-12-04T08:42:58+00:00",
   "player": null
  },
+ "declan rice": {
+  "checked": "2026-12-08T11:20:15+00:00",
+  "player": {
+   "name": "Declan Rice",
+   "photo": {
+    "artist": "Bryan Berlin",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Declan_Rice_England_v_Ghana_23_June_2026-150_(cropped).jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Declan_Rice_England_v_Ghana_23_June_2026-150_%28cropped%29.jpg/960px-Declan_Rice_England_v_Ghana_23_June_2026-150_%28cropped%29.jpg",
+    "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Declan_Rice_England_v_Ghana_23_June_2026-150_%28cropped%29.jpg/500px-Declan_Rice_England_v_Ghana_23_June_2026-150_%28cropped%29.jpg"
+   },
+   "qid": "Q30007142"
+  }
+ },
  "details|willem2": {
   "checked": "2026-12-05T17:10:29+00:00",
   "player": null
@@ -490,6 +505,10 @@
  },
  "hard|ajax": {
   "checked": "2026-12-03T03:55:07+00:00",
+  "player": null
+ },
+ "hebben|ajax": {
+  "checked": "2026-12-08T11:20:17+00:00",
   "player": null
  },
  "heb|fortuna": {
@@ -790,6 +809,10 @@
  },
  "maes|willem2": {
   "checked": "2026-12-03T18:18:18+00:00",
+  "player": null
+ },
+ "mag|twente": {
+  "checked": "2026-12-08T11:20:26+00:00",
   "player": null
  },
  "man utd": {
@@ -1139,6 +1162,10 @@
   "checked": "2026-11-18T03:10:26+00:00",
   "player": null
  },
+ "situaties|psv": {
+  "checked": "2026-12-08T11:20:27+00:00",
+  "player": null
+ },
  "slot|ajax,feyenoord": {
   "checked": "2026-11-27T11:12:18+00:00",
   "player": null
@@ -1161,6 +1188,10 @@
  },
  "steijn|feyenoord": {
   "checked": "2026-12-05T22:05:35+00:00",
+  "player": null
+ },
+ "stewart|psv": {
+  "checked": "2026-12-08T11:20:20+00:00",
   "player": null
  },
  "streppel|willem2": {
@@ -1367,6 +1398,10 @@
   "checked": "2026-11-19T21:09:52+00:00",
   "player": null
  },
+ "verbeek|twente": {
+  "checked": "2026-12-08T11:20:24+00:00",
+  "player": null
+ },
  "vermoedelijke|feyenoord": {
   "checked": "2026-11-20T18:14:45+00:00",
   "player": null
@@ -1469,6 +1504,10 @@
  },
  "zijn|cambuur": {
   "checked": "2026-11-28T13:24:36+00:00",
+  "player": null
+ },
+ "zijn|psv": {
+  "checked": "2026-12-08T11:20:22+00:00",
   "player": null
  },
  "zonder|fortuna": {

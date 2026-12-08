@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T09:34:27Z",
+ "updated": "2026-12-08T11:20:09Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -108,6 +108,28 @@
  ],
  "items": [
   {
+   "id": "ce5e0736dc35",
+   "title": "TransferTalk | Declan Rice langer bij Arsenal, Cambuur-aanvoerder verlengt contract",
+   "source": "AD",
+   "link": "https://www.ad.nl/voetbal/transfertalk-declan-rice-langer-bij-arsenal-cambuur-aanvoerder-verlengt-contract~abfbf81f/",
+   "published": "2026-12-08T11:13:00Z",
+   "clubs": [
+    "cambuur"
+   ],
+   "player": {
+    "name": "Declan Rice",
+    "qid": "Q30007142",
+    "photo": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Declan_Rice_England_v_Ghana_23_June_2026-150_%28cropped%29.jpg/960px-Declan_Rice_England_v_Ghana_23_June_2026-150_%28cropped%29.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Declan_Rice_England_v_Ghana_23_June_2026-150_%28cropped%29.jpg/500px-Declan_Rice_England_v_Ghana_23_June_2026-150_%28cropped%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Declan_Rice_England_v_Ghana_23_June_2026-150_(cropped).jpg",
+     "artist": "Bryan Berlin",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+   }
+  },
+  {
    "id": "740dd1248112",
    "title": "Cruijff reageert op transfergeruchten rond Ajax: 'Hebben niet met hen gesproken'",
    "source": "Voetbalprimeur",
@@ -115,7 +137,12 @@
    "published": "2026-12-08T09:22:53Z",
    "clubs": [
     "ajax"
-   ]
+   ],
+   "player": {
+    "name": "Jesjua Angoy i Cruijff",
+    "photo": null,
+    "qid": "Q16727324"
+   }
   },
   {
    "id": "a3380eced768",
@@ -125,7 +152,8 @@
    "published": "2026-12-08T09:05:00Z",
    "clubs": [
     "psv"
-   ]
+   ],
+   "player": null
   },
   {
    "id": "8eea60c7af19",
@@ -135,7 +163,19 @@
    "published": "2026-12-08T08:59:38Z",
    "clubs": [
     "twente"
-   ]
+   ],
+   "player": {
+    "name": "Gertjan Verbeek",
+    "photo": {
+     "artist": "Садовников Дмитрий",
+     "license": "CC BY-SA 3.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Gertjan_Verbeek_2012.jpg",
+     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Gertjan_Verbeek_2012.jpg/500px-Gertjan_Verbeek_2012.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Gertjan_Verbeek_2012.jpg/500px-Gertjan_Verbeek_2012.jpg"
+    },
+    "qid": "Q1094306"
+   }
   },
   {
    "id": "062a6998e840",
@@ -145,7 +185,19 @@
    "published": "2026-12-08T08:18:07Z",
    "clubs": [
     "psv"
-   ]
+   ],
+   "player": {
+    "name": "Kevin De Bruyne",
+    "photo": {
+     "artist": "Bryan Berlin",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_(cropped).jpg",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/960px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/500px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg"
+    },
+    "qid": "Q357984"
+   }
   },
   {
    "id": "ffc15fd89584",
@@ -155,7 +207,12 @@
    "published": "2026-12-08T08:13:38Z",
    "clubs": [
     "ajax"
-   ]
+   ],
+   "player": {
+    "name": "Jesjua Angoy i Cruijff",
+    "photo": null,
+    "qid": "Q16727324"
+   }
   },
   {
    "id": "c9f429536216",
@@ -165,7 +222,8 @@
    "published": "2026-12-08T07:34:12Z",
    "clubs": [
     "psv"
-   ]
+   ],
+   "player": null
   },
   {
    "id": "35af7e2c3a83",
@@ -175,7 +233,8 @@
    "published": "2026-12-08T06:44:00Z",
    "clubs": [
     "psv"
-   ]
+   ],
+   "player": null
   },
   {
    "id": "41ecee663d22",
