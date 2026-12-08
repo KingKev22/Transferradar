@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T15:24:55Z",
+ "updated": "2026-12-08T17:26:24Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -107,6 +107,76 @@
   }
  ],
  "items": [
+  {
+   "id": "fbe7b806860f",
+   "title": "Vader De Bruyne laat zich uit over interesse van PSV: 'Wat er precies speelt...'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2167823/vader-de-bruyne-reageert-op-psv-geruchten.html",
+   "published": "2026-12-08T17:18:05Z",
+   "clubs": [
+    "psv"
+   ]
+  },
+  {
+   "id": "d7fce2cddcba",
+   "title": "Stewart 'heel blij' met twee PSV-vertrekkers: 'Dat is alleen maar reclame'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2167845/stewart-heel-blij-met-veerman-en-saibari.html",
+   "published": "2026-12-08T17:12:18Z",
+   "clubs": [
+    "psv"
+   ]
+  },
+  {
+   "id": "5245592dd08c",
+   "title": "De Bruyne senior gaat in op situatie bij Napoli en interesse van PSV",
+   "source": "VI",
+   "link": "https://www.vi.nl/nieuws/de-bruyne-senior-gaat-in-op-situatie-bij-napoli-en-interesse-van-psv",
+   "published": "2026-12-08T16:21:00Z",
+   "clubs": [
+    "psv"
+   ]
+  },
+  {
+   "id": "1dfbe30a4532",
+   "title": "Van afgeketste transfer naar PSV-basis: 'Dit is de mooiste club van Nederland'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2167828/van-afgeketste-transfer-naar-psv-basis-obispo-legt-uit.html",
+   "published": "2026-12-08T16:11:38Z",
+   "clubs": [
+    "psv"
+   ]
+  },
+  {
+   "id": "62befee21998",
+   "title": "PSV-iconen pikken er één speler uit: 'Hij verdient een contractverlenging'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2167819/willy-en-rene-van-de-kerkhof-lovend-over-psv-verdediger-obispo.html",
+   "published": "2026-12-08T15:59:50Z",
+   "clubs": [
+    "psv"
+   ]
+  },
+  {
+   "id": "007ad5716aa8",
+   "title": "'Erik ten Hag wil bij FC Twente smaakmaker gaan belonen met nieuw contract'",
+   "source": "FCUpdate",
+   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/fc-twente-daouda-weidmann-nieuw-contract-erik-ten-hag",
+   "published": "2026-12-08T15:31:02Z",
+   "clubs": [
+    "twente"
+   ]
+  },
+  {
+   "id": "ab59dee9c5e9",
+   "title": "Vader van PSV-target De Bruyne duidelijk: 'Die beloftes zijn er niet van gekomen'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2167810/vader-van-psv-target-de-bruyne-schetst-moeilijke-situatie-bij-napoli.html",
+   "published": "2026-12-08T15:27:00Z",
+   "clubs": [
+    "psv"
+   ]
+  },
   {
    "id": "5cbbb34406f5",
    "title": "PSV-trainer Bosz trekt aan de bel: 'Dan zal je ertegen moeten optreden'",
