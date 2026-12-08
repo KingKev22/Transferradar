@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T19:25:46Z",
+ "updated": "2026-12-08T21:11:33Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -107,6 +107,28 @@
   }
  ],
  "items": [
+  {
+   "id": "565c91f77c99",
+   "title": "Feyenoord-aanvoerder Luciano Valente haalt woest uit: \"Zo ontzettend slap!\"",
+   "source": "FCUpdate",
+   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/feyenoord-aanvoerder-luciano-valente-haalt-woest-uit-zo-ontzettend-slap",
+   "published": "2026-12-08T19:55:02Z",
+   "clubs": [
+    "feyenoord"
+   ],
+   "player": {
+    "name": "Luciano Valente",
+    "photo": {
+     "artist": "Bé Speelman",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Luciano_valente-1662326033.jpg",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Luciano_valente-1662326033.jpg/960px-Luciano_valente-1662326033.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Luciano_valente-1662326033.jpg/500px-Luciano_valente-1662326033.jpg"
+    },
+    "qid": "Q113548346"
+   }
+  },
   {
    "id": "78601bdb9f5a",
    "title": "Vader van PSV-target Kevin De Bruyne is kritisch op Napoli en uit zich over toekomst van zijn zoon",
