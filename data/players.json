@@ -15,8 +15,16 @@
   "checked": "2026-12-01T08:52:26+00:00",
   "player": null
  },
+ "adelgaard|twente": {
+  "checked": "2026-12-08T15:25:11+00:00",
+  "player": null
+ },
  "ajacieden|ajax": {
   "checked": "2026-11-29T09:10:37+00:00",
+  "player": null
+ },
+ "alfred|nec": {
+  "checked": "2026-12-08T15:25:15+00:00",
   "player": null
  },
  "algehele|feyenoord": {
@@ -64,6 +72,10 @@
  },
  "arena|ajax": {
   "checked": "2026-11-25T22:19:41+00:00",
+  "player": null
+ },
+ "armenie|nec": {
+  "checked": "2026-12-08T15:25:13+00:00",
   "player": null
  },
  "auxerre|az": {
@@ -131,6 +143,10 @@
  },
  "bosz|az": {
   "checked": "2026-12-04T19:35:18+00:00",
+  "player": null
+ },
+ "bosz|psv": {
+  "checked": "2026-12-08T15:24:59+00:00",
   "player": null
  },
  "boulahrouz|feyenoord": {
@@ -211,6 +227,10 @@
   "checked": "2026-11-19T01:36:56+00:00",
   "player": null
  },
+ "dan|psv": {
+  "checked": "2026-12-08T15:25:02+00:00",
+  "player": null
+ },
  "dan|twente": {
   "checked": "2026-12-01T08:52:25+00:00",
   "player": null
@@ -278,6 +298,14 @@
     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Dick_lukkien-1702301307.JPG/500px-Dick_lukkien-1702301307.JPG"
    },
    "qid": "Q20972402"
+  }
+ },
+ "dick schreuder": {
+  "checked": "2026-12-08T15:25:18+00:00",
+  "player": {
+   "name": "Dick Schreuder",
+   "photo": null,
+   "qid": "Q2212041"
   }
  },
  "doel|excelsior": {
@@ -540,7 +568,7 @@
   "player": null
  },
  "hij|psv": {
-  "checked": "2026-11-24T04:21:59+00:00",
+  "checked": "2026-12-08T15:25:05+00:00",
   "player": null
  },
  "hij|twente": {
@@ -1347,6 +1375,10 @@
   "checked": "2026-12-07T00:02:01+00:00",
   "player": null
  },
+ "vader kevin de bruyne": {
+  "checked": "2026-12-08T15:25:03+00:00",
+  "player": null
+ },
  "van bommel|psv": {
   "checked": "2026-12-04T22:12:17+00:00",
   "player": null
@@ -1388,6 +1420,10 @@
  },
  "van persie|feyenoord": {
   "checked": "2026-11-24T22:17:35+00:00",
+  "player": null
+ },
+ "van rooij|twente": {
+  "checked": "2026-12-08T15:25:07+00:00",
   "player": null
  },
  "vaz|psv": {
@@ -1444,6 +1480,10 @@
  },
  "was|az": {
   "checked": "2026-12-04T19:35:21+00:00",
+  "player": null
+ },
+ "weghorst|twente": {
+  "checked": "2026-12-08T15:25:09+00:00",
   "player": null
  },
  "wellicht|ajax,feyenoord": {

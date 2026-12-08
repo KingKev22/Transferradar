@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T13:42:06Z",
+ "updated": "2026-12-08T15:24:55Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -108,6 +108,39 @@
  ],
  "items": [
   {
+   "id": "5cbbb34406f5",
+   "title": "PSV-trainer Bosz trekt aan de bel: 'Dan zal je ertegen moeten optreden'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/videos/2167700/peter-bosz-spreekt-zich-uit-over-vuurwerkproblemen-en-uitsupporters.html",
+   "published": "2026-12-08T15:00:06Z",
+   "clubs": [
+    "psv"
+   ],
+   "player": null
+  },
+  {
+   "id": "4cc7a47fd6e7",
+   "title": "'Ten Hag wil Twente-uitblinker belonen met nieuw contract, géén afkoopclausule'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2167785/fc-twente-wil-daouda-weidmann-belonen-met-nieuw-contract.html",
+   "published": "2026-12-08T14:21:00Z",
+   "clubs": [
+    "twente"
+   ],
+   "player": {
+    "name": "Erik ten Hag",
+    "photo": {
+     "artist": "Olga Shcherbytska",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D1%82%D0%B0%D1%8F_%D1%82%D1%80%D0%B5%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B0_%C2%AB%D0%90%D1%8F%D0%BA%D1%81%D0%B0%C2%BB_%D0%BF%D0%B5%D1%80%D0%B5%D0%B4_%D0%BC%D0%B0%D1%82%D1%87%D0%B5%D0%BC_%D1%81_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB._27_%D0%B0%D0%B2%D0%B3%D1%83%D1%81%D1%82%D0%B0_2018_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_900304_(Erik_ten_Hag).jpg",
+     "src": "https://upload.wikimedia.org/wikipedia/commons/f/fc/%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D1%82%D0%B0%D1%8F_%D1%82%D1%80%D0%B5%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B0_%C2%AB%D0%90%D1%8F%D0%BA%D1%81%D0%B0%C2%BB_%D0%BF%D0%B5%D1%80%D0%B5%D0%B4_%D0%BC%D0%B0%D1%82%D1%87%D0%B5%D0%BC_%D1%81_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB._27_%D0%B0%D0%B2%D0%B3%D1%83%D1%81%D1%82%D0%B0_2018_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_900304_%28Erik_ten_Hag%29.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/f/fc/%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D1%82%D0%B0%D1%8F_%D1%82%D1%80%D0%B5%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B0_%C2%AB%D0%90%D1%8F%D0%BA%D1%81%D0%B0%C2%BB_%D0%BF%D0%B5%D1%80%D0%B5%D0%B4_%D0%BC%D0%B0%D1%82%D1%87%D0%B5%D0%BC_%D1%81_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB._27_%D0%B0%D0%B2%D0%B3%D1%83%D1%81%D1%82%D0%B0_2018_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_900304_%28Erik_ten_Hag%29.jpg"
+    },
+    "qid": "Q2844569"
+   }
+  },
+  {
    "id": "c3a55a3c772c",
    "title": "Vader Kevin De Bruyne reageert op geruchten over PSV: 'Hij heeft gezegd dat...'",
    "source": "FCUpdate",
@@ -115,7 +148,8 @@
    "published": "2026-12-08T13:20:47Z",
    "clubs": [
     "psv"
-   ]
+   ],
+   "player": null
   },
   {
    "id": "6ad85a741a92",
@@ -125,7 +159,8 @@
    "published": "2026-12-08T12:25:28Z",
    "clubs": [
     "twente"
-   ]
+   ],
+   "player": null
   },
   {
    "id": "e3e3acc429da",
@@ -135,7 +170,8 @@
    "published": "2026-12-08T11:43:50Z",
    "clubs": [
     "nec"
-   ]
+   ],
+   "player": null
   },
   {
    "id": "89e833722385",
@@ -145,7 +181,12 @@
    "published": "2026-12-08T11:30:20Z",
    "clubs": [
     "nec"
-   ]
+   ],
+   "player": {
+    "name": "Dick Schreuder",
+    "qid": "Q2212041",
+    "photo": null
+   }
   },
   {
    "id": "ce5e0736dc35",
