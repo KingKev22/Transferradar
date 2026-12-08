@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T01:43:08Z",
+ "updated": "2026-12-08T07:45:08Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -107,6 +107,26 @@
   }
  ],
  "items": [
+  {
+   "id": "c9f429536216",
+   "title": "PSV grijpt in na mislukte transfers en wijzigt werkwijze: 'Situaties voorkomen'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2167593/stewart-wijzigt-beleid-psv-na-mislukte-transfers.html",
+   "published": "2026-12-08T07:34:12Z",
+   "clubs": [
+    "psv"
+   ]
+  },
+  {
+   "id": "35af7e2c3a83",
+   "title": "PSV heeft beleid gewijzigd na vier uitgaande transfers die alsnog stukliepen na de medische keuring",
+   "source": "De Telegraaf",
+   "link": "https://www.telegraaf.nl/sport/voetbal/psv-heeft-beleid-gewijzigd-na-vier-uitgaande-transfers-die-alsnog-stukliepen-na-de-medische-keuring/165699126.html",
+   "published": "2026-12-08T06:44:00Z",
+   "clubs": [
+    "psv"
+   ]
+  },
   {
    "id": "41ecee663d22",
    "title": "Ajax hoeft volgens huurling niet te vrezen in België: 'Moeten hier overheen lopen'",
