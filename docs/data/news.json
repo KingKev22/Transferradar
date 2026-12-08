@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T11:20:09Z",
+ "updated": "2026-12-08T13:42:06Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -107,6 +107,46 @@
   }
  ],
  "items": [
+  {
+   "id": "c3a55a3c772c",
+   "title": "Vader Kevin De Bruyne reageert op geruchten over PSV: 'Hij heeft gezegd dat...'",
+   "source": "FCUpdate",
+   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/kevin-de-bruyne-psv-transfer-vader-napoli",
+   "published": "2026-12-08T13:20:47Z",
+   "clubs": [
+    "psv"
+   ]
+  },
+  {
+   "id": "6ad85a741a92",
+   "title": "Weghorst, Van Rooij en Adelgaard tot de winterstop uitgeschakeld bij FC Twente",
+   "source": "NU.nl",
+   "link": "https://www.nu.nl/voetbal/6419183/weghorst-van-rooij-en-adelgaard-tot-de-winterstop-uitgeschakeld-bij-fc-twente.html",
+   "published": "2026-12-08T12:25:28Z",
+   "clubs": [
+    "twente"
+   ]
+  },
+  {
+   "id": "e3e3acc429da",
+   "title": "NEC zonder Schreuder naar Armenië, ook broer Alfred keert terug naar Nederland",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2167693/dick-schreuder-vanwege-familieomstandigheden-niet-met-nec-naar-armenie.html",
+   "published": "2026-12-08T11:43:50Z",
+   "clubs": [
+    "nec"
+   ]
+  },
+  {
+   "id": "89e833722385",
+   "title": "Dick Schreuder vanwege familie-omstandigheden niet met NEC mee naar Armenië, broer Alfred keert terug uit Turkije",
+   "source": "De Telegraaf",
+   "link": "https://www.telegraaf.nl/sport/voetbal/dick-schreuder-vanwege-familie-omstandigheden-niet-met-nec-mee-naar-armenie-broer-alfred-keert-terug-uit-turkije/165716282.html",
+   "published": "2026-12-08T11:30:20Z",
+   "clubs": [
+    "nec"
+   ]
+  },
   {
    "id": "ce5e0736dc35",
    "title": "TransferTalk | Declan Rice langer bij Arsenal, Cambuur-aanvoerder verlengt contract",
