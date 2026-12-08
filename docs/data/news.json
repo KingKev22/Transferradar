@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T07:45:08Z",
+ "updated": "2026-12-08T09:34:27Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -107,6 +107,56 @@
   }
  ],
  "items": [
+  {
+   "id": "740dd1248112",
+   "title": "Cruijff reageert op transfergeruchten rond Ajax: 'Hebben niet met hen gesproken'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2167635/cruijff-reageert-op-geruchten-over-bisiwu-en-baas-rond-ajax.html",
+   "published": "2026-12-08T09:22:53Z",
+   "clubs": [
+    "ajax"
+   ]
+  },
+  {
+   "id": "a3380eced768",
+   "title": "Stewart baalt van één PSV-transfer: 'Zijn situatie is wel tegengevallen...'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2167623/psv-directeur-stewart-baalt-van-situatie-van-sami-ouaissa.html",
+   "published": "2026-12-08T09:05:00Z",
+   "clubs": [
+    "psv"
+   ]
+  },
+  {
+   "id": "8eea60c7af19",
+   "title": "Verbeek haalt uit na uitspraken Twente-uitblinker: 'Mag geen excuus zijn'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2167613/verbeek-werpt-uitspraken-zerrouki-van-tafel.html",
+   "published": "2026-12-08T08:59:38Z",
+   "clubs": [
+    "twente"
+   ]
+  },
+  {
+   "id": "062a6998e840",
+   "title": "'PSV favoriet om De Bruyne te contracteren, kans op winters vertrek enorm hoog'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2167601/romano-psv-favoriet-voor-kevin-de-bruyne.html",
+   "published": "2026-12-08T08:18:07Z",
+   "clubs": [
+    "psv"
+   ]
+  },
+  {
+   "id": "ffc15fd89584",
+   "title": "Cruijff spreekt zich uit over Ajax-huurling: 'We hopen hem hier te houden'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2167605/cruijff-over-ter-stegen-en-zijn-toekomst-bij-ajax.html",
+   "published": "2026-12-08T08:13:38Z",
+   "clubs": [
+    "ajax"
+   ]
+  },
   {
    "id": "c9f429536216",
    "title": "PSV grijpt in na mislukte transfers en wijzigt werkwijze: 'Situaties voorkomen'",
