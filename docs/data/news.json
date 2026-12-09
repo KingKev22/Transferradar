@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T15:08:23Z",
+ "updated": "2026-12-09T16:58:39Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -107,6 +107,46 @@
   }
  ],
  "items": [
+  {
+   "id": "73d65b2a3a38",
+   "title": "PSV O19 trekt aan het kortste eind in doelpuntenfestijn tegen Atlético Madrid",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2168052/psv-o19-verliest-van-atletico-madrid-in-de-youth-league.html",
+   "published": "2026-12-09T16:56:00Z",
+   "clubs": [
+    "psv"
+   ]
+  },
+  {
+   "id": "2c9278714d1c",
+   "title": "'Ajax moet plots vrezen voor vertrek doorgebroken Rayane Bounida'",
+   "source": "FCUpdate",
+   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/rayane-bounida-ajax-belangstelling-transfer-fc-barcelona",
+   "published": "2026-12-09T16:32:07Z",
+   "clubs": [
+    "ajax"
+   ]
+  },
+  {
+   "id": "2b242de8b14c",
+   "title": "Ajax moet snel ingrijpen en verhuurde aanvaller terughalen na verkeerde beslissing",
+   "source": "FCUpdate",
+   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/ajax-terughalen-maher-carrizo-fc-kopenhagen",
+   "published": "2026-12-09T16:11:14Z",
+   "clubs": [
+    "ajax"
+   ]
+  },
+  {
+   "id": "76c7b4892d87",
+   "title": "Noodsituatie bij Ajax: verhuurde verdediger plotseling in beeld",
+   "source": "FCUpdate",
+   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/ajax-overweegt-terugkeer-gaston-avila-blessure-owen-wijndal",
+   "published": "2026-12-09T15:10:27Z",
+   "clubs": [
+    "ajax"
+   ]
+  },
   {
    "id": "2c0293f8f3ac",
    "title": "'Opvallend besluit in Eindhoven: PSV gunt sterkhouder transfervrije overstap'",
