@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T03:42:26Z",
+ "updated": "2026-12-09T12:52:16Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -107,6 +107,69 @@
   }
  ],
  "items": [
+  {
+   "id": "144dfdec4613",
+   "title": "Nieuwe gesprekken tussen PSV en De Bruyne aangekondigd: 'Kans op transfer reëel'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2168123/napoli-psv-en-kevin-de-bruyne-op-korte-termijn-weer-in-gesprek.html",
+   "published": "2026-12-09T12:26:28Z",
+   "clubs": [
+    "psv"
+   ],
+   "player": {
+    "name": "Kevin De Bruyne",
+    "photo": {
+     "artist": "Bryan Berlin",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_(cropped).jpg",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/960px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/500px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg"
+    },
+    "qid": "Q357984"
+   }
+  },
+  {
+   "id": "95450c084836",
+   "title": "'Italiaanse belangstelling voor mislukte miljoenenaankoop van Ajax'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2168153/bologna-toont-interesse-in-voormalig-ajax-middenvelder-benjamin-tahirovic.html",
+   "published": "2026-12-09T12:25:00Z",
+   "clubs": [
+    "ajax"
+   ],
+   "player": null
+  },
+  {
+   "id": "03ff430592c6",
+   "title": "Boskamp haalt hard uit naar Ajax: 'Ik zie meer Ajax-voetbal bij STVV'",
+   "source": "FCUpdate",
+   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/ajax-kritiek-jan-boskamp-conference-league-stvv",
+   "published": "2026-12-09T11:30:42Z",
+   "clubs": [
+    "ajax"
+   ]
+  },
+  {
+   "id": "b2688193c06c",
+   "title": "Flinke lijst voor Cruijff: welke Ajax-spelers beschikken over kortlopend contract?",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2167684/deze-spelers-van-ajax-beschikken-over-een-kortlopend-contract.html",
+   "published": "2026-12-09T11:30:00Z",
+   "clubs": [
+    "ajax"
+   ]
+  },
+  {
+   "id": "c6bd0f5e844d",
+   "title": "Italiaanse media onthullen extra struikelblok voor transfer De Bruyne naar PSV",
+   "source": "FCUpdate",
+   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/kevin-de-bruyne-transfer-psv-struikelblok-napoli-optie",
+   "published": "2026-12-09T11:05:00Z",
+   "clubs": [
+    "psv"
+   ]
+  },
   {
    "id": "565c91f77c99",
    "title": "Feyenoord-aanvoerder Luciano Valente haalt woest uit: \"Zo ontzettend slap!\"",
