@@ -78,6 +78,10 @@
   "checked": "2026-12-08T15:25:13+00:00",
   "player": null
  },
+ "atletico madrid": {
+  "checked": "2026-12-09T18:32:33+00:00",
+  "player": null
+ },
  "auxerre|az": {
   "checked": "2026-11-26T07:45:17+00:00",
   "player": null
@@ -984,6 +988,10 @@
   "checked": "2026-11-18T16:23:08+00:00",
   "player": null
  },
+ "noodsituatie|ajax": {
+  "checked": "2026-12-09T18:32:38+00:00",
+  "player": null
+ },
  "obi|willem2": {
   "checked": "2026-12-05T17:10:31+00:00",
   "player": null
@@ -1100,6 +1108,21 @@
  "priske|az,feyenoord": {
   "checked": "2026-11-23T15:27:58+00:00",
   "player": null
+ },
+ "rayane bounida": {
+  "checked": "2026-12-09T18:32:36+00:00",
+  "player": {
+   "name": "Rayane Bounida",
+   "photo": {
+    "artist": "Abdelali Bentarki",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bounida_warming_up_against_Paraguay.jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Bounida_warming_up_against_Paraguay.jpg/960px-Bounida_warming_up_against_Paraguay.jpg",
+    "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/Bounida_warming_up_against_Paraguay.jpg/500px-Bounida_warming_up_against_Paraguay.jpg"
+   },
+   "qid": "Q111087062"
+  }
  },
  "rene hake": {
   "checked": "2026-12-04T19:35:04+00:00",
