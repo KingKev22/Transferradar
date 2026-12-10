@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T20:38:14Z",
+ "updated": "2026-12-10T09:29:02Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -107,6 +107,36 @@
   }
  ],
  "items": [
+  {
+   "id": "a21fb81ba8a6",
+   "title": "Taha dankt één man na contractverlenging bij Twente: 'Hij vergeleek me met Ziyech'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2168521/erik-ten-hag-vergelijkt-twente-uitblinker-younes-taha-met-hakim-ziyech.html",
+   "published": "2026-12-10T09:16:38Z",
+   "clubs": [
+    "twente"
+   ]
+  },
+  {
+   "id": "58d8ff77c4aa",
+   "title": "Ook Fortuna Sittard bevestigt al verklapte deal met nieuwe hoofdsponsor",
+   "source": "VI",
+   "link": "https://www.vi.nl/nieuws/nieuwe-hoofdsponsor-van-fortuna-sittard-verklapt-in-podcast",
+   "published": "2026-12-10T09:16:35Z",
+   "clubs": [
+    "fortuna"
+   ]
+  },
+  {
+   "id": "76989c5f9106",
+   "title": "Aanvoerderskwestie laait opnieuw op bij Feyenoord: 'Haal die band weg bij Valente'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2168503/hij-is-als-speler-en-persoon-te-emotioneel-om-aanvoerder-van-feyenoord-te-zijn.html",
+   "published": "2026-12-10T08:57:31Z",
+   "clubs": [
+    "feyenoord"
+   ]
+  },
   {
    "id": "ee503563229f",
    "title": "Assistent-trainer België onthult gesprek met 'juweel' De Bruyne over PSV-transfer",
