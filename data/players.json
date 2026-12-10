@@ -188,6 +188,10 @@
   "checked": "2026-11-30T15:28:21+00:00",
   "player": null
  },
+ "bross|psv": {
+  "checked": "2026-12-10T21:39:47+00:00",
+  "player": null
+ },
  "bruggink|ajax": {
   "checked": "2026-11-22T17:03:51+00:00",
   "player": null
@@ -582,6 +586,10 @@
   "checked": "2026-11-18T16:23:01+00:00",
   "player": null
  },
+ "heb|psv": {
+  "checked": "2026-12-10T21:39:49+00:00",
+  "player": null
+ },
  "heeft|ajax": {
   "checked": "2026-11-26T22:16:25+00:00",
   "player": null
@@ -901,6 +909,14 @@
    "qid": "Q151853"
   }
  },
+ "melanie bross": {
+  "checked": "2026-12-10T21:39:42+00:00",
+  "player": {
+   "name": "Melanie Bross",
+   "photo": null,
+   "qid": "Q57303737"
+  }
+ },
  "merk|fortuna": {
   "checked": "2026-11-18T16:23:15+00:00",
   "player": null
@@ -1024,6 +1040,10 @@
   "checked": "2026-12-04T19:35:11+00:00",
   "player": null
  },
+ "oufkir|az": {
+  "checked": "2026-12-10T21:39:40+00:00",
+  "player": null
+ },
  "owen wijndal": {
   "checked": "2026-11-28T10:11:07+00:00",
   "player": {
@@ -1119,6 +1139,10 @@
  },
  "praat|az,psv": {
   "checked": "2026-12-05T18:01:58+00:00",
+  "player": null
+ },
+ "primeur|psv": {
+  "checked": "2026-12-10T21:39:44+00:00",
   "player": null
  },
  "priske|az,feyenoord": {

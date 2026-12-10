@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T17:54:22Z",
+ "updated": "2026-12-10T21:39:34Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -115,7 +115,8 @@
    "published": "2026-12-10T17:44:08Z",
    "clubs": [
     "az"
-   ]
+   ],
+   "player": null
   },
   {
    "id": "129574465f39",
@@ -126,7 +127,19 @@
    "clubs": [
     "feyenoord",
     "ado"
-   ]
+   ],
+   "player": {
+    "name": "Danny Buijs",
+    "photo": {
+     "artist": "Knurftendans",
+     "license": "Public domain",
+     "license_url": "",
+     "page": "https://commons.wikimedia.org/wiki/File:Danny_Buijs_008.jpg",
+     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Danny_Buijs_008.jpg/500px-Danny_Buijs_008.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Danny_Buijs_008.jpg/500px-Danny_Buijs_008.jpg"
+    },
+    "qid": "Q779338"
+   }
   },
   {
    "id": "11f5b1deeb25",
@@ -136,7 +149,12 @@
    "published": "2026-12-10T17:01:00Z",
    "clubs": [
     "psv"
-   ]
+   ],
+   "player": {
+    "name": "Melanie Bross",
+    "qid": "Q57303737",
+    "photo": null
+   }
   },
   {
    "id": "0cf6ff4eb6fc",
@@ -146,7 +164,8 @@
    "published": "2026-12-10T15:21:16Z",
    "clubs": [
     "psv"
-   ]
+   ],
+   "player": null
   },
   {
    "id": "f636055f51da",
@@ -156,7 +175,8 @@
    "published": "2026-12-10T15:08:23Z",
    "clubs": [
     "psv"
-   ]
+   ],
+   "player": null
   },
   {
    "id": "5d6c41570af9",
@@ -166,7 +186,8 @@
    "published": "2026-12-10T14:30:00Z",
    "clubs": [
     "psv"
-   ]
+   ],
+   "player": null
   },
   {
    "id": "2b162ec552d0",
@@ -176,7 +197,8 @@
    "published": "2026-12-10T14:15:06Z",
    "clubs": [
     "psv"
-   ]
+   ],
+   "player": null
   },
   {
    "id": "1f28c03cf9be",
