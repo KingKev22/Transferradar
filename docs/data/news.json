@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T14:14:38Z",
+ "updated": "2026-12-10T16:02:22Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -107,6 +107,46 @@
   }
  ],
  "items": [
+  {
+   "id": "0cf6ff4eb6fc",
+   "title": "Primeur in vrouwenvoetbal: PSV verlengt contract van zwangere speelster Bross",
+   "source": "NOS",
+   "link": "https://nos.nl/l/2643193",
+   "published": "2026-12-10T15:21:16Z",
+   "clubs": [
+    "psv"
+   ]
+  },
+  {
+   "id": "f636055f51da",
+   "title": "PSV verlengt contract zwangere speelster Bross: 'Heb gescoord met baby in buik'",
+   "source": "NU.nl",
+   "link": "https://www.nu.nl/voetbal/6419457/psv-verlengt-contract-zwangere-speelster-bross-heb-gescoord-met-baby-in-buik.html",
+   "published": "2026-12-10T15:08:23Z",
+   "clubs": [
+    "psv"
+   ]
+  },
+  {
+   "id": "5d6c41570af9",
+   "title": "PSV verlengt contract van zwangere speler",
+   "source": "VI",
+   "link": "https://www.vi.nl/nieuws/psv-verlengt-contract-van-zwangere-speler",
+   "published": "2026-12-10T14:30:00Z",
+   "clubs": [
+    "psv"
+   ]
+  },
+  {
+   "id": "2b162ec552d0",
+   "title": "PSV Vrouwen verlengt contract van zwangere Bross met twee seizoenen",
+   "source": "ESPN",
+   "link": "https://www.espn.nl/voetbal/artikel/_/id/17623176/zwangere-melanie-bross-verlengt-bij-psv-vrouwen",
+   "published": "2026-12-10T14:15:06Z",
+   "clubs": [
+    "psv"
+   ]
+  },
   {
    "id": "1f28c03cf9be",
    "title": "‘Hij beschikt over iets bijzonders’: Ayase Ueda maakt indruk na vertrek bij Feyenoord",
