@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T11:58:43Z",
+ "updated": "2026-12-10T14:14:38Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -107,6 +107,51 @@
   }
  ],
  "items": [
+  {
+   "id": "1f28c03cf9be",
+   "title": "‘Hij beschikt over iets bijzonders’: Ayase Ueda maakt indruk na vertrek bij Feyenoord",
+   "source": "AD",
+   "link": "https://www.ad.nl/voetbal/hij-beschikt-over-iets-bijzonders-ayase-ueda-maakt-indruk-na-vertrek-bij-feyenoord~a7507924/",
+   "published": "2026-12-10T13:01:35Z",
+   "clubs": [
+    "feyenoord"
+   ],
+   "player": {
+    "name": "Ayase Ueda",
+    "photo": {
+     "artist": "Carlo Bruil Fotografie",
+     "license": "CC BY 2.0",
+     "license_url": "https://creativecommons.org/licenses/by/2.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Go_Ahead_Eagles_-_Feyenoord_-_53679351240_(Ayase_Ueda).jpg",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Go_Ahead_Eagles_-_Feyenoord_-_53679351240_%28Ayase_Ueda%29.jpg/960px-Go_Ahead_Eagles_-_Feyenoord_-_53679351240_%28Ayase_Ueda%29.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Go_Ahead_Eagles_-_Feyenoord_-_53679351240_%28Ayase_Ueda%29.jpg/500px-Go_Ahead_Eagles_-_Feyenoord_-_53679351240_%28Ayase_Ueda%29.jpg"
+    },
+    "qid": "Q62085431"
+   }
+  },
+  {
+   "id": "0cce5b17c126",
+   "title": "Pepi trots op veerkracht PSV en trekt vergelijking met duel tegen AZ",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/videos/2168514/ricardo-pepi-roemt-veerkracht-psv-na-champions-league-duel-met-atletico-madrid.html",
+   "published": "2026-12-10T12:30:00Z",
+   "clubs": [
+    "psv",
+    "az"
+   ],
+   "player": null
+  },
+  {
+   "id": "6f37f51d37f0",
+   "title": "Ajax ziet huurling de harten van fans veroveren: 'Dit is hoe'",
+   "source": "FCUpdate",
+   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/tolu-arokodare-ajax-lentin-goodijk-optie-tot-koop",
+   "published": "2026-12-10T12:17:02Z",
+   "clubs": [
+    "ajax"
+   ],
+   "player": null
+  },
   {
    "id": "dcdc841133b4",
    "title": "Peter openhartig over ontslag bij ADO: 'Supporters die huilden bij mijn afscheid'",
