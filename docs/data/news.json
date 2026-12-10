@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T16:02:22Z",
+ "updated": "2026-12-10T17:54:22Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -107,6 +107,37 @@
   }
  ],
  "items": [
+  {
+   "id": "8aefdc74837b",
+   "title": "AZ heeft Oufkir pas na de winterstop terug vanwege gebroken teen",
+   "source": "VI",
+   "link": "https://www.vi.nl/nieuws/az-heeft-oufkir-pas-na-de-winterstop-terug-vanwege-gebroken-teen",
+   "published": "2026-12-10T17:44:08Z",
+   "clubs": [
+    "az"
+   ]
+  },
+  {
+   "id": "129574465f39",
+   "title": "Danny Buijs onthult opmerkelijke clausule in zijn Feyenoord- en ADO-contracten",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2168745/danny-buijs-over-opmerkelijke-detail-in-contract-bij-feyenoord-en-ado-den-haag.html",
+   "published": "2026-12-10T17:38:37Z",
+   "clubs": [
+    "feyenoord",
+    "ado"
+   ]
+  },
+  {
+   "id": "11f5b1deeb25",
+   "title": "PSV verlengt contract met zwangere Melanie Bross (29): ’Ik heb zelfs nog twee keer gescoord met een baby in mijn buik’",
+   "source": "De Telegraaf",
+   "link": "https://www.telegraaf.nl/sport/voetbal/psv-verlengt-contract-met-zwangere-melanie-bross-29-ik-heb-zelfs-nog-twee-keer-gescoord-met-een-baby-in-mijn-buik/165961844.html",
+   "published": "2026-12-10T17:01:00Z",
+   "clubs": [
+    "psv"
+   ]
+  },
   {
    "id": "0cf6ff4eb6fc",
    "title": "Primeur in vrouwenvoetbal: PSV verlengt contract van zwangere speelster Bross",
