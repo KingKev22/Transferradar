@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T09:29:02Z",
+ "updated": "2026-12-10T11:58:43Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -108,6 +108,50 @@
  ],
  "items": [
   {
+   "id": "dcdc841133b4",
+   "title": "Peter openhartig over ontslag bij ADO: 'Supporters die huilden bij mijn afscheid'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2168604/robin-peter-blikt-openhartig-terug-op-zijn-ontslag-bij-ado-den-haag.html",
+   "published": "2026-12-10T11:58:11Z",
+   "clubs": [
+    "ado"
+   ],
+   "player": null
+  },
+  {
+   "id": "fc67c75cdea9",
+   "title": "Het lijstje van Stewart: deze spelers van PSV beschikken over kortlopend contract",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2168118/deze-spelers-van-psv-beschikken-over-een-kortlopend-contract.html",
+   "published": "2026-12-10T11:30:00Z",
+   "clubs": [
+    "psv"
+   ],
+   "player": null
+  },
+  {
+   "id": "6bdb7d887926",
+   "title": "'PSV spitst oren: Napoli wil van De Bruyne af om inkomende deal af te ronden'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2168593/napoli-wacht-op-vertrek-van-psv-target-kevin-de-bruyne.html",
+   "published": "2026-12-10T11:21:00Z",
+   "clubs": [
+    "psv"
+   ],
+   "player": {
+    "name": "Kevin De Bruyne",
+    "photo": {
+     "artist": "Bryan Berlin",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_(cropped).jpg",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/960px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/500px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg"
+    },
+    "qid": "Q357984"
+   }
+  },
+  {
    "id": "a21fb81ba8a6",
    "title": "Taha dankt één man na contractverlenging bij Twente: 'Hij vergeleek me met Ziyech'",
    "source": "Voetbalprimeur",
@@ -115,7 +159,8 @@
    "published": "2026-12-10T09:16:38Z",
    "clubs": [
     "twente"
-   ]
+   ],
+   "player": null
   },
   {
    "id": "58d8ff77c4aa",
@@ -125,7 +170,8 @@
    "published": "2026-12-10T09:16:35Z",
    "clubs": [
     "fortuna"
-   ]
+   ],
+   "player": null
   },
   {
    "id": "76989c5f9106",
@@ -135,7 +181,19 @@
    "published": "2026-12-10T08:57:31Z",
    "clubs": [
     "feyenoord"
-   ]
+   ],
+   "player": {
+    "name": "Luciano Valente",
+    "photo": {
+     "artist": "Bé Speelman",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Luciano_valente-1662326033.jpg",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Luciano_valente-1662326033.jpg/960px-Luciano_valente-1662326033.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Luciano_valente-1662326033.jpg/500px-Luciano_valente-1662326033.jpg"
+    },
+    "qid": "Q113548346"
+   }
   },
   {
    "id": "ee503563229f",

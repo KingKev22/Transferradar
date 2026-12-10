@@ -1,4 +1,8 @@
 {
+ "aanvoerderskwestie|feyenoord": {
+  "checked": "2026-12-10T11:58:52+00:00",
+  "player": null
+ },
  "aan|psv": {
   "checked": "2026-12-03T18:18:37+00:00",
   "player": null
@@ -540,6 +544,10 @@
  },
  "guth|fortuna": {
   "checked": "2026-11-19T21:09:55+00:00",
+  "player": null
+ },
+ "haal|feyenoord": {
+  "checked": "2026-12-10T11:58:55+00:00",
   "player": null
  },
  "hadj moussa": {
@@ -1093,6 +1101,10 @@
    "qid": "Q1029982"
   }
  },
+ "peter|ado": {
+  "checked": "2026-12-10T11:58:47+00:00",
+  "player": null
+ },
  "plug|feyenoord": {
   "checked": "2026-11-22T11:58:36+00:00",
   "player": null
@@ -1292,6 +1304,10 @@
    "qid": "Q2328439"
   }
  },
+ "taha|twente": {
+  "checked": "2026-12-10T11:58:49+00:00",
+  "player": null
+ },
  "technisch|heerenveen": {
   "checked": "2026-11-27T11:12:13+00:00",
   "player": null
@@ -1439,6 +1455,10 @@
  },
  "vader van": {
   "checked": "2026-12-09T03:42:37+00:00",
+  "player": null
+ },
+ "valente|feyenoord": {
+  "checked": "2026-12-10T11:58:57+00:00",
   "player": null
  },
  "van bommel|psv": {
@@ -1610,6 +1630,10 @@
  },
  "zijn|psv": {
   "checked": "2026-12-08T11:20:22+00:00",
+  "player": null
+ },
+ "ziyech|twente": {
+  "checked": "2026-12-10T11:58:51+00:00",
   "player": null
  },
  "zonder|fortuna": {
