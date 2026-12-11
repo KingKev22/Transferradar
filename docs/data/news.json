@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T14:02:16Z",
+ "updated": "2026-12-11T15:53:36Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -107,6 +107,78 @@
   }
  ],
  "items": [
+  {
+   "id": "c8cc34ed3d87",
+   "title": "PSV hoopt op mooi kerstcadeau en wil komst Kevin De Bruyne (35) op korte termijn afronden",
+   "source": "De Telegraaf",
+   "link": "https://www.telegraaf.nl/sport/voetbal/psv-hoopt-op-mooi-kerstcadeau-en-wil-komst-kevin-de-bruyne-35-op-korte-termijn-afronden/166025239.html",
+   "published": "2026-12-11T15:51:07Z",
+   "clubs": [
+    "psv"
+   ],
+   "player": {
+    "name": "Kevin De Bruyne",
+    "photo": {
+     "artist": "Bryan Berlin",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_(cropped).jpg",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/960px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/500px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg"
+    },
+    "qid": "Q357984"
+   }
+  },
+  {
+   "id": "b48404cc88a2",
+   "title": "Ajax-trainer Míchel Sánchez kondigt veranderingen aan: 'Kijken we in de winterstop naar'",
+   "source": "FCUpdate",
+   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/ajax-michel-sanchez-drukzetten-tactiek-winterstop",
+   "published": "2026-12-11T15:45:02Z",
+   "clubs": [
+    "ajax"
+   ]
+  },
+  {
+   "id": "e0e1c1cb6464",
+   "title": "'De Bruyne zegt 'ja' tegen PSV en dringt aan op wintertransfer naar Eindhoven'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2169113/de-bruyne-zegt-ja-tegen-psv-en-dringt-aan-op-wintertransfer-naar-eindhoven.html",
+   "published": "2026-12-11T15:42:17Z",
+   "clubs": [
+    "psv"
+   ]
+  },
+  {
+   "id": "415e3a0651a8",
+   "title": "AZ-aanvaller keert terug op trainingsveld: ‘Kijken of hij dan weer kan aansluiten'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2169100/az-aanvaller-patati-keert-terug-op-trainingsveld.html",
+   "published": "2026-12-11T15:03:00Z",
+   "clubs": [
+    "az"
+   ]
+  },
+  {
+   "id": "8077b5fe4884",
+   "title": "'Ajax maakt werk van komst Barcelona-spits met afkoopclausule van 150 miljoen'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2169095/ajax-wil-hamza-abdelkarim-huren-van-fc-barcelona.html",
+   "published": "2026-12-11T14:54:00Z",
+   "clubs": [
+    "ajax"
+   ]
+  },
+  {
+   "id": "898b376aa097",
+   "title": "Van der Vaart maakt werk van vertrek zoon bij Ajax: 'Zijn daar druk naar op zoek'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/videos/2169083/rafael-van-der-vaart-bevestigt-zoektocht-naar-nieuwe-club-voor-zoon-damian.html",
+   "published": "2026-12-11T14:24:00Z",
+   "clubs": [
+    "ajax"
+   ]
+  },
   {
    "id": "1f41f2014158",
    "title": "'Opvallende wending: Ajax-huurling Carrizo is hard op weg naar nieuwe club'",
