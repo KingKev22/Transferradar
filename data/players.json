@@ -638,6 +638,10 @@
   "checked": "2026-11-18T03:10:18+00:00",
   "player": null
  },
+ "iedereen|twente": {
+  "checked": "2026-12-11T08:15:28+00:00",
+  "player": null
+ },
  "ihattaren|fortuna": {
   "checked": "2026-12-05T10:18:26+00:00",
   "player": null
@@ -806,6 +810,10 @@
  },
  "kraay|feyenoord": {
   "checked": "2026-11-29T13:25:31+00:00",
+  "player": null
+ },
+ "krankzinnig|ajax": {
+  "checked": "2026-12-11T08:15:30+00:00",
   "player": null
  },
  "kritiek|feyenoord": {
@@ -1507,6 +1515,10 @@
  },
  "van bronkchorst|excelsior": {
   "checked": "2026-11-20T18:14:46+00:00",
+  "player": null
+ },
+ "van den brom|twente": {
+  "checked": "2026-12-11T08:15:25+00:00",
   "player": null
  },
  "van der vaart|ajax": {

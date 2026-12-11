@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T05:58:12Z",
+ "updated": "2026-12-11T08:15:21Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -107,6 +107,39 @@
   }
  ],
  "items": [
+  {
+   "id": "3bb17887c0c9",
+   "title": "Van den Brom trekt pijnlijke conclusie na nederlaag FC Twente: 'Iedereen is down'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2168871/van-den-brom-trekt-pijnlijke-conclusie-na-nederlaag-fc-twente.html",
+   "published": "2026-12-11T06:20:00Z",
+   "clubs": [
+    "twente"
+   ],
+   "player": null
+  },
+  {
+   "id": "3b426b71e2e3",
+   "title": "Pérez trekt pijnlijke conclusie over Ajax: 'Krankzinnig, maar wel de realiteit'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2168869/kwakman-ziet-ajax-een-nieuwe-ondergrens-bereiken.html",
+   "published": "2026-12-11T06:17:50Z",
+   "clubs": [
+    "ajax"
+   ],
+   "player": {
+    "name": "Kenneth Pérez",
+    "photo": {
+     "artist": "Paul Blank",
+     "license": "CC BY 2.5",
+     "license_url": "https://creativecommons.org/licenses/by/2.5",
+     "page": "https://commons.wikimedia.org/wiki/File:Kenneth_Perez.jpg",
+     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Kenneth_Perez.jpg/500px-Kenneth_Perez.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Kenneth_Perez.jpg/500px-Kenneth_Perez.jpg"
+    },
+    "qid": "Q525400"
+   }
+  },
   {
    "id": "19e7e045eff5",
    "title": "Aflopende contracten bij koploper PSV: welke sterkhouders dreigen transfervrij te vertrekken?",
