@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T15:53:36Z",
+ "updated": "2026-12-11T17:52:17Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -108,10 +108,66 @@
  ],
  "items": [
   {
+   "id": "ba8caefb3121",
+   "title": "'AZ denkt aan winterse komst Heerenveen-smaakmaker'",
+   "source": "FCUpdate",
+   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/az-levi-smans-sc-heerenveen-transfer-interesse",
+   "published": "2026-12-11T16:40:00Z",
+   "clubs": [
+    "az",
+    "heerenveen"
+   ],
+   "player": null
+  },
+  {
+   "id": "cad12fa19261",
+   "title": "De Telegraaf: PSV hoopt De Bruyne-deal voor deze datum af te ronden",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2169137/psv-hoopt-de-bruyne-dit-kalenderjaar-officieel-te-presenteren.html",
+   "published": "2026-12-11T16:16:57Z",
+   "clubs": [
+    "psv"
+   ],
+   "player": {
+    "name": "Kevin De Bruyne",
+    "photo": {
+     "artist": "Bryan Berlin",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_(cropped).jpg",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/960px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/500px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg"
+    },
+    "qid": "Q357984"
+   }
+  },
+  {
    "id": "c8cc34ed3d87",
    "title": "PSV hoopt op mooi kerstcadeau en wil komst Kevin De Bruyne (35) op korte termijn afronden",
    "source": "De Telegraaf",
    "link": "https://www.telegraaf.nl/sport/voetbal/psv-hoopt-op-mooi-kerstcadeau-en-wil-komst-kevin-de-bruyne-35-op-korte-termijn-afronden/166025239.html",
+   "published": "2026-12-11T15:51:07Z",
+   "clubs": [
+    "psv"
+   ],
+   "player": {
+    "name": "Kevin De Bruyne",
+    "photo": {
+     "artist": "Bryan Berlin",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_(cropped).jpg",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/960px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/500px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg"
+    },
+    "qid": "Q357984"
+   }
+  },
+  {
+   "id": "5946b322e7bb",
+   "title": "PSV hoopt op mooi kerstcadeau en wil komst Kevin De Bruyne (35) voor de feestdagen afronden",
+   "source": "De Telegraaf",
+   "link": "https://www.telegraaf.nl/sport/voetbal/psv-hoopt-op-mooi-kerstcadeau-en-wil-komst-kevin-de-bruyne-35-voor-de-feestdagen-afronden/166025239.html",
    "published": "2026-12-11T15:51:07Z",
    "clubs": [
     "psv"
