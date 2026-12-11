@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T10:05:02Z",
+ "updated": "2026-12-11T11:51:08Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -107,6 +107,48 @@
   }
  ],
  "items": [
+  {
+   "id": "21955375090e",
+   "title": "Feyenoord liep miljoenen mis bij Ueda-transfer: 'Die bedragen lagen veel hoger'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2168959/lille-voorzitter-letang-openhartig-over-de-transfer-van-ayase-ueda.html",
+   "published": "2026-12-11T10:55:31Z",
+   "clubs": [
+    "feyenoord"
+   ],
+   "player": {
+    "name": "Ayase Ueda",
+    "photo": {
+     "artist": "Carlo Bruil Fotografie",
+     "license": "CC BY 2.0",
+     "license_url": "https://creativecommons.org/licenses/by/2.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Go_Ahead_Eagles_-_Feyenoord_-_53679351240_(Ayase_Ueda).jpg",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Go_Ahead_Eagles_-_Feyenoord_-_53679351240_%28Ayase_Ueda%29.jpg/960px-Go_Ahead_Eagles_-_Feyenoord_-_53679351240_%28Ayase_Ueda%29.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Go_Ahead_Eagles_-_Feyenoord_-_53679351240_%28Ayase_Ueda%29.jpg/500px-Go_Ahead_Eagles_-_Feyenoord_-_53679351240_%28Ayase_Ueda%29.jpg"
+    },
+    "qid": "Q62085431"
+   }
+  },
+  {
+   "id": "8e90e12d4452",
+   "title": "Ajax doet toptalent Pharell Nash aanbieding: beslissing lonkt over toekomst",
+   "source": "FCUpdate",
+   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/ajax-pharell-nash-aanbieding-contractverlenging-jordi-cruijff",
+   "published": "2026-12-11T10:54:19Z",
+   "clubs": [
+    "ajax"
+   ]
+  },
+  {
+   "id": "0108b8100dfc",
+   "title": "'Ajax doet toptalent met aflopend contract formele aanbieding: gesprekken lopen'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2168975/ajax-wil-aflopend-contract-van-talent-nash-snel-verlengen.html",
+   "published": "2026-12-11T10:48:44Z",
+   "clubs": [
+    "ajax"
+   ]
+  },
   {
    "id": "44624d74d0fd",
    "title": "'PSV start onderhandelingen over winterse komst middenvelder van tien miljoen euro'",
