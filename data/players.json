@@ -141,6 +141,10 @@
   "checked": "2026-12-04T12:24:28+00:00",
   "player": null
  },
+ "blijkt|ajax": {
+  "checked": "2026-12-11T14:02:25+00:00",
+  "player": null
+ },
  "blij|ajax": {
   "checked": "2026-11-19T01:36:54+00:00",
   "player": null
@@ -204,6 +208,10 @@
   "checked": "2026-11-18T03:10:28+00:00",
   "player": null
  },
+ "carrizo|ajax": {
+  "checked": "2026-12-11T14:02:22+00:00",
+  "player": null
+ },
  "cillessen|gae": {
   "checked": "2026-11-18T03:10:51+00:00",
   "player": {
@@ -214,6 +222,10 @@
  },
  "clubicoon|feyenoord": {
   "checked": "2026-11-26T22:16:17+00:00",
+  "player": null
+ },
+ "continu|ajax": {
+  "checked": "2026-12-11T14:02:30+00:00",
   "player": null
  },
  "correia|utrecht": {
@@ -610,6 +622,10 @@
   "checked": "2026-12-04T12:24:35+00:00",
   "player": null
  },
+ "het parool|ajax": {
+  "checked": "2026-12-11T14:02:24+00:00",
+  "player": null
+ },
  "hij|ajax": {
   "checked": "2026-12-03T18:18:30+00:00",
   "player": null
@@ -757,6 +773,10 @@
    },
    "qid": "Q525400"
   }
+ },
+ "kerstmis|psv": {
+  "checked": "2026-12-11T14:02:34+00:00",
+  "player": null
  },
  "kevin de bruyne": {
   "checked": "2026-11-18T03:10:38+00:00",
@@ -1044,6 +1064,10 @@
   "checked": "2026-11-19T21:09:41+00:00",
   "player": null
  },
+ "opvallende|ajax": {
+  "checked": "2026-12-11T14:02:19+00:00",
+  "player": null
+ },
  "opvallend|psv": {
   "checked": "2026-12-09T15:08:26+00:00",
   "player": null
@@ -1140,6 +1164,14 @@
  "peter|ado": {
   "checked": "2026-12-10T11:58:47+00:00",
   "player": null
+ },
+ "pharell nash": {
+  "checked": "2026-12-11T14:02:36+00:00",
+  "player": {
+   "name": "Pharell Nash",
+   "photo": null,
+   "qid": "Q137187852"
+  }
  },
  "plug|feyenoord": {
   "checked": "2026-11-22T11:58:36+00:00",
@@ -1290,6 +1322,10 @@
  },
  "sierhuis|nec": {
   "checked": "2026-12-04T22:12:32+00:00",
+  "player": null
+ },
+ "sint truiden|ajax": {
+  "checked": "2026-12-11T14:02:28+00:00",
   "player": null
  },
  "sittard|fortuna": {
@@ -1622,6 +1658,10 @@
  },
  "winterse|fortuna": {
   "checked": "2026-12-05T10:18:24+00:00",
+  "player": null
+ },
+ "wintertransfer van kevin de bruyne": {
+  "checked": "2026-12-11T14:02:31+00:00",
   "player": null
  },
  "witschge|ajax": {

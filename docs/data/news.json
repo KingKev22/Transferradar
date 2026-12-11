@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T11:51:08Z",
+ "updated": "2026-12-11T14:02:16Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -108,6 +108,83 @@
  ],
  "items": [
   {
+   "id": "1f41f2014158",
+   "title": "'Opvallende wending: Ajax-huurling Carrizo is hard op weg naar nieuwe club'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2169053/ajax-aanvaller-carrizo-gelinkt-aan-boca-juniors.html",
+   "published": "2026-12-11T13:52:00Z",
+   "clubs": [
+    "ajax"
+   ],
+   "player": null
+  },
+  {
+   "id": "9f405d2456d8",
+   "title": "'PSV krijgt groot nieuws in jacht op spectaculaire komst Kevin de Bruyne'",
+   "source": "FCUpdate",
+   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/kevin-de-bruyne-psv-transfer-onderhandelingen-napoli",
+   "published": "2026-12-11T13:31:01Z",
+   "clubs": [
+    "psv"
+   ],
+   "player": {
+    "name": "Kevin De Bruyne",
+    "photo": {
+     "artist": "Bryan Berlin",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_(cropped).jpg",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/960px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/500px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg"
+    },
+    "qid": "Q357984"
+   }
+  },
+  {
+   "id": "857113922b33",
+   "title": "Het Parool trekt Ajax-conclusie: 'Blijkt grootste beperking van Míchel te zijn'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2168999/het-parool-ziet-grote-beperking-bij-ajax-trainer-michel-sanchez.html",
+   "published": "2026-12-11T12:03:00Z",
+   "clubs": [
+    "ajax"
+   ],
+   "player": {
+    "name": "Míchel",
+    "photo": {
+     "artist": "HulkMadridista",
+     "license": "CC BY-SA 3.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Michel09.jpg",
+     "src": "https://upload.wikimedia.org/wikipedia/commons/9/90/Michel09.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/9/90/Michel09.jpg"
+    },
+    "qid": "Q558689"
+   }
+  },
+  {
+   "id": "1cd53e9486e9",
+   "title": "Ajax-aanwinst krijgt wind van voren na duel tegen Sint-Truiden: 'Continu de mist in'",
+   "source": "FCUpdate",
+   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/thilo-kehrer-ajax-kritiek-kees-kwakman-sint-truiden",
+   "published": "2026-12-11T12:02:00Z",
+   "clubs": [
+    "ajax"
+   ],
+   "player": null
+  },
+  {
+   "id": "a9a670dec037",
+   "title": "Wintertransfer van Kevin De Bruyne dichterbij? ‘PSV en Napoli in volle onderhandelingen, meer duidelijkheid rond Kerstmis’",
+   "source": "AD",
+   "link": "https://www.ad.nl/voetbal/wintertransfer-van-kevin-de-bruyne-dichterbij-psv-en-napoli-in-volle-onderhandelingen-meer-duidelijkheid-rond-kerstmis~a895dfe1/",
+   "published": "2026-12-11T11:27:00Z",
+   "clubs": [
+    "psv"
+   ],
+   "player": null
+  },
+  {
    "id": "21955375090e",
    "title": "Feyenoord liep miljoenen mis bij Ueda-transfer: 'Die bedragen lagen veel hoger'",
    "source": "Voetbalprimeur",
@@ -137,7 +214,12 @@
    "published": "2026-12-11T10:54:19Z",
    "clubs": [
     "ajax"
-   ]
+   ],
+   "player": {
+    "name": "Pharell Nash",
+    "qid": "Q137187852",
+    "photo": null
+   }
   },
   {
    "id": "0108b8100dfc",
@@ -147,7 +229,8 @@
    "published": "2026-12-11T10:48:44Z",
    "clubs": [
     "ajax"
-   ]
+   ],
+   "player": null
   },
   {
    "id": "44624d74d0fd",
