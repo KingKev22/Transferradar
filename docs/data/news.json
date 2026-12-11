@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T08:15:21Z",
+ "updated": "2026-12-11T10:05:02Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -107,6 +107,17 @@
   }
  ],
  "items": [
+  {
+   "id": "44624d74d0fd",
+   "title": "'PSV start onderhandelingen over winterse komst middenvelder van tien miljoen euro'",
+   "source": "FCUpdate",
+   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/psv-onderhandelingen-alvyn-sanches-young-boys-transfer",
+   "published": "2026-12-11T09:52:02Z",
+   "clubs": [
+    "psv"
+   ],
+   "player": null
+  },
   {
    "id": "3bb17887c0c9",
    "title": "Van den Brom trekt pijnlijke conclusie na nederlaag FC Twente: 'Iedereen is down'",
