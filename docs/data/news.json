@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T21:28:33Z",
+ "updated": "2026-12-11T23:27:06Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -108,6 +108,21 @@
  ],
  "items": [
   {
+   "id": "ee7df129ecab",
+   "title": "Derksen haalt uit naar Jordi Cruijff bij Ajax: 'Zo voorspelbaar, wat wil hij?'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2169207/derksen-zet-vraagtekens-bij-aankoopbeleid-jordi-cruijff-bij-ajax.html",
+   "published": "2026-12-11T22:08:58Z",
+   "clubs": [
+    "ajax"
+   ],
+   "player": {
+    "name": "Jordi Cruijff",
+    "photo": null,
+    "qid": "Q294593"
+   }
+  },
+  {
    "id": "30ada84e5dc9",
    "title": "'Ajax mengt zich in strijd om Corinthians-uitblinker: Club Brugge doet al een bod'",
    "source": "Voetbalprimeur",
@@ -115,7 +130,8 @@
    "published": "2026-12-11T20:43:00Z",
    "clubs": [
     "ajax"
-   ]
+   ],
+   "player": null
   },
   {
    "id": "3dc9523af236",
@@ -125,7 +141,8 @@
    "published": "2026-12-11T20:40:00Z",
    "clubs": [
     "psv"
-   ]
+   ],
+   "player": null
   },
   {
    "id": "adbe74c6d799",
@@ -135,7 +152,8 @@
    "published": "2026-12-11T18:30:00Z",
    "clubs": [
     "cambuur"
-   ]
+   ],
+   "player": null
   },
   {
    "id": "ba8caefb3121",
@@ -223,7 +241,12 @@
    "published": "2026-12-11T15:45:02Z",
    "clubs": [
     "ajax"
-   ]
+   ],
+   "player": {
+    "name": "Michel Sanchez",
+    "qid": "Q109667572",
+    "photo": null
+   }
   },
   {
    "id": "e0e1c1cb6464",
@@ -233,7 +256,19 @@
    "published": "2026-12-11T15:42:17Z",
    "clubs": [
     "psv"
-   ]
+   ],
+   "player": {
+    "name": "Kevin De Bruyne",
+    "photo": {
+     "artist": "Bryan Berlin",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_(cropped).jpg",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/960px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/500px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg"
+    },
+    "qid": "Q357984"
+   }
   },
   {
    "id": "415e3a0651a8",
@@ -243,7 +278,8 @@
    "published": "2026-12-11T15:03:00Z",
    "clubs": [
     "az"
-   ]
+   ],
+   "player": null
   },
   {
    "id": "8077b5fe4884",
@@ -253,7 +289,8 @@
    "published": "2026-12-11T14:54:00Z",
    "clubs": [
     "ajax"
-   ]
+   ],
+   "player": null
   },
   {
    "id": "898b376aa097",
@@ -263,7 +300,19 @@
    "published": "2026-12-11T14:24:00Z",
    "clubs": [
     "ajax"
-   ]
+   ],
+   "player": {
+    "name": "Rafael van der Vaart",
+    "photo": {
+     "artist": "Tsutomu Takasu",
+     "license": "CC BY 2.0",
+     "license_url": "https://creativecommons.org/licenses/by/2.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Rafael_van_der_Vaart_Holland_crop.jpg",
+     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Rafael_van_der_Vaart_Holland_crop.jpg/500px-Rafael_van_der_Vaart_Holland_crop.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Rafael_van_der_Vaart_Holland_crop.jpg/500px-Rafael_van_der_Vaart_Holland_crop.jpg"
+    },
+    "qid": "Q163974"
+   }
   },
   {
    "id": "1f41f2014158",

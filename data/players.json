@@ -200,6 +200,10 @@
   "checked": "2026-12-10T21:39:47+00:00",
   "player": null
  },
+ "brugge|ajax": {
+  "checked": "2026-12-11T23:27:16+00:00",
+  "player": null
+ },
  "bruggink|ajax": {
   "checked": "2026-11-22T17:03:51+00:00",
   "player": null
@@ -226,6 +230,10 @@
  },
  "continu|ajax": {
   "checked": "2026-12-11T14:02:30+00:00",
+  "player": null
+ },
+ "corinthians|ajax": {
+  "checked": "2026-12-11T23:27:13+00:00",
   "player": null
  },
  "correia|utrecht": {
@@ -312,6 +320,10 @@
    },
    "qid": "Q30007142"
   }
+ },
+ "derksen|ajax": {
+  "checked": "2026-12-11T23:27:11+00:00",
+  "player": null
  },
  "details|willem2": {
   "checked": "2026-12-05T17:10:29+00:00",
@@ -610,6 +622,10 @@
   "checked": "2026-11-26T22:16:25+00:00",
   "player": null
  },
+ "heeft|cambuur": {
+  "checked": "2026-12-11T23:27:21+00:00",
+  "player": null
+ },
  "heeft|feyenoord": {
   "checked": "2026-11-29T13:25:34+00:00",
   "player": null
@@ -797,6 +813,14 @@
   "checked": "2026-11-29T21:08:03+00:00",
   "player": null
  },
+ "kijken|ajax": {
+  "checked": "2026-12-11T23:27:26+00:00",
+  "player": null
+ },
+ "kijken|az": {
+  "checked": "2026-12-11T23:27:28+00:00",
+  "player": null
+ },
  "kijken|nec": {
   "checked": "2026-12-04T22:12:35+00:00",
   "player": null
@@ -941,6 +965,10 @@
    "qid": "Q151853"
   }
  },
+ "matthaus|psv": {
+  "checked": "2026-12-11T23:27:18+00:00",
+  "player": null
+ },
  "melanie bross": {
   "checked": "2026-12-10T21:39:42+00:00",
   "player": {
@@ -952,6 +980,14 @@
  "merk|fortuna": {
   "checked": "2026-11-18T16:23:15+00:00",
   "player": null
+ },
+ "michel sanchez": {
+  "checked": "2026-12-11T23:27:24+00:00",
+  "player": {
+   "name": "Michel Sanchez",
+   "photo": null,
+   "qid": "Q109667572"
+  }
  },
  "michel|ajax": {
   "checked": "2026-11-19T21:09:44+00:00",
@@ -1574,6 +1610,10 @@
  },
  "van dijk|psv": {
   "checked": "2026-11-26T14:32:11+00:00",
+  "player": null
+ },
+ "van duijl|cambuur": {
+  "checked": "2026-12-11T23:27:19+00:00",
   "player": null
  },
  "van hanegem|feyenoord": {
