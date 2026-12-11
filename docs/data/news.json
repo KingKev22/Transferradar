@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T17:52:17Z",
+ "updated": "2026-12-11T19:48:13Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -107,6 +107,16 @@
   }
  ],
  "items": [
+  {
+   "id": "adbe74c6d799",
+   "title": "Van Duijl sluit winterse terugkeer niet uit: 'Heeft Cambuur niet veel in te zeggen'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/videos/2169109/az-kan-billy-van-duijl-vervroegd-terughalen-van-sc-cambuur.html",
+   "published": "2026-12-11T18:30:00Z",
+   "clubs": [
+    "cambuur"
+   ]
+  },
   {
    "id": "ba8caefb3121",
    "title": "'AZ denkt aan winterse komst Heerenveen-smaakmaker'",
