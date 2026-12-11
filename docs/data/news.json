@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T21:39:34Z",
+ "updated": "2026-12-11T05:58:12Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -107,6 +107,17 @@
   }
  ],
  "items": [
+  {
+   "id": "19e7e045eff5",
+   "title": "Aflopende contracten bij koploper PSV: welke sterkhouders dreigen transfervrij te vertrekken?",
+   "source": "FCUpdate",
+   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/psv-aflopende-contracten-transfervrij-vertrek-perisic-obispo",
+   "published": "2026-12-11T04:55:01Z",
+   "clubs": [
+    "psv"
+   ],
+   "player": null
+  },
   {
    "id": "8aefdc74837b",
    "title": "AZ heeft Oufkir pas na de winterstop terug vanwege gebroken teen",
