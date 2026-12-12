@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T23:27:06Z",
+ "updated": "2026-12-12T07:59:57Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -107,6 +107,28 @@
   }
  ],
  "items": [
+  {
+   "id": "0863b47b77da",
+   "title": "Contract tot 2029 maar nul minuten bij Ajax: waarom speelt zoon Van der Vaart niet?",
+   "source": "FCUpdate",
+   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/damian-van-der-vaart-ajax-situatie-speelminuten-contract-mvv",
+   "published": "2026-12-12T06:25:19Z",
+   "clubs": [
+    "ajax"
+   ],
+   "player": {
+    "name": "Rafael van der Vaart",
+    "photo": {
+     "artist": "Tsutomu Takasu",
+     "license": "CC BY 2.0",
+     "license_url": "https://creativecommons.org/licenses/by/2.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Rafael_van_der_Vaart_Holland_crop.jpg",
+     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Rafael_van_der_Vaart_Holland_crop.jpg/500px-Rafael_van_der_Vaart_Holland_crop.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Rafael_van_der_Vaart_Holland_crop.jpg/500px-Rafael_van_der_Vaart_Holland_crop.jpg"
+    },
+    "qid": "Q163974"
+   }
+  },
   {
    "id": "ee7df129ecab",
    "title": "Derksen haalt uit naar Jordi Cruijff bij Ajax: 'Zo voorspelbaar, wat wil hij?'",
