@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T21:29:39Z",
+ "updated": "2026-12-12T23:19:52Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -107,6 +107,39 @@
   }
  ],
  "items": [
+  {
+   "id": "eccdad268b79",
+   "title": "Ex-Feyenoorders juichen transfer De Bruyne naar PSV toe: 'Maak uitzondering'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/videos/2169501/bosschaart-en-biseswar-hopen-op-psv-transfer-de-bruyne-verrijking.html",
+   "published": "2026-12-12T23:03:51Z",
+   "clubs": [
+    "psv"
+   ],
+   "player": {
+    "name": "Kevin De Bruyne",
+    "photo": {
+     "artist": "Bryan Berlin",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_(cropped).jpg",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/960px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/500px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg"
+    },
+    "qid": "Q357984"
+   }
+  },
+  {
+   "id": "cbf83e405df2",
+   "title": "Smans laat zich niet gek maken door AZ-geruchten: 'Wil daar niet mee bezig zijn'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2169498/smans-reageert-op-az-geruchten-het-overviel-mij-gisteren.html",
+   "published": "2026-12-12T22:51:31Z",
+   "clubs": [
+    "az"
+   ],
+   "player": null
+  },
   {
    "id": "0a01731b40e4",
    "title": "Veldman duidelijk over 'AZ-interesse': 'Het stadion wordt gebarricadeerd'",
