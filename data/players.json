@@ -449,6 +449,10 @@
   "checked": "2026-11-19T21:09:50+00:00",
   "player": null
  },
+ "farioli|ajax": {
+  "checked": "2026-12-12T21:29:49+00:00",
+  "player": null
+ },
  "fc bankzaken": {
   "checked": "2026-11-25T11:17:34+00:00",
   "player": null
@@ -965,6 +969,21 @@
    "qid": "Q151853"
   }
  },
+ "mats deijl": {
+  "checked": "2026-12-12T21:29:55+00:00",
+  "player": {
+   "name": "Mats Deijl",
+   "photo": {
+    "artist": "Carlo Bruil Fotografie",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Go_Ahead_Eagles_-_Mamelodi_Sundowns_FC_-_53066348875.jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Go_Ahead_Eagles_-_Mamelodi_Sundowns_FC_-_53066348875.jpg/960px-Go_Ahead_Eagles_-_Mamelodi_Sundowns_FC_-_53066348875.jpg",
+    "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Go_Ahead_Eagles_-_Mamelodi_Sundowns_FC_-_53066348875.jpg/500px-Go_Ahead_Eagles_-_Mamelodi_Sundowns_FC_-_53066348875.jpg"
+   },
+   "qid": "Q28170734"
+  }
+ },
  "matthaus|psv": {
   "checked": "2026-12-11T23:27:18+00:00",
   "player": null
@@ -1052,6 +1071,10 @@
   "checked": "2026-12-04T22:12:26+00:00",
   "player": null
  },
+ "namli|pec": {
+  "checked": "2026-12-12T21:29:47+00:00",
+  "player": null
+ },
  "neres|ajax": {
   "checked": "2026-12-03T18:18:25+00:00",
   "player": null
@@ -1094,6 +1117,10 @@
  },
  "ontslagen correia": {
   "checked": "2026-11-23T15:28:02+00:00",
+  "player": null
+ },
+ "ooit|ajax": {
+  "checked": "2026-12-12T21:29:52+00:00",
   "player": null
  },
  "opsteker|ajax": {
@@ -1636,6 +1663,10 @@
   "checked": "2026-12-03T18:18:39+00:00",
   "player": null
  },
+ "veldman|az": {
+  "checked": "2026-12-12T21:29:44+00:00",
+  "player": null
+ },
  "veldman|heerenveen": {
   "checked": "2026-11-19T21:09:52+00:00",
   "player": null
@@ -1658,6 +1689,10 @@
  },
  "verweij|psv": {
   "checked": "2026-11-24T04:21:57+00:00",
+  "player": null
+ },
+ "vi live": {
+  "checked": "2026-12-12T21:29:45+00:00",
   "player": null
  },
  "volle|ajax,feyenoord": {

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T17:27:58Z",
+ "updated": "2026-12-12T21:29:39Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -107,6 +107,73 @@
   }
  ],
  "items": [
+  {
+   "id": "0a01731b40e4",
+   "title": "Veldman duidelijk over 'AZ-interesse': 'Het stadion wordt gebarricadeerd'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2169477/veldman-geniet-van-tweede-plek-en-bezig-bijtje-bij-heerenveen.html",
+   "published": "2026-12-12T21:28:49Z",
+   "clubs": [
+    "az"
+   ],
+   "player": null
+  },
+  {
+   "id": "7a72a22affff",
+   "title": "VI Live: Namli biedt onmachtig PEC Zwolle weer hoop met knal tegen de lat",
+   "source": "VI",
+   "link": "https://www.vi.nl/nieuws/vi-live-man-city-treft-chelsea-verder-dortmund-barca-psg-en-eredivisie-voetbal",
+   "published": "2026-12-12T21:20:14Z",
+   "clubs": [
+    "pec"
+   ],
+   "player": null
+  },
+  {
+   "id": "0ea953cfaa2c",
+   "title": "Farioli doet boekje open over transferpoging in tijd bij Ajax: 'Ooit geprobeerd'",
+   "source": "FCUpdate",
+   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/francesco-farioli-onthult-mislukte-ajax-transfer-jan-bednarek",
+   "published": "2026-12-12T20:42:02Z",
+   "clubs": [
+    "ajax"
+   ],
+   "player": null
+  },
+  {
+   "id": "f995f2570196",
+   "title": "'Stadgenoot informeert bij Feyenoord naar winterse deal voor Mats Deijl'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2169464/sparta-hoopt-mats-deijl-over-te-nemen-van-feyenoord.html",
+   "published": "2026-12-12T20:23:45Z",
+   "clubs": [
+    "feyenoord"
+   ],
+   "player": {
+    "name": "Mats Deijl",
+    "qid": "Q28170734",
+    "photo": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Go_Ahead_Eagles_-_Mamelodi_Sundowns_FC_-_53066348875.jpg/960px-Go_Ahead_Eagles_-_Mamelodi_Sundowns_FC_-_53066348875.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Go_Ahead_Eagles_-_Mamelodi_Sundowns_FC_-_53066348875.jpg/500px-Go_Ahead_Eagles_-_Mamelodi_Sundowns_FC_-_53066348875.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Go_Ahead_Eagles_-_Mamelodi_Sundowns_FC_-_53066348875.jpg",
+     "artist": "Carlo Bruil Fotografie",
+     "license": "CC BY 2.0",
+     "license_url": "https://creativecommons.org/licenses/by/2.0"
+    }
+   }
+  },
+  {
+   "id": "81b9c7582063",
+   "title": "LIVE Eredivisie | Excelsior loopt razendsnel weg bij PEC Zwolle na indrukwekkend eerbetoon",
+   "source": "De Telegraaf",
+   "link": "https://www.telegraaf.nl/sport/voetbal/live-eredivisie-excelsior-loopt-razendsnel-weg-bij-pec-zwolle-na-indrukwekkend-eerbetoon/165985997.html",
+   "published": "2026-12-12T20:22:00Z",
+   "clubs": [
+    "pec",
+    "excelsior"
+   ],
+   "player": null
+  },
   {
    "id": "9740a887411b",
    "title": "'Met De Bruyne haalt PSV de zekerheid dat ze kampioen worden, ook volgend jaar'",
