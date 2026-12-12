@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T07:59:57Z",
+ "updated": "2026-12-12T11:26:59Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -107,6 +107,58 @@
   }
  ],
  "items": [
+  {
+   "id": "487cadd182f0",
+   "title": "'De Bruyne twijfelt niet over PSV-transfer: Belg heeft verhuisdozen al ingepakt'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2169292/de-bruyne-zet-vol-in-op-psv-verhuisdozen-al-gepakt-napoli-verlangt-hoger-bod.html",
+   "published": "2026-12-12T11:24:32Z",
+   "clubs": [
+    "psv"
+   ],
+   "player": {
+    "name": "Kevin De Bruyne",
+    "photo": {
+     "artist": "Bryan Berlin",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_(cropped).jpg",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/960px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/500px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg"
+    },
+    "qid": "Q357984"
+   }
+  },
+  {
+   "id": "a711afed537b",
+   "title": "Nieuwe Fortuna-sponsor snapt argwaan na 'megagoede' deal: 'Zijn geen charlatans'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2169283/nieuwe-hoofdsponsor-fortuna-sittard-droomt-van-europees-voetbal.html",
+   "published": "2026-12-12T10:26:22Z",
+   "clubs": [
+    "fortuna"
+   ]
+  },
+  {
+   "id": "d7d3caeebd88",
+   "title": "Spaan snapt niets van Ajax-huurling: 'Zou een pandjesprins niet hebben aangedurfd'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2169275/henk-spaan-over-wanprestatie-ajax-bij-stvv.html",
+   "published": "2026-12-12T10:11:00Z",
+   "clubs": [
+    "ajax"
+   ]
+  },
+  {
+   "id": "8707cafd9fe0",
+   "title": "'Ajax maakt serieus werk van wintertransfer: officieel bod ligt op tafel'",
+   "source": "FCUpdate",
+   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/ajax-maakt-serieus-werk-van-wintertransfer-officieel-bod-ligt-op-tafel",
+   "published": "2026-12-12T09:45:00Z",
+   "clubs": [
+    "ajax"
+   ]
+  },
   {
    "id": "0863b47b77da",
    "title": "Contract tot 2029 maar nul minuten bij Ajax: waarom speelt zoon Van der Vaart niet?",
