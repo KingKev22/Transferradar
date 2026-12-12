@@ -1376,6 +1376,10 @@
   "checked": "2026-11-27T11:12:18+00:00",
   "player": null
  },
+ "spaan|ajax": {
+  "checked": "2026-12-12T13:44:17+00:00",
+  "player": null
+ },
  "speelstijl|feyenoord": {
   "checked": "2026-11-19T21:09:45+00:00",
   "player": null
@@ -1752,6 +1756,10 @@
   "checked": "2026-11-28T13:24:36+00:00",
   "player": null
  },
+ "zijn|fortuna": {
+  "checked": "2026-12-12T13:44:15+00:00",
+  "player": null
+ },
  "zijn|psv": {
   "checked": "2026-12-08T11:20:22+00:00",
   "player": null
@@ -1762,6 +1770,10 @@
  },
  "zonder|fortuna": {
   "checked": "2026-12-05T10:18:28+00:00",
+  "player": null
+ },
+ "zou|ajax": {
+  "checked": "2026-12-12T13:44:20+00:00",
   "player": null
  }
 }

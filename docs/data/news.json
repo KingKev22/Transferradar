@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T11:26:59Z",
+ "updated": "2026-12-12T13:44:05Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -108,6 +108,28 @@
  ],
  "items": [
   {
+   "id": "f1e878fcc0a4",
+   "title": "'PSV legt verbeterd bod bij Napoli neer, De Bruyne 'content' met salarisindicatie'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2169339/psv-legt-nieuw-bod-bij-napoli-neer-voor-de-bruyne.html",
+   "published": "2026-12-12T13:42:47Z",
+   "clubs": [
+    "psv"
+   ],
+   "player": {
+    "name": "Kevin De Bruyne",
+    "photo": {
+     "artist": "Bryan Berlin",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_(cropped).jpg",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/960px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/500px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg"
+    },
+    "qid": "Q357984"
+   }
+  },
+  {
    "id": "487cadd182f0",
    "title": "'De Bruyne twijfelt niet over PSV-transfer: Belg heeft verhuisdozen al ingepakt'",
    "source": "Voetbalprimeur",
@@ -137,7 +159,8 @@
    "published": "2026-12-12T10:26:22Z",
    "clubs": [
     "fortuna"
-   ]
+   ],
+   "player": null
   },
   {
    "id": "d7d3caeebd88",
@@ -147,7 +170,8 @@
    "published": "2026-12-12T10:11:00Z",
    "clubs": [
     "ajax"
-   ]
+   ],
+   "player": null
   },
   {
    "id": "8707cafd9fe0",
@@ -157,7 +181,8 @@
    "published": "2026-12-12T09:45:00Z",
    "clubs": [
     "ajax"
-   ]
+   ],
+   "player": null
   },
   {
    "id": "0863b47b77da",
