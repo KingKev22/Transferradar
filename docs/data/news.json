@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T12:21:28Z",
+ "updated": "2026-12-13T14:38:00Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -107,6 +107,38 @@
   }
  ],
  "items": [
+  {
+   "id": "8d062f122c62",
+   "title": "Pepi onthult wat Ajax-huurling Alders tegen hem zei na omhaal tijdens PSV-Telstar",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2169632/ricardo-pepi-enorm-blij-na-hattrick-tijdens-psv-telstar.html",
+   "published": "2026-12-13T13:57:14Z",
+   "clubs": [
+    "ajax",
+    "psv"
+   ]
+  },
+  {
+   "id": "7b8c0973431a",
+   "title": "'Ik heb mij laten vertellen dat Feyenoord in de winterstop moet gaan verkopen'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2169612/sinclair-bisschop-over-winterse-transferplannen-van-feyenoord.html",
+   "published": "2026-12-13T13:23:00Z",
+   "clubs": [
+    "feyenoord"
+   ]
+  },
+  {
+   "id": "72de09eec1eb",
+   "title": "Ricardo Pepi tekent met schitterende omhaal voor hoogtepunt bij eenvoudige zege van PSV op Telstar",
+   "source": "De Telegraaf",
+   "link": "https://www.telegraaf.nl/sport/voetbal/ricardo-pepi-tekent-met-schitterende-omhaal-voor-hoogtepunt-bij-eenvoudige-zege-van-psv-op-telstar/166062688.html",
+   "published": "2026-12-13T13:11:00Z",
+   "clubs": [
+    "psv",
+    "telstar"
+   ]
+  },
   {
    "id": "d1787003bf1c",
    "title": "De Telegraaf: 'PSV wil De Bruyne nog voor kerst binnenhalen, contract ligt klaar'",
@@ -5832,28 +5864,6 @@
     "ado"
    ],
    "player": null
-  },
-  {
-   "id": "131fb0a64596",
-   "title": "De Bruyne reageert op PSV-interesse: \"Wat komt, dat komt\"",
-   "source": "ESPN",
-   "link": "https://www.espn.nl/voetbal/artikel/_/id/17509193/de-bruyne-en-van-bommel-reageren-op-psv-interesse",
-   "published": "2026-11-13T12:58:24Z",
-   "clubs": [
-    "psv"
-   ],
-   "player": {
-    "name": "Kevin De Bruyne",
-    "qid": "Q357984",
-    "photo": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/960px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg",
-     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/500px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_(cropped).jpg",
-     "artist": "Bryan Berlin",
-     "license": "CC BY-SA 4.0",
-     "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
-    }
-   }
   }
  ]
 }
