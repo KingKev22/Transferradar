@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T09:11:23Z",
+ "updated": "2026-12-13T12:21:28Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -107,6 +107,80 @@
   }
  ],
  "items": [
+  {
+   "id": "d1787003bf1c",
+   "title": "De Telegraaf: 'PSV wil De Bruyne nog voor kerst binnenhalen, contract ligt klaar'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2169600/psv-ruikt-de-komst-van-de-bruyne-contract-ligt-klaar.html",
+   "published": "2026-12-13T12:01:00Z",
+   "clubs": [
+    "psv"
+   ],
+   "player": {
+    "name": "Kevin De Bruyne",
+    "photo": {
+     "artist": "Bryan Berlin",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_(cropped).jpg",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/960px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/500px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg"
+    },
+    "qid": "Q357984"
+   }
+  },
+  {
+   "id": "e5d1dddd8997",
+   "title": "Praat mee op VP: PSV loopt razendsnel weg bij Telstar en zit al vroeg op rozen",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2168677/praat-mee-op-vp-psv-telstar.html",
+   "published": "2026-12-13T11:49:48Z",
+   "clubs": [
+    "psv",
+    "telstar"
+   ]
+  },
+  {
+   "id": "18a7be91265f",
+   "title": "Telstar-uitblinker droomt van transfer naar top drie: 'Maar middenmoot mag ook'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/videos/2169576/patrick-brouwer-over-transfer-naar-fc-groningen-of-sc-heerenveen.html",
+   "published": "2026-12-13T11:27:59Z",
+   "clubs": [
+    "telstar"
+   ]
+  },
+  {
+   "id": "1f905a0d608f",
+   "title": "PSV-trainer Bosz sprak al met De Bruyne over wintertransfer: 'Lijkt me logisch'",
+   "source": "NU.nl",
+   "link": "https://www.nu.nl/voetbal/6419720/psv-trainer-bosz-sprak-al-met-de-bruyne-over-wintertransfer-lijkt-me-logisch.html",
+   "published": "2026-12-13T11:23:15Z",
+   "clubs": [
+    "psv"
+   ]
+  },
+  {
+   "id": "1fc57cdbae87",
+   "title": "LIVE Eredivisie | Pepi profiteert dankbaar: PSV loopt verder weg bij Telstar",
+   "source": "FCUpdate",
+   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/live-eredivisie-psv-ontvangt-angstgegner-telstar-in-eindhoven",
+   "published": "2026-12-13T11:15:00Z",
+   "clubs": [
+    "psv",
+    "telstar"
+   ]
+  },
+  {
+   "id": "3c8feb8ffd8f",
+   "title": "Bosz bevestigt gesprek met De Bruyne over transfer naar PSV: 'Ja, zeker'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2169583/peter-bosz-sprak-met-de-bruyne-over-psv-transfer.html",
+   "published": "2026-12-13T11:14:35Z",
+   "clubs": [
+    "psv"
+   ]
+  },
   {
    "id": "acef4716b4a9",
    "title": "Succestrainer Veldman duidelijk over contractverlenging bij Heerenveen",
