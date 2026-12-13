@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T18:16:37Z",
+ "updated": "2026-12-13T21:22:13Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -5982,17 +5982,6 @@
      "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
     }
    }
-  },
-  {
-   "id": "b85cf73ea970",
-   "title": "ADO maakt komst trainer Steijn officieel, Driessen assistent",
-   "source": "ESPN",
-   "link": "https://www.espn.nl/voetbal/artikel/_/id/17511150/ado-den-haag-trainer-maurice-steijn-jay-driessen",
-   "published": "2026-11-13T19:57:25Z",
-   "clubs": [
-    "ado"
-   ],
-   "player": null
   }
  ]
 }
