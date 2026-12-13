@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T16:26:17Z",
+ "updated": "2026-12-13T18:16:37Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -107,6 +107,16 @@
   }
  ],
  "items": [
+  {
+   "id": "b7caed333a67",
+   "title": "Lukkien werkt niet mee aan FC Groningen-transfers: 'Ik doe zelf de poort op slot'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2169721/lukkien-beleeft-krankzinnige-wedstrijd-tegen-feyenoord.html",
+   "published": "2026-12-13T17:32:41Z",
+   "clubs": [
+    "groningen"
+   ]
+  },
   {
    "id": "484affd7075c",
    "title": "Cambuur-verdediger kijkt uit naar terugkeer bij Ajax: 'Hebben nog veel contact'",
