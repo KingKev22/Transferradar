@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T02:06:42Z",
+ "updated": "2026-12-13T06:25:48Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -108,6 +108,17 @@
  ],
  "items": [
   {
+   "id": "1fd1f0d31ce5",
+   "title": "Ajax voelt het gemis: vertrek van Taylor laat pijnlijk gat achter",
+   "source": "FCUpdate",
+   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/ajax-gemis-kenneth-taylor-lazio-middenveld-transfer",
+   "published": "2026-12-13T05:25:13Z",
+   "clubs": [
+    "ajax"
+   ],
+   "player": null
+  },
+  {
    "id": "eccdad268b79",
    "title": "Ex-Feyenoorders juichen transfer De Bruyne naar PSV toe: 'Maak uitzondering'",
    "source": "Voetbalprimeur",
@@ -170,7 +181,8 @@
    "published": "2026-12-12T20:49:06Z",
    "clubs": [
     "heerenveen"
-   ]
+   ],
+   "player": null
   },
   {
    "id": "0ea953cfaa2c",
