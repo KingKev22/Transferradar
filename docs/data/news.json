@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T06:25:48Z",
+ "updated": "2026-12-13T09:11:23Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -107,6 +107,17 @@
   }
  ],
  "items": [
+  {
+   "id": "acef4716b4a9",
+   "title": "Succestrainer Veldman duidelijk over contractverlenging bij Heerenveen",
+   "source": "FCUpdate",
+   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/robin-veldman-contractverlenging-sc-heerenveen-gesprekken",
+   "published": "2026-12-13T08:10:20Z",
+   "clubs": [
+    "heerenveen"
+   ],
+   "player": null
+  },
   {
    "id": "1fd1f0d31ce5",
    "title": "Ajax voelt het gemis: vertrek van Taylor laat pijnlijk gat achter",
