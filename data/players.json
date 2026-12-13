@@ -188,6 +188,10 @@
    "qid": "Q191848"
   }
  },
+ "boze|feyenoord": {
+  "checked": "2026-12-13T23:21:37+00:00",
+  "player": null
+ },
  "brandt|ajax": {
   "checked": "2026-12-04T19:35:13+00:00",
   "player": null
@@ -324,6 +328,10 @@
    },
    "qid": "Q30007142"
   }
+ },
+ "denk|feyenoord": {
+  "checked": "2026-12-13T23:21:40+00:00",
+  "player": null
  },
  "derksen|ajax": {
   "checked": "2026-12-11T23:27:11+00:00",
@@ -717,6 +725,10 @@
    "qid": "Q161054"
   }
  },
+ "jan joost van gangelen": {
+  "checked": "2026-12-13T23:21:35+00:00",
+  "player": null
+ },
  "jerayno schaken": {
   "checked": "2026-11-27T11:11:59+00:00",
   "player": {
@@ -927,7 +939,7 @@
   }
  },
  "lukkien|groningen": {
-  "checked": "2026-11-26T22:16:30+00:00",
+  "checked": "2026-12-13T23:21:42+00:00",
   "player": null
  },
  "lullig|feyenoord": {

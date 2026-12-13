@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T21:22:13Z",
+ "updated": "2026-12-13T23:21:31Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -108,6 +108,50 @@
  ],
  "items": [
   {
+   "id": "5be87ee3f574",
+   "title": "PSV-target Kevin De Bruyne valt geblesseerd uit bij Napoli, Real Madrid haalt uit in La Liga",
+   "source": "De Telegraaf",
+   "link": "https://www.telegraaf.nl/sport/voetbal/psv-target-kevin-de-bruyne-valt-geblesseerd-uit-bij-napoli-real-madrid-haalt-uit-in-la-liga/166048419.html",
+   "published": "2026-12-13T22:26:00Z",
+   "clubs": [
+    "psv"
+   ],
+   "player": {
+    "name": "Kevin De Bruyne",
+    "photo": {
+     "artist": "Bryan Berlin",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_(cropped).jpg",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/960px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/500px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg"
+    },
+    "qid": "Q357984"
+   }
+  },
+  {
+   "id": "9e9d0ce3011b",
+   "title": "Jan Joost van Gangelen deelt Feyenoord-gerucht bij ESPN: 'Nog niet bevestigd'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2169811/jan-joost-van-gangelen-deelt-feyenoord-gerucht-bij-espn.html",
+   "published": "2026-12-13T21:56:51Z",
+   "clubs": [
+    "feyenoord"
+   ],
+   "player": null
+  },
+  {
+   "id": "f0417adb95f0",
+   "title": "Boze aanhang Feyenoord verlaat trainingscomplex na aankomst spelersbus: ’Denk dat ze wel even bang geweest zijn’",
+   "source": "De Telegraaf",
+   "link": "https://www.telegraaf.nl/sport/voetbal/boze-aanhang-feyenoord-verlaat-trainingscomplex-na-aankomst-spelersbus-denk-dat-ze-wel-even-bang-geweest-zijn/166087174.html",
+   "published": "2026-12-13T21:40:00Z",
+   "clubs": [
+    "feyenoord"
+   ],
+   "player": null
+  },
+  {
    "id": "b7caed333a67",
    "title": "Lukkien werkt niet mee aan FC Groningen-transfers: 'Ik doe zelf de poort op slot'",
    "source": "Voetbalprimeur",
@@ -115,7 +159,19 @@
    "published": "2026-12-13T17:32:41Z",
    "clubs": [
     "groningen"
-   ]
+   ],
+   "player": {
+    "name": "Dick Lukkien",
+    "photo": {
+     "artist": "Hans Reefman",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Dick_lukkien-1702301307.JPG",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Dick_lukkien-1702301307.JPG/960px-Dick_lukkien-1702301307.JPG",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Dick_lukkien-1702301307.JPG/500px-Dick_lukkien-1702301307.JPG"
+    },
+    "qid": "Q20972402"
+   }
   },
   {
    "id": "484affd7075c",
