@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T06:16:13Z",
+ "updated": "2026-12-14T08:58:27Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -107,6 +107,62 @@
   }
  ],
  "items": [
+  {
+   "id": "b3bdbc1c0ec7",
+   "title": "Bij Feyenoord haalt de realiteit de ambitie in",
+   "source": "VI",
+   "link": "https://www.vi.nl/pro/bij-feyenoord-haalt-de-realiteit-de-ambitie-in",
+   "published": "2026-12-14T08:00:00Z",
+   "clubs": [
+    "feyenoord"
+   ],
+   "player": null
+  },
+  {
+   "id": "cdced728e327",
+   "title": "'De vraag is hoe lang hij nog Groninger is, want zeker AZ heeft interesse'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2169860/fc-groningen-uitblinker-van-bergen-gelinkt-aan-az.html",
+   "published": "2026-12-14T07:12:03Z",
+   "clubs": [
+    "az"
+   ],
+   "player": null
+  },
+  {
+   "id": "216fd3309c67",
+   "title": "Vermoeid Ajax ontsnapt tegen Cambuur: 'We snakken naar de winterstop'",
+   "source": "NU.nl",
+   "link": "https://www.nu.nl/voetbal/6419782/vermoeid-ajax-ontsnapt-tegen-cambuur-we-snakken-naar-de-winterstop.html",
+   "published": "2026-12-14T06:48:27Z",
+   "clubs": [
+    "ajax",
+    "cambuur"
+   ],
+   "player": null
+  },
+  {
+   "id": "df57cde9dcc6",
+   "title": "Míchel mist energie bij Ajax: 'We snakken naar de winterstop'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/videos/2169856/michel-mist-energie-bij-ajax-we-snakken-naar-winterstop.html",
+   "published": "2026-12-14T06:44:29Z",
+   "clubs": [
+    "ajax"
+   ],
+   "player": {
+    "name": "Míchel",
+    "photo": {
+     "artist": "HulkMadridista",
+     "license": "CC BY-SA 3.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Michel09.jpg",
+     "src": "https://upload.wikimedia.org/wikipedia/commons/9/90/Michel09.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/9/90/Michel09.jpg"
+    },
+    "qid": "Q558689"
+   }
+  },
   {
    "id": "55fd027c0cf3",
    "title": "’De vraag is hoe lang hij nog Groninger is, want zeker AZ heeft interesse’",
