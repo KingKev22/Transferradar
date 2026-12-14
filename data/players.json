@@ -559,6 +559,21 @@
   "checked": "2026-12-05T10:18:31+00:00",
   "player": null
  },
+ "giovanni van bronckhorst": {
+  "checked": "2026-12-14T06:16:20+00:00",
+  "player": {
+   "name": "Giovanni van Bronckhorst",
+   "photo": {
+    "artist": "Beşiktaş JK",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Giovanni_van_Brocnkhorst_20240803.jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Giovanni_van_Brocnkhorst_20240803.jpg/960px-Giovanni_van_Brocnkhorst_20240803.jpg",
+    "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Giovanni_van_Brocnkhorst_20240803.jpg/500px-Giovanni_van_Brocnkhorst_20240803.jpg"
+   },
+   "qid": "Q173360"
+  }
+ },
  "gozubuyuk|az": {
   "checked": "2026-12-05T23:59:42+00:00",
   "player": null
@@ -569,6 +584,10 @@
  },
  "groningen|telstar": {
   "checked": "2026-12-05T03:24:00+00:00",
+  "player": null
+ },
+ "groninger|az": {
+  "checked": "2026-12-14T06:16:17+00:00",
   "player": null
  },
  "grote|ajax": {

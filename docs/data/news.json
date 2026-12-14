@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T23:21:31Z",
+ "updated": "2026-12-14T06:16:13Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -107,6 +107,39 @@
   }
  ],
  "items": [
+  {
+   "id": "55fd027c0cf3",
+   "title": "’De vraag is hoe lang hij nog Groninger is, want zeker AZ heeft interesse’",
+   "source": "De Telegraaf",
+   "link": "https://www.telegraaf.nl/sport/voetbal/de-vraag-is-hoe-lang-hij-nog-groninger-is-want-zeker-az-heeft-interesse/166083978.html",
+   "published": "2026-12-14T06:00:00Z",
+   "clubs": [
+    "az"
+   ],
+   "player": null
+  },
+  {
+   "id": "aab949560eb4",
+   "title": "Dick Advocaat genoemd als opvolger van Giovanni van Bronckhorst bij Feyenoord",
+   "source": "FCUpdate",
+   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/feyenoord-dick-advocaat-geopperd-opvolger-giovanni-van-bronckhorst",
+   "published": "2026-12-14T05:55:00Z",
+   "clubs": [
+    "feyenoord"
+   ],
+   "player": {
+    "name": "Giovanni van Bronckhorst",
+    "qid": "Q173360",
+    "photo": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Giovanni_van_Brocnkhorst_20240803.jpg/960px-Giovanni_van_Brocnkhorst_20240803.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Giovanni_van_Brocnkhorst_20240803.jpg/500px-Giovanni_van_Brocnkhorst_20240803.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Giovanni_van_Brocnkhorst_20240803.jpg",
+     "artist": "Beşiktaş JK",
+     "license": "CC BY 2.0",
+     "license_url": "https://creativecommons.org/licenses/by/2.0"
+    }
+   }
+  },
   {
    "id": "5be87ee3f574",
    "title": "PSV-target Kevin De Bruyne valt geblesseerd uit bij Napoli, Real Madrid haalt uit in La Liga",
@@ -2645,7 +2678,18 @@
    "clubs": [
     "feyenoord"
    ],
-   "player": null
+   "player": {
+    "name": "Giovanni van Bronckhorst",
+    "qid": "Q173360",
+    "photo": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Giovanni_van_Brocnkhorst_20240803.jpg/960px-Giovanni_van_Brocnkhorst_20240803.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Giovanni_van_Brocnkhorst_20240803.jpg/500px-Giovanni_van_Brocnkhorst_20240803.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Giovanni_van_Brocnkhorst_20240803.jpg",
+     "artist": "Beşiktaş JK",
+     "license": "CC BY 2.0",
+     "license_url": "https://creativecommons.org/licenses/by/2.0"
+    }
+   }
   },
   {
    "id": "5e468ec18816",
