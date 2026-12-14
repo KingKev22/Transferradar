@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T11:18:00Z",
+ "updated": "2026-12-14T14:17:21Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -107,6 +107,77 @@
   }
  ],
  "items": [
+  {
+   "id": "002e2d8d8f7c",
+   "title": "'Impuls voor Ajax lonkt in jacht op vleugelspits: Ávila wekt interesse'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2170083/avila-kan-ajax-meer-slagkracht-geven-argentijn-speelt-zich-in-kijker.html",
+   "published": "2026-12-14T14:14:40Z",
+   "clubs": [
+    "ajax"
+   ]
+  },
+  {
+   "id": "408095a1cbe3",
+   "title": "'Nieuwe informatie over Ajax en interesse in miljoenentransfer Kaio César'",
+   "source": "FCUpdate",
+   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/ajax-bod-al-hilal-kaio-cesar-transfer",
+   "published": "2026-12-14T13:55:02Z",
+   "clubs": [
+    "ajax"
+   ]
+  },
+  {
+   "id": "cd2c46abbc9e",
+   "title": "Opvallend transferadvies van PSV-coryfeeën: 'Ik zou De Bruyne niet halen'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2170050/opvallend-advies-psv-coryfeeen-ik-zou-de-bruyne-niet-halen.html",
+   "published": "2026-12-14T13:49:49Z",
+   "clubs": [
+    "psv"
+   ]
+  },
+  {
+   "id": "074d1ea97da9",
+   "title": "De comeback én de toekomst van Ajax-huurling Gastón Ávila",
+   "source": "VI",
+   "link": "https://www.vi.nl/pro/de-comeback-en-de-toekomst-van-ajax-huurling-gaston-avila",
+   "published": "2026-12-14T13:30:00Z",
+   "clubs": [
+    "ajax"
+   ]
+  },
+  {
+   "id": "b908305f82a2",
+   "title": "‘Barça-aanvaller gelinkt aan Ajax én Twente, kans op Eredivisie-transfer klein'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2170063/kans-klein-dat-jesse-bisiwu-naar-ajax-of-twente-gaat.html",
+   "published": "2026-12-14T13:24:32Z",
+   "clubs": [
+    "ajax",
+    "twente"
+   ]
+  },
+  {
+   "id": "37e0219d7032",
+   "title": "'Ajax kan in winterstop mogelijk alweer afscheid nemen van Marcos Leonardo'",
+   "source": "FCUpdate",
+   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/ajax-marcos-leonardo-interesse-palmeiras-opvolger-vitor-roque",
+   "published": "2026-12-14T13:10:03Z",
+   "clubs": [
+    "ajax"
+   ]
+  },
+  {
+   "id": "fb596c14a4cf",
+   "title": "'Ajax pakt door en legt bod neer bij Al Hilal voor Braziliaan Kaio César'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2169987/ajax-pakt-door-en-brengt-bod-uit-op-braziliaan-kaio-cesar.html",
+   "published": "2026-12-14T11:32:50Z",
+   "clubs": [
+    "ajax"
+   ]
+  },
   {
    "id": "22b4b7d5dc30",
    "title": "Ajax-spits Tolu haalt fel uit: 'Houd je mond en bemoei je met je eigen zaken'",
