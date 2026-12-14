@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T08:58:27Z",
+ "updated": "2026-12-14T11:18:00Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -107,6 +107,106 @@
   }
  ],
  "items": [
+  {
+   "id": "22b4b7d5dc30",
+   "title": "Ajax-spits Tolu haalt fel uit: 'Houd je mond en bemoei je met je eigen zaken'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2169957/ajax-spits-tolu-arokodare-fel-over-bidden-met-weghorst.html",
+   "published": "2026-12-14T11:02:55Z",
+   "clubs": [
+    "ajax"
+   ]
+  },
+  {
+   "id": "ece2c4ad1d5d",
+   "title": "Ajax-huurling neemt afscheid en keert terug in Amsterdam: 'Met tranen in m'n ogen'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2169924/avila-kondigt-terugkeer-naar-ajax-aan-na-huurperiode.html",
+   "published": "2026-12-14T11:01:20Z",
+   "clubs": [
+    "ajax"
+   ]
+  },
+  {
+   "id": "e771f7450b9e",
+   "title": "'Een vertrek bij Ajax? Ik heb nog geen tijd gehad om erover na te denken'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2169963/edvardsen-gelukkig-bij-ajax-ondanks-reserverol.html",
+   "published": "2026-12-14T10:49:41Z",
+   "clubs": [
+    "ajax"
+   ]
+  },
+  {
+   "id": "31a2586837da",
+   "title": "Ávila keert terug bij Ajax na emotioneel afscheid: 'Met tranen in mijn ogen'",
+   "source": "VI",
+   "link": "https://www.vi.nl/nieuws/avila-keert-terug-bij-ajax-na-emotioneel-afscheid-met-tranen-in-mijn-ogen",
+   "published": "2026-12-14T10:46:42Z",
+   "clubs": [
+    "ajax"
+   ]
+  },
+  {
+   "id": "bb310fafa215",
+   "title": "De Bruyne valt geblesseerd uit, Allegri komt met update over PSV-transfer",
+   "source": "FCUpdate",
+   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/de-bruyne-valt-geblesseerd-uit-allegri-komt-met-opvallende-update-richting-psv",
+   "published": "2026-12-14T10:32:17Z",
+   "clubs": [
+    "psv"
+   ]
+  },
+  {
+   "id": "c44a766745c7",
+   "title": "PSV-target De Bruyne valt geblesseerd uit: 'We moeten het verder onderzoeken'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2169950/zorgen-om-blessure-van-psv-target-de-bruyne.html",
+   "published": "2026-12-14T10:32:00Z",
+   "clubs": [
+    "psv"
+   ]
+  },
+  {
+   "id": "7315ef61b3f5",
+   "title": "Napoli-trainer Allegri bevestigt enkelblessure PSV-target Kevin De Bruyne: ’Hij kreeg een flinke tik’",
+   "source": "De Telegraaf",
+   "link": "https://www.telegraaf.nl/sport/voetbal/napoli-trainer-allegri-bevestigt-enkelblessure-psv-target-kevin-de-bruyne-hij-kreeg-een-flinke-tik/166108038.html",
+   "published": "2026-12-14T10:11:24Z",
+   "clubs": [
+    "psv"
+   ]
+  },
+  {
+   "id": "e5d389fc4d95",
+   "title": "'Palmeiras ziet interesse in ex-spits Barça groeien en klopt alvast aan bij Ajax'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2169939/palmeiras-informeert-bij-ajax-naar-situatie-van-marcos-leonardo.html",
+   "published": "2026-12-14T09:41:09Z",
+   "clubs": [
+    "ajax"
+   ]
+  },
+  {
+   "id": "6d98a78669b5",
+   "title": "Rigaux moet beslissen: deze spelers hebben kortlopend contract bij Feyenoord",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2168957/deze-spelers-van-feyenoord-beschikken-over-een-kortlopend-contract.html",
+   "published": "2026-12-14T09:30:00Z",
+   "clubs": [
+    "feyenoord"
+   ]
+  },
+  {
+   "id": "c3d1a67889e4",
+   "title": "Ajax treft Getafe in crisis: politie haalt ruziënde trainer en bestuurder uit elkaar",
+   "source": "FCUpdate",
+   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/ajax-treft-getafe-in-crisis-politie-haalt-ruziende-trainer-en-bestuurder-uit-elkaar",
+   "published": "2026-12-14T09:29:27Z",
+   "clubs": [
+    "ajax"
+   ]
+  },
   {
    "id": "b3bdbc1c0ec7",
    "title": "Bij Feyenoord haalt de realiteit de ambitie in",
