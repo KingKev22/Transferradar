@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T18:44:05Z",
+ "updated": "2026-12-14T20:41:55Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -107,6 +107,61 @@
   }
  ],
  "items": [
+  {
+   "id": "d48aba20aea7",
+   "title": "‘Feyenoord denkt aan oude bekende als opvolger Van Bronckhorst’",
+   "source": "FCUpdate",
+   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/feyenoord-opvolger-giovanni-van-bronckhorst",
+   "published": "2026-12-14T20:21:33Z",
+   "clubs": [
+    "feyenoord"
+   ],
+   "player": {
+    "name": "Giovanni van Bronckhorst",
+    "photo": {
+     "artist": "Beşiktaş JK",
+     "license": "CC BY 2.0",
+     "license_url": "https://creativecommons.org/licenses/by/2.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Giovanni_van_Brocnkhorst_20240803.jpg",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Giovanni_van_Brocnkhorst_20240803.jpg/960px-Giovanni_van_Brocnkhorst_20240803.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Giovanni_van_Brocnkhorst_20240803.jpg/500px-Giovanni_van_Brocnkhorst_20240803.jpg"
+    },
+    "qid": "Q173360"
+   }
+  },
+  {
+   "id": "d6c19c517b59",
+   "title": "Eerste geluiden uit Italië zijn dat blessure PSV-target Kevin De Bruyne mee lijkt te vallen",
+   "source": "De Telegraaf",
+   "link": "https://www.telegraaf.nl/sport/voetbal/eerste-geluiden-uit-italie-zijn-dat-blessure-psv-target-kevin-de-bruyne-mee-lijkt-te-vallen/166153450.html",
+   "published": "2026-12-14T19:17:08Z",
+   "clubs": [
+    "psv"
+   ],
+   "player": {
+    "name": "Kevin De Bruyne",
+    "photo": {
+     "artist": "Bryan Berlin",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_(cropped).jpg",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/960px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/500px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg"
+    },
+    "qid": "Q357984"
+   }
+  },
+  {
+   "id": "d09ea90a8abe",
+   "title": "Opvallend gerucht: 'Ajax denkt aan 19-jarige Argentijn van 25 miljoen euro'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2170199/ajax-wil-25-miljoen-euro-betalen-voor-alvaro-montoro-van-botafogo.html",
+   "published": "2026-12-14T19:16:23Z",
+   "clubs": [
+    "ajax"
+   ],
+   "player": null
+  },
   {
    "id": "972777f6c8a0",
    "title": "Mogelijke opvolger Van Bronckhorst genoemd: 'Feyenoord informeerde al naar hem'",
