@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T16:57:39Z",
+ "updated": "2026-12-14T18:44:05Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -107,6 +107,28 @@
   }
  ],
  "items": [
+  {
+   "id": "972777f6c8a0",
+   "title": "Mogelijke opvolger Van Bronckhorst genoemd: 'Feyenoord informeerde al naar hem'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2170183/driessen-noemt-pascal-jansen-als-mogelijke-trainer-feyenoord.html",
+   "published": "2026-12-14T17:08:28Z",
+   "clubs": [
+    "feyenoord"
+   ],
+   "player": {
+    "name": "Giovanni van Bronckhorst",
+    "photo": {
+     "artist": "Beşiktaş JK",
+     "license": "CC BY 2.0",
+     "license_url": "https://creativecommons.org/licenses/by/2.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Giovanni_van_Brocnkhorst_20240803.jpg",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Giovanni_van_Brocnkhorst_20240803.jpg/960px-Giovanni_van_Brocnkhorst_20240803.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Giovanni_van_Brocnkhorst_20240803.jpg/500px-Giovanni_van_Brocnkhorst_20240803.jpg"
+    },
+    "qid": "Q173360"
+   }
+  },
   {
    "id": "15272c790565",
    "title": "Anco Jansen haalt snoeihard uit naar PEC Zwolle: 'Wie heeft deze jongens gescout?'",
