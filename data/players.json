@@ -31,6 +31,10 @@
   "checked": "2026-11-29T09:10:37+00:00",
   "player": null
  },
+ "al hilal|ajax": {
+  "checked": "2026-12-14T16:58:03+00:00",
+  "player": null
+ },
  "alders|ajax,psv": {
   "checked": "2026-12-13T16:26:26+00:00",
   "player": null
@@ -56,8 +60,23 @@
   "player": null
  },
  "amsterdam|ajax": {
-  "checked": "2026-11-18T16:23:10+00:00",
+  "checked": "2026-12-14T16:58:07+00:00",
   "player": null
+ },
+ "anco jansen": {
+  "checked": "2026-12-14T16:57:44+00:00",
+  "player": {
+   "name": "Anco Jansen",
+   "photo": {
+    "artist": "Hans Reefman",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Anco_Jansen.JPG",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Anco_Jansen.JPG/960px-Anco_Jansen.JPG",
+    "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Anco_Jansen.JPG/500px-Anco_Jansen.JPG"
+   },
+   "qid": "Q2943775"
+  }
  },
  "anis hadj moussa": {
   "checked": "2026-11-23T19:23:32+00:00",
@@ -98,6 +117,10 @@
   "checked": "2026-11-26T07:45:17+00:00",
   "player": null
  },
+ "avila|ajax": {
+  "checked": "2026-12-14T16:57:49+00:00",
+  "player": null
+ },
  "ayase ueda": {
   "checked": "2026-12-01T19:08:40+00:00",
   "player": {
@@ -119,6 +142,14 @@
  },
  "baouf|cambuur": {
   "checked": "2026-12-05T17:10:38+00:00",
+  "player": null
+ },
+ "barca|ajax": {
+  "checked": "2026-12-14T16:58:12+00:00",
+  "player": null
+ },
+ "barca|ajax,twente": {
+  "checked": "2026-12-14T16:57:56+00:00",
   "player": null
  },
  "bayern|psv": {
@@ -194,6 +225,10 @@
  },
  "brandt|ajax": {
   "checked": "2026-12-04T19:35:13+00:00",
+  "player": null
+ },
+ "braziliaan kaio cesar": {
+  "checked": "2026-12-14T16:58:00+00:00",
   "player": null
  },
  "brengen|ajax,feyenoord": {
@@ -517,6 +552,14 @@
   "checked": "2026-12-04T19:35:23+00:00",
   "player": null
  },
+ "gaston avila": {
+  "checked": "2026-12-14T16:57:53+00:00",
+  "player": {
+   "name": "Gastón Ávila",
+   "photo": null,
+   "qid": "Q61866581"
+  }
+ },
  "geelen|ajax": {
   "checked": "2026-11-25T17:19:09+00:00",
   "player": null
@@ -550,6 +593,10 @@
    },
    "qid": "Q1094306"
   }
+ },
+ "getafe|ajax": {
+  "checked": "2026-12-14T16:58:17+00:00",
+  "player": null
  },
  "gezamenlijke|heerenveen": {
   "checked": "2026-11-27T11:12:01+00:00",
@@ -709,6 +756,10 @@
   "checked": "2026-11-18T03:10:18+00:00",
   "player": null
  },
+ "houd|ajax": {
+  "checked": "2026-12-14T16:58:05+00:00",
+  "player": null
+ },
  "iedereen|twente": {
   "checked": "2026-12-11T08:15:28+00:00",
   "player": null
@@ -719,6 +770,10 @@
  },
  "ijsselmeervogels|feyenoord,sparta": {
   "checked": "2026-11-26T14:32:15+00:00",
+  "player": null
+ },
+ "impuls|ajax": {
+  "checked": "2026-12-14T16:57:47+00:00",
   "player": null
  },
  "israel|twente": {
@@ -801,6 +856,14 @@
  "juste|feyenoord": {
   "checked": "2026-12-01T00:09:01+00:00",
   "player": null
+ },
+ "kaio cesar": {
+  "checked": "2026-12-14T16:57:51+00:00",
+  "player": {
+   "name": "Kaio César Andrade Lima",
+   "photo": null,
+   "qid": "Q116783462"
+  }
  },
  "kamp jordi cruijff": {
   "checked": "2026-12-01T19:08:26+00:00",
@@ -996,6 +1059,21 @@
  "man utd": {
   "checked": "2026-11-28T13:24:39+00:00",
   "player": null
+ },
+ "marcos leonardo": {
+  "checked": "2026-12-14T16:57:59+00:00",
+  "player": {
+   "name": "Marcos Leonardo Santos Almeida",
+   "photo": {
+    "artist": "SOCCER DIGITAL",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Marcos-Leonardo-Santos-jul-2022.jpg",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Marcos-Leonardo-Santos-jul-2022.jpg",
+    "src_small": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Marcos-Leonardo-Santos-jul-2022.jpg"
+   },
+   "qid": "Q98534760"
+  }
  },
  "mark van bommel": {
   "checked": "2026-12-07T13:46:16+00:00",
@@ -1194,6 +1272,10 @@
    "qid": "Q28753836"
   }
  },
+ "palmeiras|ajax": {
+  "checked": "2026-12-14T16:58:10+00:00",
+  "player": null
+ },
  "pascal jansen": {
   "checked": "2026-11-22T17:03:57+00:00",
   "player": {
@@ -1365,7 +1447,7 @@
   }
  },
  "rigaux|feyenoord": {
-  "checked": "2026-11-29T13:25:36+00:00",
+  "checked": "2026-12-14T16:58:15+00:00",
   "player": null
  },
  "robin peter": {
