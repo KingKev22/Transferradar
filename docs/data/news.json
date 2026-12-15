@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T20:41:55Z",
+ "updated": "2026-12-15T03:00:41Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -107,6 +107,28 @@
   }
  ],
  "items": [
+  {
+   "id": "1f08cf4bea01",
+   "title": "Ajax-trainer Míchel biedt excuses aan voor zijn gedrag na kritiek van zijn vrouw",
+   "source": "ESPN",
+   "link": "https://www.espn.nl/voetbal/artikel/_/id/17639399/michel-biedt-excuses-aan-nadat-zijn-vrouw-hem-aansprak-op-agressieve-reactie-bij-sint-truiden",
+   "published": "2026-12-14T21:54:47Z",
+   "clubs": [
+    "ajax"
+   ],
+   "player": {
+    "name": "Míchel",
+    "photo": {
+     "artist": "HulkMadridista",
+     "license": "CC BY-SA 3.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Michel09.jpg",
+     "src": "https://upload.wikimedia.org/wikipedia/commons/9/90/Michel09.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/9/90/Michel09.jpg"
+    },
+    "qid": "Q558689"
+   }
+  },
   {
    "id": "d48aba20aea7",
    "title": "‘Feyenoord denkt aan oude bekende als opvolger Van Bronckhorst’",
