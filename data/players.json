@@ -105,6 +105,10 @@
   "checked": "2026-11-25T22:19:41+00:00",
   "player": null
  },
+ "argentijnse|ajax": {
+  "checked": "2026-12-15T23:38:39+00:00",
+  "player": null
+ },
  "argentijn|ajax": {
   "checked": "2026-12-14T20:42:01+00:00",
   "player": null
@@ -259,9 +263,28 @@
   "checked": "2026-11-22T17:03:51+00:00",
   "player": null
  },
+ "buijs|feyenoord": {
+  "checked": "2026-12-15T23:39:39+00:00",
+  "player": null
+ },
  "buijs|fortuna": {
   "checked": "2026-11-18T03:10:28+00:00",
   "player": null
+ },
+ "calvin bassey": {
+  "checked": "2026-12-15T23:39:18+00:00",
+  "player": {
+   "name": "Calvin Bassey",
+   "photo": {
+    "artist": "Carlo Bruil Fotografie",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:GAE_-_Ajax_-_52788531068_(Calvin_Bassey).jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/GAE_-_Ajax_-_52788531068_%28Calvin_Bassey%29.jpg/960px-GAE_-_Ajax_-_52788531068_%28Calvin_Bassey%29.jpg",
+    "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/GAE_-_Ajax_-_52788531068_%28Calvin_Bassey%29.jpg/500px-GAE_-_Ajax_-_52788531068_%28Calvin_Bassey%29.jpg"
+   },
+   "qid": "Q97059010"
+  }
  },
  "canada|feyenoord": {
   "checked": "2026-12-15T09:24:23+00:00",
@@ -325,6 +348,10 @@
    },
    "qid": "Q779338"
   }
+ },
+ "dan|feyenoord": {
+  "checked": "2026-12-15T23:39:30+00:00",
+  "player": null
  },
  "dan|heerenveen": {
   "checked": "2026-11-19T01:36:56+00:00",
@@ -419,8 +446,16 @@
    "qid": "Q2212041"
   }
  },
+ "directie|feyenoord,psv": {
+  "checked": "2026-12-15T23:39:34+00:00",
+  "player": null
+ },
  "doel|excelsior": {
   "checked": "2026-11-20T18:14:48+00:00",
+  "player": null
+ },
+ "dreun|feyenoord": {
+  "checked": "2026-12-15T23:39:43+00:00",
   "player": null
  },
  "driessen|ado": {
@@ -447,6 +482,10 @@
   "checked": "2026-11-26T07:45:11+00:00",
   "player": null
  },
+ "eindhovense|psv": {
+  "checked": "2026-12-15T23:39:09+00:00",
+  "player": null
+ },
  "eindhoven|psv": {
   "checked": "2026-12-09T15:08:28+00:00",
   "player": null
@@ -465,6 +504,10 @@
    },
    "qid": "Q201896"
   }
+ },
+ "emotioneel|feyenoord": {
+  "checked": "2026-12-15T23:39:27+00:00",
+  "player": null
  },
  "emre mor": {
   "checked": "2026-11-23T19:23:17+00:00",
@@ -514,6 +557,10 @@
  },
  "europees|heerenveen": {
   "checked": "2026-11-19T21:09:50+00:00",
+  "player": null
+ },
+ "familie|feyenoord": {
+  "checked": "2026-12-15T23:39:00+00:00",
   "player": null
  },
  "farioli|ajax": {
@@ -582,6 +629,10 @@
  },
  "geelen|ajax": {
   "checked": "2026-11-25T17:19:09+00:00",
+  "player": null
+ },
+ "gemeente eindhoven": {
+  "checked": "2026-12-15T23:39:03+00:00",
   "player": null
  },
  "gernot trauner": {
@@ -655,6 +706,10 @@
    },
    "qid": "Q173360"
   }
+ },
+ "gio|feyenoord": {
+  "checked": "2026-12-15T23:39:41+00:00",
+  "player": null
  },
  "gozubuyuk|az": {
   "checked": "2026-12-05T23:59:42+00:00",
@@ -799,6 +854,10 @@
   "checked": "2026-12-11T08:15:28+00:00",
   "player": null
  },
+ "ihattaren|feyenoord": {
+  "checked": "2026-12-15T23:39:36+00:00",
+  "player": null
+ },
  "ihattaren|fortuna": {
   "checked": "2026-12-05T10:18:26+00:00",
   "player": null
@@ -834,6 +893,10 @@
    "qid": "Q161054"
   }
  },
+ "jaap|psv": {
+  "checked": "2026-12-15T23:39:21+00:00",
+  "player": null
+ },
  "jan joost van gangelen": {
   "checked": "2026-12-13T23:21:35+00:00",
   "player": null
@@ -845,6 +908,10 @@
    "photo": null,
    "qid": "Q141315971"
   }
+ },
+ "jessey|utrecht": {
+  "checked": "2026-12-15T23:38:47+00:00",
+  "player": null
  },
  "john van t schip": {
   "checked": "2026-11-18T03:10:35+00:00",
@@ -1118,6 +1185,14 @@
    "qid": "Q98534760"
   }
  },
+ "mark otten": {
+  "checked": "2026-12-15T23:38:45+00:00",
+  "player": {
+   "name": "Mark Otten",
+   "photo": null,
+   "qid": "Q846137"
+  }
+ },
  "mark van bommel": {
   "checked": "2026-12-07T13:46:16+00:00",
   "player": {
@@ -1185,6 +1260,21 @@
     "src_small": "https://upload.wikimedia.org/wikipedia/commons/9/90/Michel09.jpg"
    },
    "qid": "Q558689"
+  }
+ },
+ "michiel kramer": {
+  "checked": "2026-12-15T23:39:15+00:00",
+  "player": {
+   "name": "Michiel Kramer",
+   "photo": {
+    "artist": "Richard Mulder",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Michiel_Kramer_(2015).jpg",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Michiel_Kramer_%282015%29.jpg",
+    "src_small": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Michiel_Kramer_%282015%29.jpg"
+   },
+   "qid": "Q777363"
   }
  },
  "mijnans|az": {
@@ -1289,6 +1379,10 @@
  },
  "ontslagen correia": {
   "checked": "2026-11-23T15:28:02+00:00",
+  "player": null
+ },
+ "ontslag|feyenoord": {
+  "checked": "2026-12-15T23:38:56+00:00",
   "player": null
  },
  "ooit|ajax": {
@@ -1423,6 +1517,10 @@
    "photo": null,
    "qid": "Q137187852"
   }
+ },
+ "philips stadion": {
+  "checked": "2026-12-15T23:39:05+00:00",
+  "player": null
  },
  "plug|feyenoord": {
   "checked": "2026-11-22T11:58:36+00:00",
@@ -1614,6 +1712,10 @@
   "checked": "2026-12-08T11:20:27+00:00",
   "player": null
  },
+ "slechts|feyenoord": {
+  "checked": "2026-12-15T23:38:58+00:00",
+  "player": null
+ },
  "slot|ajax,feyenoord": {
   "checked": "2026-11-27T11:12:18+00:00",
   "player": null
@@ -1630,8 +1732,16 @@
   "checked": "2026-11-19T21:09:45+00:00",
   "player": null
  },
+ "stam|psv": {
+  "checked": "2026-12-15T23:39:23+00:00",
+  "player": null
+ },
  "stam|twente": {
   "checked": "2026-12-01T08:52:22+00:00",
+  "player": null
+ },
+ "stap|psv": {
+  "checked": "2026-12-15T23:39:07+00:00",
   "player": null
  },
  "steijn|ado": {
@@ -1831,6 +1941,10 @@
   "checked": "2026-12-10T11:58:57+00:00",
   "player": null
  },
+ "valentijn driessen": {
+  "checked": "2026-12-15T23:38:54+00:00",
+  "player": null
+ },
  "van bommel|psv": {
   "checked": "2026-12-04T22:12:17+00:00",
   "player": null
@@ -1843,8 +1957,16 @@
   "checked": "2026-12-04T22:12:23+00:00",
   "player": null
  },
+ "van bronckhorst|feyenoord,psv": {
+  "checked": "2026-12-15T23:39:32+00:00",
+  "player": null
+ },
  "van bronkchorst|excelsior": {
   "checked": "2026-11-20T18:14:46+00:00",
+  "player": null
+ },
+ "van bronkhorst|feyenoord": {
+  "checked": "2026-12-15T23:38:49+00:00",
   "player": null
  },
  "van den brom|twente": {
@@ -1926,6 +2048,14 @@
   "checked": "2026-12-12T21:29:45+00:00",
   "player": null
  },
+ "volgende|psv": {
+  "checked": "2026-12-15T23:39:12+00:00",
+  "player": null
+ },
+ "volg|feyenoord": {
+  "checked": "2026-12-15T23:39:25+00:00",
+  "player": null
+ },
  "volle|ajax,feyenoord": {
   "checked": "2026-11-28T15:05:49+00:00",
   "player": null
@@ -1969,6 +2099,14 @@
  "wellicht|ajax,feyenoord": {
   "checked": "2026-11-23T19:23:19+00:00",
   "player": null
+ },
+ "wesley sneijder": {
+  "checked": "2026-12-15T23:38:42+00:00",
+  "player": {
+   "name": "Wesley Sneijder",
+   "photo": null,
+   "qid": "Q124086"
+  }
  },
  "wijndal|ajax": {
   "checked": "2026-12-04T19:35:07+00:00",
@@ -2044,6 +2182,10 @@
  },
  "zijn|psv": {
   "checked": "2026-12-08T11:20:22+00:00",
+  "player": null
+ },
+ "zit|feyenoord": {
+  "checked": "2026-12-15T23:38:51+00:00",
   "player": null
  },
  "ziyech|twente": {

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T21:31:19Z",
+ "updated": "2026-12-15T23:38:34Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -108,6 +108,65 @@
  ],
  "items": [
   {
+   "id": "39f01af30723",
+   "title": "'Ajax-huurling heeft 'voorkeur' om in Europa te spelen na Argentijnse interesse'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2170645/ajax-huurling-carrizo-wil-in-europa-blijven-ondanks-interesse-boca-juniors.html",
+   "published": "2026-12-15T23:04:01Z",
+   "clubs": [
+    "ajax"
+   ],
+   "player": null
+  },
+  {
+   "id": "438e010e48d5",
+   "title": "Wesley Sneijder haalt uit naar FC Utrecht-interim Mark Otten en neemt het op voor zijn zoon Jessey (20)",
+   "source": "De Telegraaf",
+   "link": "https://www.telegraaf.nl/sport/voetbal/wesley-sneijder-haalt-uit-naar-fc-utrecht-interim-mark-otten-en-neemt-het-op-voor-zijn-zoon-jessey-20/166221292.html",
+   "published": "2026-12-15T22:48:31Z",
+   "clubs": [
+    "utrecht"
+   ],
+   "player": {
+    "name": "Wesley Sneijder",
+    "qid": "Q124086",
+    "photo": null
+   }
+  },
+  {
+   "id": "3f16c4a049c1",
+   "title": "'FC Twente en Ten Hag mogelijk de winterse transfermarkt op na fikse tegenvaller'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2167853/ten-hag-wil-fc-twente-mogelijk-versterken-met-verdediger.html",
+   "published": "2026-12-15T22:30:00Z",
+   "clubs": [
+    "twente"
+   ],
+   "player": {
+    "name": "Erik ten Hag",
+    "photo": {
+     "artist": "Olga Shcherbytska",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D1%82%D0%B0%D1%8F_%D1%82%D1%80%D0%B5%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B0_%C2%AB%D0%90%D1%8F%D0%BA%D1%81%D0%B0%C2%BB_%D0%BF%D0%B5%D1%80%D0%B5%D0%B4_%D0%BC%D0%B0%D1%82%D1%87%D0%B5%D0%BC_%D1%81_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB._27_%D0%B0%D0%B2%D0%B3%D1%83%D1%81%D1%82%D0%B0_2018_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_900304_(Erik_ten_Hag).jpg",
+     "src": "https://upload.wikimedia.org/wikipedia/commons/f/fc/%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D1%82%D0%B0%D1%8F_%D1%82%D1%80%D0%B5%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B0_%C2%AB%D0%90%D1%8F%D0%BA%D1%81%D0%B0%C2%BB_%D0%BF%D0%B5%D1%80%D0%B5%D0%B4_%D0%BC%D0%B0%D1%82%D1%87%D0%B5%D0%BC_%D1%81_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB._27_%D0%B0%D0%B2%D0%B3%D1%83%D1%81%D1%82%D0%B0_2018_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_900304_%28Erik_ten_Hag%29.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/f/fc/%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D1%82%D0%B0%D1%8F_%D1%82%D1%80%D0%B5%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B0_%C2%AB%D0%90%D1%8F%D0%BA%D1%81%D0%B0%C2%BB_%D0%BF%D0%B5%D1%80%D0%B5%D0%B4_%D0%BC%D0%B0%D1%82%D1%87%D0%B5%D0%BC_%D1%81_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB._27_%D0%B0%D0%B2%D0%B3%D1%83%D1%81%D1%82%D0%B0_2018_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_900304_%28Erik_ten_Hag%29.jpg"
+    },
+    "qid": "Q2844569"
+   }
+  },
+  {
+   "id": "b01d283737e9",
+   "title": "Feyenoord-watcher sluit gedroomde Van Bronkhorst-opvolger uit: 'Zit hem nog dwars'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2170631/feyenoord-watcher-krabbendam-sluit-terugkeer-slot-uit.html",
+   "published": "2026-12-15T21:59:41Z",
+   "clubs": [
+    "feyenoord"
+   ],
+   "player": null
+  },
+  {
    "id": "cdfa16d20ace",
    "title": "Valentijn Driessen voorspelt volgend vertrek bij Feyenoord: 'Ontslag of zelf opstappen'",
    "source": "FCUpdate",
@@ -115,7 +174,8 @@
    "published": "2026-12-15T20:36:00Z",
    "clubs": [
     "feyenoord"
-   ]
+   ],
+   "player": null
   },
   {
    "id": "b2559d75de5b",
@@ -125,7 +185,19 @@
    "published": "2026-12-15T19:29:00Z",
    "clubs": [
     "feyenoord"
-   ]
+   ],
+   "player": {
+    "name": "Giovanni van Bronckhorst",
+    "photo": {
+     "artist": "Beşiktaş JK",
+     "license": "CC BY 2.0",
+     "license_url": "https://creativecommons.org/licenses/by/2.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Giovanni_van_Brocnkhorst_20240803.jpg",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Giovanni_van_Brocnkhorst_20240803.jpg/960px-Giovanni_van_Brocnkhorst_20240803.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Giovanni_van_Brocnkhorst_20240803.jpg/500px-Giovanni_van_Brocnkhorst_20240803.jpg"
+    },
+    "qid": "Q173360"
+   }
   },
   {
    "id": "5c093fa95179",
@@ -135,7 +207,8 @@
    "published": "2026-12-15T18:37:51Z",
    "clubs": [
     "feyenoord"
-   ]
+   ],
+   "player": null
   },
   {
    "id": "542fd96704bf",
@@ -145,7 +218,19 @@
    "published": "2026-12-15T18:33:00Z",
    "clubs": [
     "feyenoord"
-   ]
+   ],
+   "player": {
+    "name": "Danny Buijs",
+    "photo": {
+     "artist": "Knurftendans",
+     "license": "Public domain",
+     "license_url": "",
+     "page": "https://commons.wikimedia.org/wiki/File:Danny_Buijs_008.jpg",
+     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Danny_Buijs_008.jpg/500px-Danny_Buijs_008.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Danny_Buijs_008.jpg/500px-Danny_Buijs_008.jpg"
+    },
+    "qid": "Q779338"
+   }
   },
   {
    "id": "bdecefb3d208",
@@ -155,7 +240,8 @@
    "published": "2026-12-15T17:57:52Z",
    "clubs": [
     "psv"
-   ]
+   ],
+   "player": null
   },
   {
    "id": "28db4541141a",
@@ -165,7 +251,8 @@
    "published": "2026-12-15T17:55:00Z",
    "clubs": [
     "psv"
-   ]
+   ],
+   "player": null
   },
   {
    "id": "78a919adec34",
@@ -197,7 +284,8 @@
    "published": "2026-12-15T17:21:01Z",
    "clubs": [
     "psv"
-   ]
+   ],
+   "player": null
   },
   {
    "id": "6aea91ccafe7",
@@ -207,7 +295,19 @@
    "published": "2026-12-15T17:19:10Z",
    "clubs": [
     "feyenoord"
-   ]
+   ],
+   "player": {
+    "name": "Michiel Kramer",
+    "qid": "Q777363",
+    "photo": {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Michiel_Kramer_%282015%29.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Michiel_Kramer_%282015%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Michiel_Kramer_(2015).jpg",
+     "artist": "Richard Mulder",
+     "license": "CC BY-SA 3.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+   }
   },
   {
    "id": "b4c90500a97b",
@@ -217,7 +317,19 @@
    "published": "2026-12-15T16:59:02Z",
    "clubs": [
     "ajax"
-   ]
+   ],
+   "player": {
+    "name": "Calvin Bassey",
+    "qid": "Q97059010",
+    "photo": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/GAE_-_Ajax_-_52788531068_%28Calvin_Bassey%29.jpg/960px-GAE_-_Ajax_-_52788531068_%28Calvin_Bassey%29.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/GAE_-_Ajax_-_52788531068_%28Calvin_Bassey%29.jpg/500px-GAE_-_Ajax_-_52788531068_%28Calvin_Bassey%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:GAE_-_Ajax_-_52788531068_(Calvin_Bassey).jpg",
+     "artist": "Carlo Bruil Fotografie",
+     "license": "CC BY 2.0",
+     "license_url": "https://creativecommons.org/licenses/by/2.0"
+    }
+   }
   },
   {
    "id": "20307a830a18",
@@ -227,7 +339,8 @@
    "published": "2026-12-15T16:59:00Z",
    "clubs": [
     "psv"
-   ]
+   ],
+   "player": null
   },
   {
    "id": "847903448bb7",
@@ -237,7 +350,19 @@
    "published": "2026-12-15T16:12:32Z",
    "clubs": [
     "feyenoord"
-   ]
+   ],
+   "player": {
+    "name": "Giovanni van Bronckhorst",
+    "photo": {
+     "artist": "Beşiktaş JK",
+     "license": "CC BY 2.0",
+     "license_url": "https://creativecommons.org/licenses/by/2.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Giovanni_van_Brocnkhorst_20240803.jpg",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Giovanni_van_Brocnkhorst_20240803.jpg/960px-Giovanni_van_Brocnkhorst_20240803.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Giovanni_van_Brocnkhorst_20240803.jpg/500px-Giovanni_van_Brocnkhorst_20240803.jpg"
+    },
+    "qid": "Q173360"
+   }
   },
   {
    "id": "f7c0318b08e2",
@@ -258,7 +383,19 @@
    "published": "2026-12-15T14:08:55Z",
    "clubs": [
     "feyenoord"
-   ]
+   ],
+   "player": {
+    "name": "Giovanni van Bronckhorst",
+    "photo": {
+     "artist": "Beşiktaş JK",
+     "license": "CC BY 2.0",
+     "license_url": "https://creativecommons.org/licenses/by/2.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Giovanni_van_Brocnkhorst_20240803.jpg",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Giovanni_van_Brocnkhorst_20240803.jpg/960px-Giovanni_van_Brocnkhorst_20240803.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Giovanni_van_Brocnkhorst_20240803.jpg/500px-Giovanni_van_Brocnkhorst_20240803.jpg"
+    },
+    "qid": "Q173360"
+   }
   },
   {
    "id": "245b386385fc",
@@ -268,7 +405,19 @@
    "published": "2026-12-15T13:45:02Z",
    "clubs": [
     "feyenoord"
-   ]
+   ],
+   "player": {
+    "name": "Giovanni van Bronckhorst",
+    "photo": {
+     "artist": "Beşiktaş JK",
+     "license": "CC BY 2.0",
+     "license_url": "https://creativecommons.org/licenses/by/2.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Giovanni_van_Brocnkhorst_20240803.jpg",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Giovanni_van_Brocnkhorst_20240803.jpg/960px-Giovanni_van_Brocnkhorst_20240803.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Giovanni_van_Brocnkhorst_20240803.jpg/500px-Giovanni_van_Brocnkhorst_20240803.jpg"
+    },
+    "qid": "Q173360"
+   }
   },
   {
    "id": "f0108f319ece",
@@ -279,7 +428,19 @@
    "clubs": [
     "psv",
     "feyenoord"
-   ]
+   ],
+   "player": {
+    "name": "Giovanni van Bronckhorst",
+    "photo": {
+     "artist": "Beşiktaş JK",
+     "license": "CC BY 2.0",
+     "license_url": "https://creativecommons.org/licenses/by/2.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Giovanni_van_Brocnkhorst_20240803.jpg",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Giovanni_van_Brocnkhorst_20240803.jpg/960px-Giovanni_van_Brocnkhorst_20240803.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Giovanni_van_Brocnkhorst_20240803.jpg/500px-Giovanni_van_Brocnkhorst_20240803.jpg"
+    },
+    "qid": "Q173360"
+   }
   },
   {
    "id": "fbd066828ca8",
@@ -289,7 +450,19 @@
    "published": "2026-12-15T13:31:57Z",
    "clubs": [
     "feyenoord"
-   ]
+   ],
+   "player": {
+    "name": "Giovanni van Bronckhorst",
+    "photo": {
+     "artist": "Beşiktaş JK",
+     "license": "CC BY 2.0",
+     "license_url": "https://creativecommons.org/licenses/by/2.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Giovanni_van_Brocnkhorst_20240803.jpg",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Giovanni_van_Brocnkhorst_20240803.jpg/960px-Giovanni_van_Brocnkhorst_20240803.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Giovanni_van_Brocnkhorst_20240803.jpg/500px-Giovanni_van_Brocnkhorst_20240803.jpg"
+    },
+    "qid": "Q173360"
+   }
   },
   {
    "id": "41eb15c00cf5",
@@ -299,7 +472,19 @@
    "published": "2026-12-15T13:18:00Z",
    "clubs": [
     "feyenoord"
-   ]
+   ],
+   "player": {
+    "name": "Giovanni van Bronckhorst",
+    "photo": {
+     "artist": "Beşiktaş JK",
+     "license": "CC BY 2.0",
+     "license_url": "https://creativecommons.org/licenses/by/2.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Giovanni_van_Brocnkhorst_20240803.jpg",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Giovanni_van_Brocnkhorst_20240803.jpg/960px-Giovanni_van_Brocnkhorst_20240803.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Giovanni_van_Brocnkhorst_20240803.jpg/500px-Giovanni_van_Brocnkhorst_20240803.jpg"
+    },
+    "qid": "Q173360"
+   }
   },
   {
    "id": "0c4554ae7c74",
@@ -309,7 +494,19 @@
    "published": "2026-12-15T13:00:00Z",
    "clubs": [
     "feyenoord"
-   ]
+   ],
+   "player": {
+    "name": "Danny Buijs",
+    "photo": {
+     "artist": "Knurftendans",
+     "license": "Public domain",
+     "license_url": "",
+     "page": "https://commons.wikimedia.org/wiki/File:Danny_Buijs_008.jpg",
+     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Danny_Buijs_008.jpg/500px-Danny_Buijs_008.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Danny_Buijs_008.jpg/500px-Danny_Buijs_008.jpg"
+    },
+    "qid": "Q779338"
+   }
   },
   {
    "id": "35b6c4fca317",
@@ -319,7 +516,19 @@
    "published": "2026-12-15T12:54:00Z",
    "clubs": [
     "feyenoord"
-   ]
+   ],
+   "player": {
+    "name": "Giovanni van Bronckhorst",
+    "photo": {
+     "artist": "Beşiktaş JK",
+     "license": "CC BY 2.0",
+     "license_url": "https://creativecommons.org/licenses/by/2.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Giovanni_van_Brocnkhorst_20240803.jpg",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Giovanni_van_Brocnkhorst_20240803.jpg/960px-Giovanni_van_Brocnkhorst_20240803.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Giovanni_van_Brocnkhorst_20240803.jpg/500px-Giovanni_van_Brocnkhorst_20240803.jpg"
+    },
+    "qid": "Q173360"
+   }
   },
   {
    "id": "58838387a2f9",
