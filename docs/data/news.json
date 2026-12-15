@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T14:04:53Z",
+ "updated": "2026-12-15T15:55:25Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -107,6 +107,27 @@
   }
  ],
  "items": [
+  {
+   "id": "f7c0318b08e2",
+   "title": "PEC presenteert klein verlies en doet onheilspellende financiële voorspelling",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2170542/pec-zwolle-presenteert-klein-verlies.html",
+   "published": "2026-12-15T15:53:00Z",
+   "clubs": [
+    "pec"
+   ],
+   "player": null
+  },
+  {
+   "id": "5656e5afc90f",
+   "title": "Feyenoord-directie wist maandag al van vertrek Van Bronckhorst: 'Emotioneel'",
+   "source": "NU.nl",
+   "link": "https://www.nu.nl/voetbal/6419953/feyenoord-directie-wist-maandag-al-van-vertrek-van-bronckhorst-emotioneel.html",
+   "published": "2026-12-15T14:08:55Z",
+   "clubs": [
+    "feyenoord"
+   ]
+  },
   {
    "id": "245b386385fc",
    "title": "Feyenoord geeft duidelijkheid over opvolger Van Bronckhorst: 'Dan gaan we beginnen...'",
