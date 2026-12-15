@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T15:55:25Z",
+ "updated": "2026-12-15T17:47:06Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -107,6 +107,78 @@
   }
  ],
  "items": [
+  {
+   "id": "78a919adec34",
+   "title": "Feyenoord plaatst twee veelzeggende woorden over Van Bronckhorst na vertrek",
+   "source": "FCUpdate",
+   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/feyenoord-reactie-tweet-vertrek-giovanni-van-bronckhorst",
+   "published": "2026-12-15T17:38:00Z",
+   "clubs": [
+    "feyenoord"
+   ],
+   "player": {
+    "name": "Giovanni van Bronckhorst",
+    "photo": {
+     "artist": "Beşiktaş JK",
+     "license": "CC BY 2.0",
+     "license_url": "https://creativecommons.org/licenses/by/2.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Giovanni_van_Brocnkhorst_20240803.jpg",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Giovanni_van_Brocnkhorst_20240803.jpg/960px-Giovanni_van_Brocnkhorst_20240803.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Giovanni_van_Brocnkhorst_20240803.jpg/500px-Giovanni_van_Brocnkhorst_20240803.jpg"
+    },
+    "qid": "Q173360"
+   }
+  },
+  {
+   "id": "4308479982a7",
+   "title": "Volgende horde genomen door PSV: gemeenteraad akkoord met stadionuitbreiding",
+   "source": "VI",
+   "link": "https://www.vi.nl/nieuws/volgende-horde-genomen-door-psv-gemeenteraad-akkoord-met-stadionuitbreiding",
+   "published": "2026-12-15T17:21:01Z",
+   "clubs": [
+    "psv"
+   ]
+  },
+  {
+   "id": "6aea91ccafe7",
+   "title": "Michiel Kramer duidelijk over Feyenoord en vertrek Van Bronckhorst: 'Zoek het maar uit...'",
+   "source": "FCUpdate",
+   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/feyenoord-giovanni-van-bronckhorst-vertrek-michiel-kramer",
+   "published": "2026-12-15T17:19:10Z",
+   "clubs": [
+    "feyenoord"
+   ]
+  },
+  {
+   "id": "b4c90500a97b",
+   "title": "Calvin Bassey eerlijk over transfer naar Ajax: 'Het was mentaal...'",
+   "source": "FCUpdate",
+   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/calvin-bassey-terugblik-transfer-ajax-fulham",
+   "published": "2026-12-15T16:59:02Z",
+   "clubs": [
+    "ajax"
+   ]
+  },
+  {
+   "id": "20307a830a18",
+   "title": "PSV krijgt dringende tip voor transfermarkt: 'Je moet een type-Jaap Stam hebben'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2170562/robert-maaskant-over-psv-defensieve-versterking-en-kevin-de-bruyne.html",
+   "published": "2026-12-15T16:59:00Z",
+   "clubs": [
+    "psv"
+   ]
+  },
+  {
+   "id": "847903448bb7",
+   "title": "LIVE: Volg hier alle ontwikkelingen bij Feyenoord na vertrek van Van Bronckhorst",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2170440/live-volg-alle-laatste-ontwikkelingen-over-de-van-bronckhorst-exit-bij-feyenoord.html",
+   "published": "2026-12-15T16:12:32Z",
+   "clubs": [
+    "feyenoord"
+   ]
+  },
   {
    "id": "f7c0318b08e2",
    "title": "PEC presenteert klein verlies en doet onheilspellende financiële voorspelling",
