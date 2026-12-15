@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T11:55:42Z",
+ "updated": "2026-12-15T14:04:53Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -107,6 +107,137 @@
   }
  ],
  "items": [
+  {
+   "id": "245b386385fc",
+   "title": "Feyenoord geeft duidelijkheid over opvolger Van Bronckhorst: 'Dan gaan we beginnen...'",
+   "source": "FCUpdate",
+   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/feyenoord-sipke-hulshoff-interim-trainer-opvolger-giovanni-van-bronckhorst",
+   "published": "2026-12-15T13:45:02Z",
+   "clubs": [
+    "feyenoord"
+   ]
+  },
+  {
+   "id": "f0108f319ece",
+   "title": "Directie Feyenoord gelooft na vertrek Van Bronckhorst nog altijd gat met PSV te verkleinen",
+   "source": "De Telegraaf",
+   "link": "https://www.telegraaf.nl/sport/voetbal/directie-feyenoord-gelooft-na-vertrek-van-bronckhorst-nog-altijd-gat-met-psv-te-verkleinen/166182971.html",
+   "published": "2026-12-15T13:37:00Z",
+   "clubs": [
+    "psv",
+    "feyenoord"
+   ]
+  },
+  {
+   "id": "fbd066828ca8",
+   "title": "Ihattaren schuift opvolger naar voren na vertrek Van Bronckhorst bij Feyenoord",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2170475/ihattaren-noemt-buijs-als-ideale-feyenoord-trainer.html",
+   "published": "2026-12-15T13:31:57Z",
+   "clubs": [
+    "feyenoord"
+   ]
+  },
+  {
+   "id": "41eb15c00cf5",
+   "title": "Ihattaren spreekt zich heel eerlijk uit na vertrek Van Bronckhorst bij Feyenoord",
+   "source": "FCUpdate",
+   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/mohamed-ihattaren-laat-van-zich-horen-na-vertrek-van-bronckhorst-bij-feyenoord",
+   "published": "2026-12-15T13:18:00Z",
+   "clubs": [
+    "feyenoord"
+   ]
+  },
+  {
+   "id": "0c4554ae7c74",
+   "title": "VP-voetbalkantine: 'Buijs is op dit moment de ideale Gio-opvolger bij Feyenoord'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2170388/vp-voetbalkantine-feyenoord-moet-bijlow-terughalen-naar-rotterdam.html",
+   "published": "2026-12-15T13:00:00Z",
+   "clubs": [
+    "feyenoord"
+   ]
+  },
+  {
+   "id": "35b6c4fca317",
+   "title": "‘Dreun die we moeten verwerken’: vertrek Van Bronckhorst kwam als verrassing voor leiding en spelersgroep Feyenoord",
+   "source": "AD",
+   "link": "https://www.ad.nl/voetbal/dreun-die-we-moeten-verwerken-vertrek-van-bronckhorst-kwam-als-verrassing-voor-leiding-en-spelersgroep-feyenoord~a86450a5/",
+   "published": "2026-12-15T12:54:00Z",
+   "clubs": [
+    "feyenoord"
+   ]
+  },
+  {
+   "id": "58838387a2f9",
+   "title": "Wie trekt Feyenoord uit het slop? Tien mogelijke opvolgers van Van Bronckhorst",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2170445/tien-mogelijke-opvolgers-van-van-bronckhorst-bij-feyenoord.html",
+   "published": "2026-12-15T12:48:29Z",
+   "clubs": [
+    "feyenoord"
+   ]
+  },
+  {
+   "id": "9104beb22e15",
+   "title": "Live | Feyenoord | Directie geeft uitleg bij vertrek Van Bronckhorst",
+   "source": "NU.nl",
+   "link": "https://www.nu.nl/voetbal/6419942/feyenoord-directie-geeft-uitleg-bij-vertrek-van-bronckhorst.html",
+   "published": "2026-12-15T12:42:21Z",
+   "clubs": [
+    "feyenoord"
+   ]
+  },
+  {
+   "id": "b1a3376b4175",
+   "title": "Vertrek Van Bronckhorst verraste Feyenoord-selectie: 'Het is ingeslagen'",
+   "source": "VI",
+   "link": "https://www.vi.nl/nieuws/vertrek-van-bronckhorst-verrast-feyenoord-selectie-het-is-ingeslagen",
+   "published": "2026-12-15T12:38:25Z",
+   "clubs": [
+    "feyenoord"
+   ]
+  },
+  {
+   "id": "e337cfa83ee0",
+   "title": "Dick Voormekaar Podcast over vertrek 'Gio': hoe nu verder bij Feyenoord?",
+   "source": "VI",
+   "link": "https://www.vi.nl/pro/dick-voormekaar-podcast-over-vertrek-gio-hoe-nu-verder-bij-feyenoord",
+   "published": "2026-12-15T12:32:34Z",
+   "clubs": [
+    "feyenoord"
+   ]
+  },
+  {
+   "id": "bb921b62ebf9",
+   "title": "Jaap Stam spreekt zich uit over vertrek Giovanni van Bronckhorst bij Feyenoord",
+   "source": "FCUpdate",
+   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/jaap-stam-spreekt-zich-uit-over-vertrek-giovanni-van-bronckhorst-bij-feyenoord",
+   "published": "2026-12-15T12:29:00Z",
+   "clubs": [
+    "feyenoord"
+   ]
+  },
+  {
+   "id": "5272c9d369aa",
+   "title": "Ajax zag Haller al waarschuwen na vertrek Tadic: 'Groot probleem...'",
+   "source": "FCUpdate",
+   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/ajax-sebastien-haller-waarschuwing-vertrek-dusan-tadic",
+   "published": "2026-12-15T11:59:02Z",
+   "clubs": [
+    "ajax"
+   ]
+  },
+  {
+   "id": "b673d6070d03",
+   "title": "Belabberde statistiek Van Bronckhorst na terugkeer: maar twee Feyenoord-trainers deden het slechter deze eeuw",
+   "source": "AD",
+   "link": "https://www.ad.nl/voetbal/belabberde-statistiek-van-bronckhorst-na-terugkeer-maar-twee-feyenoord-trainers-deden-het-slechter-deze-eeuw~a97a9429/",
+   "published": "2026-12-15T11:56:00Z",
+   "clubs": [
+    "feyenoord"
+   ]
+  },
   {
    "id": "24164e9c3a40",
    "title": "‘Deze naam zingt rond als opvolger Van Bronckhorst bij Feyenoord’",
