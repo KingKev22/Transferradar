@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T17:47:06Z",
+ "updated": "2026-12-15T19:49:33Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -107,6 +107,56 @@
   }
  ],
  "items": [
+  {
+   "id": "b2559d75de5b",
+   "title": "Slechts één speler van Feyenoord neemt afscheid van Van Bronckhorst",
+   "source": "FCUpdate",
+   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/feyenoord-opvallende-stilte-spelers-vertrek-van-bronckhorst-zechiel",
+   "published": "2026-12-15T19:29:00Z",
+   "clubs": [
+    "feyenoord"
+   ]
+  },
+  {
+   "id": "5c093fa95179",
+   "title": "Feyenoord-fans wijzen ideale nieuwe trainer aan: 'Familie gaat hem overtuigen'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/videos/2170594/feyenoord-fans-wijzen-slot-aan-als-ideale-nieuwe-trainer.html",
+   "published": "2026-12-15T18:37:51Z",
+   "clubs": [
+    "feyenoord"
+   ]
+  },
+  {
+   "id": "542fd96704bf",
+   "title": "Dit zei Danny Buijs over trainerschap bij Feyenoord, vlak voor vertrek Van Bronckhorst",
+   "source": "FCUpdate",
+   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/feyenoord-danny-buijs-reactie-trainerschap-vertrek-giovanni-van-bronckhorst",
+   "published": "2026-12-15T18:33:00Z",
+   "clubs": [
+    "feyenoord"
+   ]
+  },
+  {
+   "id": "bdecefb3d208",
+   "title": "Gemeente Eindhoven akkoord met uitbreiding Philips Stadion, PSV zoekt nog investeerders",
+   "source": "NOS",
+   "link": "https://nos.nl/l/2644065",
+   "published": "2026-12-15T17:57:52Z",
+   "clubs": [
+    "psv"
+   ]
+  },
+  {
+   "id": "28db4541141a",
+   "title": "Stap dichterbij: Eindhovense gemeenteraad gaat akkoord met vernieuwd PSV-stadion",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2170586/gemeenteraad-van-eindhoven-stemt-in-met-stadionplannen-van-psv.html",
+   "published": "2026-12-15T17:55:00Z",
+   "clubs": [
+    "psv"
+   ]
+  },
   {
    "id": "78a919adec34",
    "title": "Feyenoord plaatst twee veelzeggende woorden over Van Bronckhorst na vertrek",
