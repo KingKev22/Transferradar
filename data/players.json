@@ -259,6 +259,14 @@
   "checked": "2026-11-18T03:10:28+00:00",
   "player": null
  },
+ "canada|feyenoord": {
+  "checked": "2026-12-15T09:24:23+00:00",
+  "player": null
+ },
+ "canadese|feyenoord": {
+  "checked": "2026-12-15T09:24:16+00:00",
+  "player": null
+ },
  "carrizo|ajax": {
   "checked": "2026-12-11T14:02:22+00:00",
   "player": null
@@ -610,6 +618,21 @@
   "checked": "2026-12-05T10:18:31+00:00",
   "player": null
  },
+ "giovanni franken": {
+  "checked": "2026-12-15T09:24:14+00:00",
+  "player": {
+   "name": "Giovanni Franken",
+   "photo": {
+    "artist": "FFK / Anouar Amrani",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Giovanni_Franken_2026.png",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Giovanni_Franken_2026.png/960px-Giovanni_Franken_2026.png",
+    "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Giovanni_Franken_2026.png/500px-Giovanni_Franken_2026.png"
+   },
+   "qid": "Q2330204"
+  }
+ },
  "giovanni van bronckhorst": {
   "checked": "2026-12-14T06:16:20+00:00",
   "player": {
@@ -883,6 +906,10 @@
  },
  "kan|feyenoord": {
   "checked": "2026-11-23T19:23:21+00:00",
+  "player": null
+ },
+ "kaptein|feyenoord": {
+  "checked": "2026-12-15T09:24:18+00:00",
   "player": null
  },
  "kenneth perez": {
@@ -1405,6 +1432,10 @@
   "checked": "2026-11-23T15:27:58+00:00",
   "player": null
  },
+ "priske|feyenoord": {
+  "checked": "2026-12-15T09:24:20+00:00",
+  "player": null
+ },
  "psv telstar|ajax,psv": {
   "checked": "2026-12-13T16:26:27+00:00",
   "player": null
@@ -1893,6 +1924,10 @@
  },
  "voormalig|az,feyenoord": {
   "checked": "2026-11-23T15:27:55+00:00",
+  "player": null
+ },
+ "voormalig|feyenoord": {
+  "checked": "2026-12-15T09:24:10+00:00",
   "player": null
  },
  "vraagtekens|ajax": {

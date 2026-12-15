@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T03:00:41Z",
+ "updated": "2026-12-15T09:24:06Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -107,6 +107,83 @@
   }
  ],
  "items": [
+  {
+   "id": "7c0ba12c78db",
+   "title": "Interessante ontwikkeling voor PSV: Napoli trekt bod op opvolger De Bruyne in",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2170343/napoli-trekt-bod-op-andre-in-gevolgen-voor-transfer-de-bruyne-onzeker.html",
+   "published": "2026-12-15T09:03:27Z",
+   "clubs": [
+    "psv"
+   ],
+   "player": {
+    "name": "Kevin De Bruyne",
+    "photo": {
+     "artist": "Bryan Berlin",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_(cropped).jpg",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/960px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/500px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg"
+    },
+    "qid": "Q357984"
+   }
+  },
+  {
+   "id": "3430e2ec75ae",
+   "title": "'Voormalig Feyenoord-trainer vindt nieuw avontuur en kan aan de slag in MLS'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2170313/brian-priske-kan-aan-de-slag-bij-toronto-fc.html",
+   "published": "2026-12-15T08:38:17Z",
+   "clubs": [
+    "feyenoord"
+   ],
+   "player": null
+  },
+  {
+   "id": "e2a5a47b681d",
+   "title": "RKC stelt voormalig ADO-trainer Giovanni Franken aan als nieuwe trainer",
+   "source": "NU.nl",
+   "link": "https://www.nu.nl/voetbal/6419899/rkc-stelt-voormalig-ado-trainer-giovanni-franken-aan-als-nieuwe-trainer.html",
+   "published": "2026-12-15T08:10:23Z",
+   "clubs": [
+    "ado"
+   ],
+   "player": {
+    "name": "Giovanni Franken",
+    "qid": "Q2330204",
+    "photo": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Giovanni_Franken_2026.png/960px-Giovanni_Franken_2026.png",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Giovanni_Franken_2026.png/500px-Giovanni_Franken_2026.png",
+     "page": "https://commons.wikimedia.org/wiki/File:Giovanni_Franken_2026.png",
+     "artist": "FFK / Anouar Amrani",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+   }
+  },
+  {
+   "id": "ba2aaf370a15",
+   "title": "TransferTalk | Voormalig Feyenoord-trainer op weg naar Canadese club, Kaptein verlengt bij Chelsea",
+   "source": "AD",
+   "link": "https://www.ad.nl/voetbal/transfertalk-voormalig-feyenoord-trainer-op-weg-naar-canadese-club-kaptein-verlengt-bij-chelsea~abfbf81f/",
+   "published": "2026-12-15T07:53:00Z",
+   "clubs": [
+    "feyenoord"
+   ],
+   "player": null
+  },
+  {
+   "id": "1650e67af91a",
+   "title": "'Voormalig Feyenoord-trainer Priske staat voor nieuw avontuur in Canada'",
+   "source": "VI",
+   "link": "https://www.vi.nl/nieuws/voormalig-feyenoord-trainer-priske-staat-voor-nieuw-avontuur-in-canada",
+   "published": "2026-12-15T07:35:56Z",
+   "clubs": [
+    "feyenoord"
+   ],
+   "player": null
+  },
   {
    "id": "1f08cf4bea01",
    "title": "Ajax-trainer Míchel biedt excuses aan voor zijn gedrag na kritiek van zijn vrouw",
