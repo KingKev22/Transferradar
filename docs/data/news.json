@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T15:06:07Z",
+ "updated": "2026-12-16T15:56:45Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -107,6 +107,50 @@
   }
  ],
  "items": [
+  {
+   "id": "a12bdab693c4",
+   "title": "Míchel onthult namens Ajax over terugkeer Zinchenko: 'Voor nu is hij...'",
+   "source": "FCUpdate",
+   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/ajax-oleksandr-zinchenko-terugkeer-michel-sanchez-reactie",
+   "published": "2026-12-16T15:52:19Z",
+   "clubs": [
+    "ajax"
+   ],
+   "player": {
+    "name": "Míchel",
+    "photo": {
+     "artist": "HulkMadridista",
+     "license": "CC BY-SA 3.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Michel09.jpg",
+     "src": "https://upload.wikimedia.org/wikipedia/commons/9/90/Michel09.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/9/90/Michel09.jpg"
+    },
+    "qid": "Q558689"
+   }
+  },
+  {
+   "id": "e0810d8f82b8",
+   "title": "'Feyenoord hakt knoop door en kiest nieuwe captain als opvolger Valente'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2170916/read-nieuwe-aanvoerder-van-feyenoord.html",
+   "published": "2026-12-16T15:52:06Z",
+   "clubs": [
+    "feyenoord"
+   ],
+   "player": {
+    "name": "Luciano Valente",
+    "photo": {
+     "artist": "Bé Speelman",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Luciano_valente-1662326033.jpg",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Luciano_valente-1662326033.jpg/960px-Luciano_valente-1662326033.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Luciano_valente-1662326033.jpg/500px-Luciano_valente-1662326033.jpg"
+    },
+    "qid": "Q113548346"
+   }
+  },
   {
    "id": "32725680408a",
    "title": "Mario Been komt voor Feyenoord met opvallende suggestie als opvolger Van Bronckhorst",
