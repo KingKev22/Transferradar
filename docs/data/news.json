@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T16:59:48Z",
+ "updated": "2026-12-16T17:51:01Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -108,6 +108,65 @@
  ],
  "items": [
   {
+   "id": "5d1a3c961de5",
+   "title": "Sipke Hulshoff over vertrek Giovanni van Bronckhorst bij Feyenoord: ’Het deed veel met hem’",
+   "source": "De Telegraaf",
+   "link": "https://www.telegraaf.nl/sport/voetbal/sipke-hulshoff-over-vertrek-giovanni-van-bronckhorst-bij-feyenoord-het-deed-veel-met-hem/166289241.html",
+   "published": "2026-12-16T17:42:45Z",
+   "clubs": [
+    "feyenoord"
+   ],
+   "player": {
+    "name": "Giovanni van Bronckhorst",
+    "photo": {
+     "artist": "Beşiktaş JK",
+     "license": "CC BY 2.0",
+     "license_url": "https://creativecommons.org/licenses/by/2.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Giovanni_van_Brocnkhorst_20240803.jpg",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Giovanni_van_Brocnkhorst_20240803.jpg/960px-Giovanni_van_Brocnkhorst_20240803.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Giovanni_van_Brocnkhorst_20240803.jpg/500px-Giovanni_van_Brocnkhorst_20240803.jpg"
+    },
+    "qid": "Q173360"
+   }
+  },
+  {
+   "id": "113d97ba44a6",
+   "title": "Sipke Hulshoff over vertrek Giovanni van Bronckhorst bij Feyenoord: ‘Je voelde dat het heel veel met hem deed’",
+   "source": "AD",
+   "link": "https://www.ad.nl/voetbal/sipke-hulshoff-over-vertrek-giovanni-van-bronckhorst-bij-feyenoord-je-voelde-dat-het-heel-veel-met-hem-deed~a39fd9ec/",
+   "published": "2026-12-16T17:40:00Z",
+   "clubs": [
+    "feyenoord"
+   ],
+   "player": {
+    "name": "Giovanni van Bronckhorst",
+    "photo": {
+     "artist": "Beşiktaş JK",
+     "license": "CC BY 2.0",
+     "license_url": "https://creativecommons.org/licenses/by/2.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Giovanni_van_Brocnkhorst_20240803.jpg",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Giovanni_van_Brocnkhorst_20240803.jpg/960px-Giovanni_van_Brocnkhorst_20240803.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Giovanni_van_Brocnkhorst_20240803.jpg/500px-Giovanni_van_Brocnkhorst_20240803.jpg"
+    },
+    "qid": "Q173360"
+   }
+  },
+  {
+   "id": "5229df3957e8",
+   "title": "Opvallend fitte Getafe-speler Nemanja Gudelj (35) keert terug in ArenA voor duel met Ajax: ’Mijn lichaam is me dankbaar’",
+   "source": "De Telegraaf",
+   "link": "https://www.telegraaf.nl/sport/voetbal/opvallend-fitte-getafe-speler-nemanja-gudelj-35-keert-terug-in-arena-voor-duel-met-ajax-mijn-lichaam-is-me-dankbaar/166257040.html",
+   "published": "2026-12-16T17:00:00Z",
+   "clubs": [
+    "ajax"
+   ],
+   "player": {
+    "name": "Nemanja Gudelj",
+    "qid": "Q644989",
+    "photo": null
+   }
+  },
+  {
    "id": "21d0e30a46c3",
    "title": "Van der Vaart haalt uit naar Ajax door situatie van zoon: 'Ze geloven niet in hem'",
    "source": "FCUpdate",
@@ -215,7 +274,8 @@
    "clubs": [
     "feyenoord",
     "ado"
-   ]
+   ],
+   "player": null
   },
   {
    "id": "eebd932049e7",
