@@ -251,6 +251,10 @@
   "checked": "2026-12-14T16:58:00+00:00",
   "player": null
  },
+ "braziliaanse|ajax": {
+  "checked": "2026-12-16T12:00:17+00:00",
+  "player": null
+ },
  "brengen|ajax,feyenoord": {
   "checked": "2026-11-29T13:25:29+00:00",
   "player": null
@@ -316,6 +320,10 @@
  },
  "clubicoon|feyenoord": {
   "checked": "2026-11-26T22:16:17+00:00",
+  "player": null
+ },
+ "concurrentie van como": {
+  "checked": "2026-12-16T12:00:10+00:00",
   "player": null
  },
  "continu|ajax": {
@@ -579,6 +587,10 @@
   "checked": "2026-11-19T21:09:50+00:00",
   "player": null
  },
+ "europese|ajax": {
+  "checked": "2026-12-16T12:00:19+00:00",
+  "player": null
+ },
  "familie|feyenoord": {
   "checked": "2026-12-15T23:39:00+00:00",
   "player": null
@@ -613,6 +625,10 @@
  },
  "feyenoroders|ajax": {
   "checked": "2026-11-29T09:10:38+00:00",
+  "player": null
+ },
+ "fichtinger|pec": {
+  "checked": "2026-12-16T12:00:09+00:00",
   "player": null
  },
  "flick|ajax": {
@@ -1132,7 +1148,7 @@
   "player": null
  },
  "leonardo|ajax": {
-  "checked": "2026-11-19T01:36:51+00:00",
+  "checked": "2026-12-16T12:00:15+00:00",
   "player": null
  },
  "lig|fortuna": {
@@ -1164,6 +1180,10 @@
  },
  "lullig|feyenoord": {
   "checked": "2026-11-22T11:58:41+00:00",
+  "player": null
+ },
+ "lyon|ajax": {
+  "checked": "2026-12-16T12:00:12+00:00",
   "player": null
  },
  "maar|ajax": {
