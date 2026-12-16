@@ -239,6 +239,10 @@
   "checked": "2026-12-13T23:21:37+00:00",
   "player": null
  },
+ "brands|psv": {
+  "checked": "2026-12-16T07:23:40+00:00",
+  "player": null
+ },
  "brandt|ajax": {
   "checked": "2026-12-04T19:35:13+00:00",
   "player": null
@@ -425,6 +429,10 @@
  },
  "details|willem2": {
   "checked": "2026-12-05T17:10:29+00:00",
+  "player": null
+ },
+ "devy rigaux": {
+  "checked": "2026-12-16T07:23:43+00:00",
   "player": null
  },
  "dick lukkien": {
@@ -1257,6 +1265,10 @@
  },
  "merk|fortuna": {
   "checked": "2026-11-18T16:23:15+00:00",
+  "player": null
+ },
+ "mexico|ajax": {
+  "checked": "2026-12-16T07:23:46+00:00",
   "player": null
  },
  "michel sanchez": {
@@ -2174,6 +2186,10 @@
  },
  "youth league": {
   "checked": "2026-11-25T22:19:37+00:00",
+  "player": null
+ },
+ "zaakwaarnemers|psv": {
+  "checked": "2026-12-16T07:23:41+00:00",
   "player": null
  },
  "zaakwaarnemer|ajax": {

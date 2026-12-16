@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T03:59:28Z",
+ "updated": "2026-12-16T07:23:35Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -107,6 +107,116 @@
   }
  ],
  "items": [
+  {
+   "id": "0c119f0b6881",
+   "title": "Marcos Leonardo spreekt zich heel eerlijk uit over spoedig vertrek bij Ajax",
+   "source": "FCUpdate",
+   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/marcos-leonardo-spreekt-zich-heel-duidelijk-uit-over-vertrek-bij-ajax",
+   "published": "2026-12-16T07:20:00Z",
+   "clubs": [
+    "ajax"
+   ],
+   "player": {
+    "name": "Marcos Leonardo Santos Almeida",
+    "photo": {
+     "artist": "SOCCER DIGITAL",
+     "license": "CC0",
+     "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+     "page": "https://commons.wikimedia.org/wiki/File:Marcos-Leonardo-Santos-jul-2022.jpg",
+     "src": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Marcos-Leonardo-Santos-jul-2022.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Marcos-Leonardo-Santos-jul-2022.jpg"
+    },
+    "qid": "Q98534760"
+   }
+  },
+  {
+   "id": "b2709241663d",
+   "title": "Marcos Leonardo niet van plan om te vertrekken bij Ajax",
+   "source": "VI",
+   "link": "https://www.vi.nl/nieuws/ajax-spits-leonardo-duidelijk-over-zijn-toekomst-ik-ben-hier-net",
+   "published": "2026-12-16T06:45:59Z",
+   "clubs": [
+    "ajax"
+   ],
+   "player": {
+    "name": "Marcos Leonardo Santos Almeida",
+    "photo": {
+     "artist": "SOCCER DIGITAL",
+     "license": "CC0",
+     "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+     "page": "https://commons.wikimedia.org/wiki/File:Marcos-Leonardo-Santos-jul-2022.jpg",
+     "src": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Marcos-Leonardo-Santos-jul-2022.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Marcos-Leonardo-Santos-jul-2022.jpg"
+    },
+    "qid": "Q98534760"
+   }
+  },
+  {
+   "id": "1d25bf677071",
+   "title": "Rigaux over vertrek Van Bronckhorst bij Feyenoord: \"Het was emotioneel\"",
+   "source": "ESPN",
+   "link": "https://www.espn.nl/voetbal/artikel/_/id/17642747/rigaux-over-vertrek-van-bronckhorst-voelde-nog-meer-verantwoordelijkheid-dan-vroeger",
+   "published": "2026-12-16T06:44:18Z",
+   "clubs": [
+    "feyenoord"
+   ],
+   "player": {
+    "name": "Giovanni van Bronckhorst",
+    "photo": {
+     "artist": "Beşiktaş JK",
+     "license": "CC BY 2.0",
+     "license_url": "https://creativecommons.org/licenses/by/2.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Giovanni_van_Brocnkhorst_20240803.jpg",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Giovanni_van_Brocnkhorst_20240803.jpg/960px-Giovanni_van_Brocnkhorst_20240803.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Giovanni_van_Brocnkhorst_20240803.jpg/500px-Giovanni_van_Brocnkhorst_20240803.jpg"
+    },
+    "qid": "Q173360"
+   }
+  },
+  {
+   "id": "17c6d02f9999",
+   "title": "Feyenoord zadelt nieuwe trainer direct op met gigantische uitdaging",
+   "source": "FCUpdate",
+   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/feyenoord-nieuwe-trainer-loodzwaar-programma-januari-opvolger",
+   "published": "2026-12-16T06:25:10Z",
+   "clubs": [
+    "feyenoord"
+   ],
+   "player": null
+  },
+  {
+   "id": "6cafe298d00d",
+   "title": "Brands trekt aan bel: 'Zaakwaarnemers denken dat PSV ze voor de gek houdt'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2170550/brands-doet-beklag-zaakwaarnemers-denken-dat-psv-ze-voor-de-gek-houdt.html",
+   "published": "2026-12-16T06:05:00Z",
+   "clubs": [
+    "psv"
+   ],
+   "player": null
+  },
+  {
+   "id": "fe7c3bd3d455",
+   "title": "Feyenoord in crisis: transferbeleid van Dévy Rigaux onder een vergrootglas",
+   "source": "FCUpdate",
+   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/feyenoord-transferbeleid-devy-rigaux-vertrek-giovanni-van-bronckhorst",
+   "published": "2026-12-16T05:55:02Z",
+   "clubs": [
+    "feyenoord"
+   ],
+   "player": null
+  },
+  {
+   "id": "49602e2c7b03",
+   "title": "'Ajax onderhandelt in Mexico over uitgaande transfer van kleine 4 miljoen'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2170652/ajax-onderhandelt-in-mexico-over-transfer-gaston-avila.html",
+   "published": "2026-12-16T05:55:00Z",
+   "clubs": [
+    "ajax"
+   ],
+   "player": null
+  },
   {
    "id": "39f01af30723",
    "title": "'Ajax-huurling heeft 'voorkeur' om in Europa te spelen na Argentijnse interesse'",
