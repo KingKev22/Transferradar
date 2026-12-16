@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T21:56:14Z",
+ "updated": "2026-12-16T23:49:44Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -108,6 +108,17 @@
  ],
  "items": [
   {
+   "id": "d403f709f75c",
+   "title": "Ajax-icoon zei 'nee' tegen toptransfer naar Liverpool: 'Ook United wilde me'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2169372/van-der-sar-onthult-gesprekken-met-liverpool-en-advies-van-van-gaal.html",
+   "published": "2026-12-16T23:02:00Z",
+   "clubs": [
+    "ajax"
+   ],
+   "player": null
+  },
+  {
    "id": "445c3b0b6870",
    "title": "AZ haalt opgelucht adem in beker dankzij late goals tegen amateurs Hoek",
    "source": "NU.nl",
@@ -115,7 +126,8 @@
    "published": "2026-12-16T21:00:11Z",
    "clubs": [
     "az"
-   ]
+   ],
+   "player": null
   },
   {
    "id": "aea67595cf05",
@@ -125,7 +137,8 @@
    "published": "2026-12-16T20:17:00Z",
    "clubs": [
     "az"
-   ]
+   ],
+   "player": null
   },
   {
    "id": "39d3ee7a1331",

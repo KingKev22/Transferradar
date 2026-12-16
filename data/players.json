@@ -51,6 +51,10 @@
   "checked": "2026-11-29T22:07:36+00:00",
   "player": null
  },
+ "alkmaarders|az": {
+  "checked": "2026-12-16T23:49:53+00:00",
+  "player": null
+ },
  "als|psv": {
   "checked": "2026-11-30T15:28:24+00:00",
   "player": null
@@ -418,6 +422,10 @@
  },
  "de telegraaf|psv": {
   "checked": "2026-12-01T00:08:58+00:00",
+  "player": null
+ },
+ "de wit|az": {
+  "checked": "2026-12-16T23:49:51+00:00",
   "player": null
  },
  "de wit|utrecht": {
@@ -904,6 +912,10 @@
  },
  "historisch|nec": {
   "checked": "2026-12-01T19:08:37+00:00",
+  "player": null
+ },
+ "hoek|az": {
+  "checked": "2026-12-16T23:49:48+00:00",
   "player": null
  },
  "hofstede|telstar": {
