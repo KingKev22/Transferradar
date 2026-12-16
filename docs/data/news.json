@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T07:23:35Z",
+ "updated": "2026-12-16T09:16:20Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -107,6 +107,36 @@
   }
  ],
  "items": [
+  {
+   "id": "833c2e606c0c",
+   "title": "'Concurrentie van Como en Lyon, Ajax blijft favoriet voor komst Barça-aanvaller'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2170717/concurrentie-van-como-en-lyon-ajax-favoriet-voor-hamza-abdelkarim.html",
+   "published": "2026-12-16T09:14:40Z",
+   "clubs": [
+    "ajax"
+   ]
+  },
+  {
+   "id": "e3ca82d33a5f",
+   "title": "'Ajax zet in op vertrek Gastón Ávila en nadert overeenkomst over transfer'",
+   "source": "FCUpdate",
+   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/ajax-gaston-avila-transfer-pumas-unam",
+   "published": "2026-12-16T08:49:02Z",
+   "clubs": [
+    "ajax"
+   ]
+  },
+  {
+   "id": "6d109b297de5",
+   "title": "Leonardo gaat in op Braziliaanse én Europese interesse: 'Ik ben gelukkig bij Ajax'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2170684/marcos-leonardo-met-duidelijk-signaal-over-ajax-toekoms.html",
+   "published": "2026-12-16T07:46:00Z",
+   "clubs": [
+    "ajax"
+   ]
+  },
   {
    "id": "0c119f0b6881",
    "title": "Marcos Leonardo spreekt zich heel eerlijk uit over spoedig vertrek bij Ajax",
@@ -7413,28 +7443,6 @@
    "source": "De Telegraaf",
    "link": "https://www.telegraaf.nl/sport/voetbal/psv-brengt-openingsbod-uit-op-kevin-de-bruyne-35/164662183.html",
    "published": "2026-11-17T09:11:05Z",
-   "clubs": [
-    "psv"
-   ],
-   "player": {
-    "name": "Kevin De Bruyne",
-    "qid": "Q357984",
-    "photo": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/960px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg",
-     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/500px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_(cropped).jpg",
-     "artist": "Bryan Berlin",
-     "license": "CC BY-SA 4.0",
-     "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
-    }
-   }
-  },
-  {
-   "id": "e57644aedf0c",
-   "title": "Van Bommel geniet van PSV-target De Bruyne bij België: 'Uitzonderlijke klasse'",
-   "source": "NU.nl",
-   "link": "https://www.nu.nl/voetbal/6416698/van-bommel-geniet-van-psv-target-de-bruyne-bij-belgie-uitzonderlijke-klasse.html",
-   "published": "2026-11-16T07:26:11Z",
    "clubs": [
     "psv"
    ],
