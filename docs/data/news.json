@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T12:00:04Z",
+ "updated": "2026-12-16T13:20:24Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -107,6 +107,69 @@
   }
  ],
  "items": [
+  {
+   "id": "54adf9cd773a",
+   "title": "Romano: PSV maakt goede kans op komst van 'sleutelspeler' De Bruyne",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2170833/romano-meldt-dat-de-bruyne-weg-wil-bij-psv.html",
+   "published": "2026-12-16T12:47:08Z",
+   "clubs": [
+    "psv"
+   ],
+   "player": {
+    "name": "Kevin De Bruyne",
+    "photo": {
+     "artist": "Bryan Berlin",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_(cropped).jpg",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/960px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/500px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg"
+    },
+    "qid": "Q357984"
+   }
+  },
+  {
+   "id": "26f1f1836035",
+   "title": "LIVE eredivisie | Ajax verlengt met Adidas, einde seizoen voor PEC-middenvelder Fichtinger",
+   "source": "AD",
+   "link": "https://www.ad.nl/voetbal/live-eredivisie-ajax-verlengt-met-adidas-einde-seizoen-voor-pec-middenvelder-fichtinger~a378dc98/",
+   "published": "2026-12-16T12:16:00Z",
+   "clubs": [
+    "ajax",
+    "pec"
+   ]
+  },
+  {
+   "id": "b03dbf98663e",
+   "title": "Ajax en adidas verlengen samenwerking en breiden deal verder uit",
+   "source": "VI",
+   "link": "https://www.vi.nl/nieuws/ajax-en-adidas-verlengen-samenwerking-en-breiden-deal-verder-uit",
+   "published": "2026-12-16T12:13:00Z",
+   "clubs": [
+    "ajax"
+   ]
+  },
+  {
+   "id": "11e93968dc29",
+   "title": "Ajax en adidas verlengen tot 2033 en breiden deal uit",
+   "source": "FCUpdate",
+   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/ajax-adidas-verlenging-contract-kledingsponsor-2033",
+   "published": "2026-12-16T12:12:04Z",
+   "clubs": [
+    "ajax"
+   ]
+  },
+  {
+   "id": "650f8cdb4e13",
+   "title": "Goed nieuws voor Ajax: viertal keert terug voor beslissend duel in Europa",
+   "source": "AD",
+   "link": "https://www.ad.nl/voetbal/goed-nieuws-voor-ajax-viertal-keert-terug-voor-beslissend-duel-in-europa~a25622bd/",
+   "published": "2026-12-16T12:02:24Z",
+   "clubs": [
+    "ajax"
+   ]
+  },
   {
    "id": "9e82b7b044af",
    "title": "PEC Zwolle richt vizier op de transfermarkt na nieuws over Fichtinger",
