@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T17:51:01Z",
+ "updated": "2026-12-16T19:52:45Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -107,6 +107,39 @@
   }
  ],
  "items": [
+  {
+   "id": "39d3ee7a1331",
+   "title": "Feyenoord wint van GVVV na vertrek Van Bronckhorst en beëindigt pijnlijke reeks",
+   "source": "NU.nl",
+   "link": "https://www.nu.nl/algemeen/6420117/feyenoord-wint-van-gvvv-na-vertrek-van-bronckhorst-en-beeindigt-pijnlijke-reeks.html",
+   "published": "2026-12-16T19:42:32Z",
+   "clubs": [
+    "feyenoord"
+   ],
+   "player": {
+    "name": "Giovanni van Bronckhorst",
+    "photo": {
+     "artist": "Beşiktaş JK",
+     "license": "CC BY 2.0",
+     "license_url": "https://creativecommons.org/licenses/by/2.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Giovanni_van_Brocnkhorst_20240803.jpg",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Giovanni_van_Brocnkhorst_20240803.jpg/960px-Giovanni_van_Brocnkhorst_20240803.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Giovanni_van_Brocnkhorst_20240803.jpg/500px-Giovanni_van_Brocnkhorst_20240803.jpg"
+    },
+    "qid": "Q173360"
+   }
+  },
+  {
+   "id": "1037449465a6",
+   "title": "Engels gerucht: 'Ajax wil 'Marokkaanse Messi', maar krijgt veel concurrentie'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2170976/ajax-wil-rabbaj-halen-van-chelsea-maar-krijgt-veel-concurrentie.html",
+   "published": "2026-12-16T19:07:21Z",
+   "clubs": [
+    "ajax"
+   ],
+   "player": null
+  },
   {
    "id": "5d1a3c961de5",
    "title": "Sipke Hulshoff over vertrek Giovanni van Bronckhorst bij Feyenoord: ’Het deed veel met hem’",
