@@ -23,6 +23,10 @@
   "checked": "2026-12-08T15:25:11+00:00",
   "player": null
  },
+ "adidas|ajax,pec": {
+  "checked": "2026-12-16T15:06:21+00:00",
+  "player": null
+ },
  "aflopende|psv": {
   "checked": "2026-12-11T05:58:17+00:00",
   "player": null
@@ -627,6 +631,10 @@
   "checked": "2026-11-29T09:10:38+00:00",
   "player": null
  },
+ "fichtinger|ajax,pec": {
+  "checked": "2026-12-16T15:06:23+00:00",
+  "player": null
+ },
  "fichtinger|pec": {
   "checked": "2026-12-16T12:00:09+00:00",
   "player": null
@@ -745,6 +753,10 @@
  },
  "gio|feyenoord": {
   "checked": "2026-12-15T23:39:41+00:00",
+  "player": null
+ },
+ "goed|ajax": {
+  "checked": "2026-12-16T15:06:26+00:00",
   "player": null
  },
  "gozubuyuk|az": {
@@ -1233,6 +1245,21 @@
    "qid": "Q98534760"
   }
  },
+ "mario been": {
+  "checked": "2026-12-16T15:06:14+00:00",
+  "player": {
+   "name": "Mario Been",
+   "photo": {
+    "artist": "Мысякин Александр",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mario_Been_(2007).jpg",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Mario_Been_%282007%29.jpg",
+    "src_small": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Mario_Been_%282007%29.jpg"
+   },
+   "qid": "Q654743"
+  }
+ },
  "mark otten": {
   "checked": "2026-12-15T23:38:45+00:00",
   "player": {
@@ -1416,6 +1443,21 @@
  "nijstad|twente": {
   "checked": "2026-11-18T16:23:08+00:00",
   "player": null
+ },
+ "noa lang": {
+  "checked": "2026-12-16T15:06:18+00:00",
+  "player": {
+   "name": "Noa Lang",
+   "photo": {
+    "artist": "Steindy (talk) 23:03, 30 March 2017 (UTC)",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Austria_U-18_vs._Netherlands_U-18_2017-03-23_(094).jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Austria_U-18_vs._Netherlands_U-18_2017-03-23_%28094%29.jpg/960px-Austria_U-18_vs._Netherlands_U-18_2017-03-23_%28094%29.jpg",
+    "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Austria_U-18_vs._Netherlands_U-18_2017-03-23_%28094%29.jpg/500px-Austria_U-18_vs._Netherlands_U-18_2017-03-23_%28094%29.jpg"
+   },
+   "qid": "Q29441778"
+  }
  },
  "noodsituatie|ajax": {
   "checked": "2026-12-09T18:32:38+00:00",
