@@ -168,6 +168,10 @@
   "checked": "2026-12-04T19:35:16+00:00",
   "player": null
  },
+ "belabberde|feyenoord": {
+  "checked": "2026-12-16T03:59:44+00:00",
+  "player": null
+ },
  "belgische|willem2": {
   "checked": "2026-12-03T18:18:20+00:00",
   "player": null
@@ -445,6 +449,14 @@
    "photo": null,
    "qid": "Q2212041"
   }
+ },
+ "dick voormekaar podcast": {
+  "checked": "2026-12-16T03:59:36+00:00",
+  "player": null
+ },
+ "directie|feyenoord": {
+  "checked": "2026-12-16T03:59:34+00:00",
+  "player": null
  },
  "directie|feyenoord,psv": {
   "checked": "2026-12-15T23:39:34+00:00",
@@ -727,6 +739,10 @@
   "checked": "2026-12-14T06:16:17+00:00",
   "player": null
  },
+ "groot|ajax": {
+  "checked": "2026-12-16T03:59:43+00:00",
+  "player": null
+ },
  "grote|ajax": {
   "checked": "2026-11-25T11:17:40+00:00",
   "player": null
@@ -768,6 +784,10 @@
  },
  "hagreaves|psv": {
   "checked": "2026-11-25T11:17:37+00:00",
+  "player": null
+ },
+ "haller|ajax": {
+  "checked": "2026-12-16T03:59:39+00:00",
   "player": null
  },
  "hansma|heerenveen": {
@@ -1780,6 +1800,10 @@
    "qid": "Q2328439"
   }
  },
+ "tadic|ajax": {
+  "checked": "2026-12-16T03:59:41+00:00",
+  "player": null
+ },
  "taha|twente": {
   "checked": "2026-12-10T11:58:49+00:00",
   "player": null
@@ -1836,6 +1860,10 @@
  },
  "thomas|nec,twente": {
   "checked": "2026-11-27T11:12:11+00:00",
+  "player": null
+ },
+ "tien|feyenoord": {
+  "checked": "2026-12-16T03:59:32+00:00",
   "player": null
  },
  "tijd|fortuna": {
@@ -2034,6 +2062,10 @@
  },
  "verrassend|fortuna": {
   "checked": "2026-11-18T03:10:24+00:00",
+  "player": null
+ },
+ "vertrek van bronckhorst": {
+  "checked": "2026-12-16T03:59:35+00:00",
   "player": null
  },
  "vertrekkende buijs": {
