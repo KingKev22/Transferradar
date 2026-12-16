@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T15:56:45Z",
+ "updated": "2026-12-16T16:59:48Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -107,6 +107,39 @@
   }
  ],
  "items": [
+  {
+   "id": "21d0e30a46c3",
+   "title": "Van der Vaart haalt uit naar Ajax door situatie van zoon: 'Ze geloven niet in hem'",
+   "source": "FCUpdate",
+   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/rafael-van-der-vaart-kritiek-ajax-zoon-damian-mvv-maastricht",
+   "published": "2026-12-16T16:33:02Z",
+   "clubs": [
+    "ajax"
+   ],
+   "player": {
+    "name": "Rafael van der Vaart",
+    "photo": {
+     "artist": "Tsutomu Takasu",
+     "license": "CC BY 2.0",
+     "license_url": "https://creativecommons.org/licenses/by/2.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Rafael_van_der_Vaart_Holland_crop.jpg",
+     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Rafael_van_der_Vaart_Holland_crop.jpg/500px-Rafael_van_der_Vaart_Holland_crop.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Rafael_van_der_Vaart_Holland_crop.jpg/500px-Rafael_van_der_Vaart_Holland_crop.jpg"
+    },
+    "qid": "Q163974"
+   }
+  },
+  {
+   "id": "833efb78112c",
+   "title": "Feyenoord geeft bijzonder cadeau aan afscheidnemende materiaalman van GVVV",
+   "source": "VI",
+   "link": "https://www.vi.nl/nieuws/feyenoord-geeft-bijzonder-cadeau-aan-afscheidnemende-materiaalman-van-gvvv",
+   "published": "2026-12-16T16:31:43Z",
+   "clubs": [
+    "feyenoord"
+   ],
+   "player": null
+  },
   {
    "id": "a12bdab693c4",
    "title": "Míchel onthult namens Ajax over terugkeer Zinchenko: 'Voor nu is hij...'",
