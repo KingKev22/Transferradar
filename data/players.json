@@ -542,6 +542,10 @@
   "checked": "2026-12-17T17:52:26+00:00",
   "player": null
  },
+ "drie|ajax": {
+  "checked": "2026-12-17T21:54:17+00:00",
+  "player": null
+ },
  "drie|feyenoord": {
   "checked": "2026-12-01T19:08:42+00:00",
   "player": null
@@ -665,6 +669,10 @@
  },
  "fc|ajax,feyenoord": {
   "checked": "2026-11-23T19:23:34+00:00",
+  "player": null
+ },
+ "ferrah|cambuur": {
+  "checked": "2026-12-17T21:54:13+00:00",
   "player": null
  },
  "ferri|feyenoord": {
@@ -1009,6 +1017,10 @@
   "checked": "2026-12-17T17:52:15+00:00",
   "player": null
  },
+ "ijsland|twente": {
+  "checked": "2026-12-17T21:54:19+00:00",
+  "player": null
+ },
  "ijsselmeervogels|feyenoord,sparta": {
   "checked": "2026-11-26T14:32:15+00:00",
   "player": null
@@ -1248,6 +1260,10 @@
  },
  "la liga|twente": {
   "checked": "2026-11-26T22:16:27+00:00",
+  "player": null
+ },
+ "leeuwarden|cambuur": {
+  "checked": "2026-12-17T21:54:15+00:00",
   "player": null
  },
  "leonardo|ajax": {

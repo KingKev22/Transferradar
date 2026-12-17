@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T19:53:04Z",
+ "updated": "2026-12-17T21:54:08Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -137,7 +137,8 @@
    "published": "2026-12-17T18:48:48Z",
    "clubs": [
     "cambuur"
-   ]
+   ],
+   "player": null
   },
   {
    "id": "0e8d766c1f38",
@@ -147,7 +148,19 @@
    "published": "2026-12-17T18:15:39Z",
    "clubs": [
     "ajax"
-   ]
+   ],
+   "player": {
+    "name": "Míchel",
+    "photo": {
+     "artist": "HulkMadridista",
+     "license": "CC BY-SA 3.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Michel09.jpg",
+     "src": "https://upload.wikimedia.org/wikipedia/commons/9/90/Michel09.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/9/90/Michel09.jpg"
+    },
+    "qid": "Q558689"
+   }
   },
   {
    "id": "97baaa28b12f",
@@ -157,7 +170,8 @@
    "published": "2026-12-17T17:55:01Z",
    "clubs": [
     "twente"
-   ]
+   ],
+   "player": null
   },
   {
    "id": "258db6584cd2",
