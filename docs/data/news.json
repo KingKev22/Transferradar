@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T17:52:09Z",
+ "updated": "2026-12-17T19:04:59Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -107,6 +107,58 @@
   }
  ],
  "items": [
+  {
+   "id": "14eea358da9d",
+   "title": "Ter Stegen keert terug bij Ajax in Conference League-duel met Getafe",
+   "source": "VI",
+   "link": "https://www.vi.nl/nieuws/ter-stegen-keert-terug-bij-ajax-in-conference-league-duel-met-getafe",
+   "published": "2026-12-17T19:04:02Z",
+   "clubs": [
+    "ajax"
+   ],
+   "player": {
+    "name": "Marc-André ter Stegen",
+    "photo": {
+     "artist": "Government of Catalonia",
+     "license": "CC0",
+     "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+     "page": "https://commons.wikimedia.org/wiki/File:Marc-Andre_Ter_Stegen_ACCI_FCBARCELONA_Turisme_Catalunya_gira_pretemporada_CATPRESS.jpg",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Marc-Andre_Ter_Stegen_ACCI_FCBARCELONA_Turisme_Catalunya_gira_pretemporada_CATPRESS.jpg/960px-Marc-Andre_Ter_Stegen_ACCI_FCBARCELONA_Turisme_Catalunya_gira_pretemporada_CATPRESS.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Marc-Andre_Ter_Stegen_ACCI_FCBARCELONA_Turisme_Catalunya_gira_pretemporada_CATPRESS.jpg/500px-Marc-Andre_Ter_Stegen_ACCI_FCBARCELONA_Turisme_Catalunya_gira_pretemporada_CATPRESS.jpg"
+    },
+    "qid": "Q160472"
+   }
+  },
+  {
+   "id": "b3de118d9655",
+   "title": "'SC Cambuur verrast: smaakmaker Ferrah staat voor terugkeer in Leeuwarden'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2171371/sc-cambuur-staat-op-punt-om-ferrah-terug-te-halen.html",
+   "published": "2026-12-17T18:48:48Z",
+   "clubs": [
+    "cambuur"
+   ]
+  },
+  {
+   "id": "0e8d766c1f38",
+   "title": "Drie internationals in beeld bij Ajax: Míchel kent twee van hen al jaren",
+   "source": "FCUpdate",
+   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/ajax-transfernieuws-gonzalo-plata-yaser-asprilla-luca-pellegrini",
+   "published": "2026-12-17T18:15:39Z",
+   "clubs": [
+    "ajax"
+   ]
+  },
+  {
+   "id": "97baaa28b12f",
+   "title": "'FC Twente zet zinnen op pijlsnelle buitenspeler uit IJsland: bod in de maak'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2171355/fc-twente-mikt-op-transfer-gils-gislason.html",
+   "published": "2026-12-17T17:55:01Z",
+   "clubs": [
+    "twente"
+   ]
+  },
   {
    "id": "258db6584cd2",
    "title": "FC Twente trekt aan IJslands wonderkind Gíslason (19)",
@@ -7983,50 +8035,6 @@
      "artist": "Bryan Berlin",
      "license": "CC BY-SA 4.0",
      "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
-    }
-   }
-  },
-  {
-   "id": "9d4703eaebd4",
-   "title": "'Verrassend nieuws uit Sittard: succescoach Buijs staat voor vertrek bij Fortuna'",
-   "source": "Voetbalprimeur",
-   "link": "https://www.voetbalprimeur.nl/nieuws/2159966/danny-buijs-gaat-vertrekken-bij-fortuna-sittard.html",
-   "published": "2026-11-17T18:17:54Z",
-   "clubs": [
-    "fortuna"
-   ],
-   "player": {
-    "name": "Danny Buijs",
-    "qid": "Q779338",
-    "photo": {
-     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Danny_Buijs_008.jpg/500px-Danny_Buijs_008.jpg",
-     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Danny_Buijs_008.jpg/500px-Danny_Buijs_008.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Danny_Buijs_008.jpg",
-     "artist": "Knurftendans",
-     "license": "Public domain",
-     "license_url": ""
-    }
-   }
-  },
-  {
-   "id": "7de988dff4cd",
-   "title": "Danny Buijs wil nieuw avontuur na succeshuwelijk met Fortuna Sittard",
-   "source": "VI",
-   "link": "https://www.vi.nl/nieuws/danny-buijs-wil-nieuw-avontuur-na-succeshuwelijk-met-fortuna-sittard",
-   "published": "2026-11-17T18:06:00Z",
-   "clubs": [
-    "fortuna"
-   ],
-   "player": {
-    "name": "Danny Buijs",
-    "qid": "Q779338",
-    "photo": {
-     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Danny_Buijs_008.jpg/500px-Danny_Buijs_008.jpg",
-     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Danny_Buijs_008.jpg/500px-Danny_Buijs_008.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Danny_Buijs_008.jpg",
-     "artist": "Knurftendans",
-     "license": "Public domain",
-     "license_url": ""
     }
    }
   }
