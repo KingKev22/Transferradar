@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T16:59:33Z",
+ "updated": "2026-12-17T17:52:09Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -108,6 +108,17 @@
  ],
  "items": [
   {
+   "id": "258db6584cd2",
+   "title": "FC Twente trekt aan IJslands wonderkind Gíslason (19)",
+   "source": "VI",
+   "link": "https://www.vi.nl/nieuws/fc-twente-trekt-aan-ijslands-wonderkind-gislason-19",
+   "published": "2026-12-17T17:46:12Z",
+   "clubs": [
+    "twente"
+   ],
+   "player": null
+  },
+  {
    "id": "7b450aaa0733",
    "title": "Feyenoord lijkt doelman transfervrij kwijt te raken: interesse uit Engeland en Duitsland",
    "source": "FCUpdate",
@@ -126,7 +137,8 @@
    "published": "2026-12-17T16:46:00Z",
    "clubs": [
     "psv"
-   ]
+   ],
+   "player": null
   },
   {
    "id": "d9d02ec33f32",
@@ -136,7 +148,19 @@
    "published": "2026-12-17T16:26:48Z",
    "clubs": [
     "psv"
-   ]
+   ],
+   "player": {
+    "name": "Kevin De Bruyne",
+    "photo": {
+     "artist": "Bryan Berlin",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_(cropped).jpg",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/960px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/500px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg"
+    },
+    "qid": "Q357984"
+   }
   },
   {
    "id": "f8840a4f0b3c",
@@ -146,7 +170,8 @@
    "published": "2026-12-17T15:57:00Z",
    "clubs": [
     "feyenoord"
-   ]
+   ],
+   "player": null
   },
   {
    "id": "a6f3acb642fe",

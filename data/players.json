@@ -125,6 +125,10 @@
   "checked": "2026-12-14T20:42:01+00:00",
   "player": null
  },
+ "argentijn|psv": {
+  "checked": "2026-12-17T17:52:23+00:00",
+  "player": null
+ },
  "armenie|nec": {
   "checked": "2026-12-08T15:25:13+00:00",
   "player": null
@@ -194,6 +198,10 @@
  },
  "bijl|excelsior": {
   "checked": "2026-12-04T08:42:56+00:00",
+  "player": null
+ },
+ "bijzonder|psv": {
+  "checked": "2026-12-17T17:52:20+00:00",
   "player": null
  },
  "bisiwu|ajax": {
@@ -530,6 +538,10 @@
   "checked": "2026-11-24T04:22:04+00:00",
   "player": null
  },
+ "driessen|feyenoord": {
+  "checked": "2026-12-17T17:52:26+00:00",
+  "player": null
+ },
  "drie|feyenoord": {
   "checked": "2026-12-01T19:08:42+00:00",
   "player": null
@@ -791,6 +803,10 @@
   "checked": "2026-12-15T23:39:41+00:00",
   "player": null
  },
+ "gislason|twente": {
+  "checked": "2026-12-17T17:52:18+00:00",
+  "player": null
+ },
  "givairo read": {
   "checked": "2026-12-17T07:23:37+00:00",
   "player": {
@@ -969,6 +985,10 @@
   "checked": "2026-11-18T03:10:18+00:00",
   "player": null
  },
+ "horen|feyenoord": {
+  "checked": "2026-12-17T17:52:29+00:00",
+  "player": null
+ },
  "houd|ajax": {
   "checked": "2026-12-14T16:58:05+00:00",
   "player": null
@@ -983,6 +1003,10 @@
  },
  "ihattaren|fortuna": {
   "checked": "2026-12-05T10:18:26+00:00",
+  "player": null
+ },
+ "ijslands|twente": {
+  "checked": "2026-12-17T17:52:15+00:00",
   "player": null
  },
  "ijsselmeervogels|feyenoord,sparta": {
@@ -2259,6 +2283,10 @@
  },
  "vi live": {
   "checked": "2026-12-12T21:29:45+00:00",
+  "player": null
+ },
+ "voetbal van peter bosz": {
+  "checked": "2026-12-17T17:52:24+00:00",
   "player": null
  },
  "volgende|psv": {
