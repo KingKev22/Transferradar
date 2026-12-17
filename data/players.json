@@ -775,6 +775,21 @@
   "checked": "2026-12-15T23:39:41+00:00",
   "player": null
  },
+ "givairo read": {
+  "checked": "2026-12-17T07:23:37+00:00",
+  "player": {
+   "name": "Givairo Read",
+   "photo": {
+    "artist": "Hans Reefman",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Givairo_read-1772634849.JPG",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Givairo_read-1772634849.JPG/960px-Givairo_read-1772634849.JPG",
+    "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Givairo_read-1772634849.JPG/500px-Givairo_read-1772634849.JPG"
+   },
+   "qid": "Q119949323"
+  }
+ },
  "goed|ajax": {
   "checked": "2026-12-16T15:06:26+00:00",
   "player": null
@@ -802,6 +817,14 @@
  "grote|ajax": {
   "checked": "2026-11-25T11:17:40+00:00",
   "player": null
+ },
+ "gudelj|ajax": {
+  "checked": "2026-12-17T07:23:44+00:00",
+  "player": {
+   "name": "Vladimir Gudelj",
+   "photo": null,
+   "qid": "Q3325005"
+  }
  },
  "gullit|psv": {
   "checked": "2026-12-01T00:08:53+00:00",
@@ -1328,6 +1351,10 @@
  },
  "matthaus|psv": {
   "checked": "2026-12-11T23:27:18+00:00",
+  "player": null
+ },
+ "meijer|sparta": {
+  "checked": "2026-12-17T07:23:40+00:00",
   "player": null
  },
  "melanie bross": {
@@ -2176,6 +2203,10 @@
  },
  "vertrek van bronckhorst": {
   "checked": "2026-12-16T03:59:35+00:00",
+  "player": null
+ },
+ "vertrek van gio": {
+  "checked": "2026-12-17T07:23:34+00:00",
   "player": null
  },
  "vertrekkende buijs": {

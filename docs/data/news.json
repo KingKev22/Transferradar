@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T23:49:44Z",
+ "updated": "2026-12-17T07:23:30Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -107,6 +107,76 @@
   }
  ],
  "items": [
+  {
+   "id": "5d9c3ed4475f",
+   "title": "Givairo Read en Sipke Hulshoff over hectische dagen bij Feyenoord: ‘Vertrek van Gio was ook voor mij zwaar’",
+   "source": "AD",
+   "link": "https://www.ad.nl/voetbal/givairo-read-en-sipke-hulshoff-over-hectische-dagen-bij-feyenoord-vertrek-van-gio-was-ook-voor-mij-zwaar~a64aa078/",
+   "published": "2026-12-17T07:00:32Z",
+   "clubs": [
+    "feyenoord"
+   ],
+   "player": {
+    "name": "Givairo Read",
+    "qid": "Q119949323",
+    "photo": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Givairo_read-1772634849.JPG/960px-Givairo_read-1772634849.JPG",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Givairo_read-1772634849.JPG/500px-Givairo_read-1772634849.JPG",
+     "page": "https://commons.wikimedia.org/wiki/File:Givairo_read-1772634849.JPG",
+     "artist": "Hans Reefman",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+   }
+  },
+  {
+   "id": "d144f4089d63",
+   "title": "Sparta wil kwaliteitsimpulsen in winterstop en houdt vast aan Meijer",
+   "source": "VI",
+   "link": "https://www.vi.nl/pro/hoe-sparta-uit-de-degradatiezorgen-wil-komen",
+   "published": "2026-12-17T07:00:00Z",
+   "clubs": [
+    "sparta"
+   ],
+   "player": null
+  },
+  {
+   "id": "af297beac904",
+   "title": "Gudelj keert terug bij Ajax en doet opvallende onthulling: 'Dat merk ik nu pas'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2171072/gudelj-keert-na-bijna-tien-jaar-terug-bij-ajax.html",
+   "published": "2026-12-17T06:48:00Z",
+   "clubs": [
+    "ajax"
+   ],
+   "player": {
+    "name": "Vladimir Gudelj",
+    "qid": "Q3325005",
+    "photo": null
+   }
+  },
+  {
+   "id": "c1597dbfc3bd",
+   "title": "PSV jaagt op De Bruyne: noodzakelijke aanwinst of buitenkansje?",
+   "source": "FCUpdate",
+   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/psv-kevin-de-bruyne-transfer-napoli-bod",
+   "published": "2026-12-17T06:25:02Z",
+   "clubs": [
+    "psv"
+   ],
+   "player": {
+    "name": "Kevin De Bruyne",
+    "photo": {
+     "artist": "Bryan Berlin",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_(cropped).jpg",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/960px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/500px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg"
+    },
+    "qid": "Q357984"
+   }
+  },
   {
    "id": "d403f709f75c",
    "title": "Ajax-icoon zei 'nee' tegen toptransfer naar Liverpool: 'Ook United wilde me'",
