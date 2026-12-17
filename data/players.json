@@ -228,6 +228,10 @@
   "checked": "2026-12-04T19:35:18+00:00",
   "player": null
  },
+ "bosz|feyenoord": {
+  "checked": "2026-12-17T15:02:27+00:00",
+  "player": null
+ },
  "bosz|psv": {
   "checked": "2026-12-08T15:24:59+00:00",
   "player": null
@@ -269,6 +273,10 @@
  },
  "brengen|ajax,feyenoord": {
   "checked": "2026-11-29T13:25:29+00:00",
+  "player": null
+ },
+ "brentford|psv": {
+  "checked": "2026-12-17T15:02:23+00:00",
   "player": null
  },
  "broertjes van der kerkhof": {
@@ -867,6 +875,10 @@
  },
  "haller|ajax": {
   "checked": "2026-12-16T03:59:39+00:00",
+  "player": null
+ },
+ "hammarby|willem2": {
+  "checked": "2026-12-17T15:02:25+00:00",
   "player": null
  },
  "hansma|heerenveen": {
@@ -2068,6 +2080,10 @@
  },
  "tunesie|feyenoord": {
   "checked": "2026-11-18T03:10:16+00:00",
+  "player": null
+ },
+ "twintig|feyenoord": {
+  "checked": "2026-12-17T15:02:30+00:00",
   "player": null
  },
  "type jaap stam": {
