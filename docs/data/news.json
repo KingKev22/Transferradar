@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T07:23:30Z",
+ "updated": "2026-12-17T09:07:26Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -107,6 +107,39 @@
   }
  ],
  "items": [
+  {
+   "id": "4dc845132dbe",
+   "title": "'PSV verwacht De Bruyne-transfer spoedig af te ronden, contractduur bekend'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2171108/kevin-de-bruyne-op-weg-van-napoli-naar-psv.html",
+   "published": "2026-12-17T08:26:00Z",
+   "clubs": [
+    "psv"
+   ],
+   "player": {
+    "name": "Kevin De Bruyne",
+    "photo": {
+     "artist": "Bryan Berlin",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_(cropped).jpg",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/960px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/500px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg"
+    },
+    "qid": "Q357984"
+   }
+  },
+  {
+   "id": "9c1c4037b0c2",
+   "title": "'Feyenoord maakt keuze voor traningskamp: nieuwe trainer krijgt flinke uitdaging'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2171087/feyenoord-bereidt-winterse-trip-voor-en-wil-trainerszoektocht-afronden.html",
+   "published": "2026-12-17T07:48:00Z",
+   "clubs": [
+    "feyenoord"
+   ],
+   "player": null
+  },
   {
    "id": "5d9c3ed4475f",
    "title": "Givairo Read en Sipke Hulshoff over hectische dagen bij Feyenoord: ‘Vertrek van Gio was ook voor mij zwaar’",
