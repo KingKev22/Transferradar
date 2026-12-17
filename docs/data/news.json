@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T09:07:26Z",
+ "updated": "2026-12-17T10:04:32Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -107,6 +107,17 @@
   }
  ],
  "items": [
+  {
+   "id": "491676ea1479",
+   "title": "Sparta zoekt drie versterkingen: Nijkamp wil repareren in winterstop",
+   "source": "VI",
+   "link": "https://www.vi.nl/nieuws/sparta-zoekt-drie-versterkingen-nijkamp-wil-repareren-in-winterstop",
+   "published": "2026-12-17T09:40:00Z",
+   "clubs": [
+    "sparta"
+   ],
+   "player": null
+  },
   {
    "id": "4dc845132dbe",
    "title": "'PSV verwacht De Bruyne-transfer spoedig af te ronden, contractduur bekend'",
@@ -7878,28 +7889,6 @@
    "source": "NOS",
    "link": "https://nos.nl/l/2639863",
    "published": "2026-11-17T11:23:46Z",
-   "clubs": [
-    "psv"
-   ],
-   "player": {
-    "name": "Kevin De Bruyne",
-    "qid": "Q357984",
-    "photo": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/960px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg",
-     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/500px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_(cropped).jpg",
-     "artist": "Bryan Berlin",
-     "license": "CC BY-SA 4.0",
-     "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
-    }
-   }
-  },
-  {
-   "id": "74cbcafad915",
-   "title": "PSV brengt openingsbod uit op Kevin De Bruyne (35)",
-   "source": "De Telegraaf",
-   "link": "https://www.telegraaf.nl/sport/voetbal/psv-brengt-openingsbod-uit-op-kevin-de-bruyne-35/164662183.html",
-   "published": "2026-11-17T09:11:05Z",
    "clubs": [
     "psv"
    ],
