@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T10:04:32Z",
+ "updated": "2026-12-17T11:55:30Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -107,6 +107,26 @@
   }
  ],
  "items": [
+  {
+   "id": "9f25cf7f9175",
+   "title": "Bosz trekt pijnlijke conclusie over Feyenoord: 'Twintig jaar niks gebeurd'",
+   "source": "FCUpdate",
+   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/peter-bosz-kritiek-feyenoord-uitbreiding-philips-stadion-psv",
+   "published": "2026-12-17T11:45:00Z",
+   "clubs": [
+    "feyenoord"
+   ]
+  },
+  {
+   "id": "a6ef6d4511a5",
+   "title": "'Feyenoord ziet in Eredivisie twee geschikte opvolgers voor Van Bronckhorst'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/videos/2171170/donedeal-van-voetbalprimeur-over-van-bronckhorst-opvolgers-bij-feyenoord.html",
+   "published": "2026-12-17T11:14:00Z",
+   "clubs": [
+    "feyenoord"
+   ]
+  },
   {
    "id": "491676ea1479",
    "title": "Sparta zoekt drie versterkingen: Nijkamp wil repareren in winterstop",
@@ -7867,28 +7887,6 @@
    "source": "De Telegraaf",
    "link": "https://www.telegraaf.nl/sport/voetbal/grote-opwinding-als-nummerbord-debruyne-wordt-gesignaleerd-in-oisterwijk-maar-het-blijkt-toch-psv-target-kevin-de-bruyne-niet-te-zijn/164685616.html",
    "published": "2026-11-17T14:09:35Z",
-   "clubs": [
-    "psv"
-   ],
-   "player": {
-    "name": "Kevin De Bruyne",
-    "qid": "Q357984",
-    "photo": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/960px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg",
-     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/500px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_(cropped).jpg",
-     "artist": "Bryan Berlin",
-     "license": "CC BY-SA 4.0",
-     "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
-    }
-   }
-  },
-  {
-   "id": "c04f0a8ab7d1",
-   "title": "PSV wordt concreet voor De Bruyne en legt eerste bod neer bij Napoli",
-   "source": "NOS",
-   "link": "https://nos.nl/l/2639863",
-   "published": "2026-11-17T11:23:46Z",
    "clubs": [
     "psv"
    ],
