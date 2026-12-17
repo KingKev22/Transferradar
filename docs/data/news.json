@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T19:04:59Z",
+ "updated": "2026-12-17T19:53:04Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -8015,28 +8015,6 @@
     "feyenoord"
    ],
    "player": null
-  },
-  {
-   "id": "cbee7914726a",
-   "title": "PSV meldt zich met openingsbod bij Napoli voor De Bruyne",
-   "source": "ESPN",
-   "link": "https://www.espn.nl/voetbal/artikel/_/id/17525414/psv-legt-openingsbod-voor-de-bruyne-neer-bij-napoli",
-   "published": "2026-11-17T19:32:57Z",
-   "clubs": [
-    "psv"
-   ],
-   "player": {
-    "name": "Kevin De Bruyne",
-    "qid": "Q357984",
-    "photo": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/960px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg",
-     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/500px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_(cropped).jpg",
-     "artist": "Bryan Berlin",
-     "license": "CC BY-SA 4.0",
-     "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
-    }
-   }
   }
  ]
 }
