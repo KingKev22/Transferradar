@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T15:56:46Z",
+ "updated": "2026-12-17T16:59:33Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -107,6 +107,47 @@
   }
  ],
  "items": [
+  {
+   "id": "7b450aaa0733",
+   "title": "Feyenoord lijkt doelman transfervrij kwijt te raken: interesse uit Engeland en Duitsland",
+   "source": "FCUpdate",
+   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/feyenoord-dreigt-ondanks-keepersproblemen-mannou-berger-transfervrij-kwijt-te-raken",
+   "published": "2026-12-17T16:55:00Z",
+   "clubs": [
+    "feyenoord"
+   ],
+   "player": null
+  },
+  {
+   "id": "9e10dd5de870",
+   "title": "'Bijzonder PSV-gerucht: interesse in Argentijn met afkoopclausule van 20 miljoen'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2171252/psv-heeft-camilo-rey-domenech-van-boca-juniors-op-de-radar.html",
+   "published": "2026-12-17T16:46:00Z",
+   "clubs": [
+    "psv"
+   ]
+  },
+  {
+   "id": "d9d02ec33f32",
+   "title": "PSV-Belgen unaniem enthousiast over beoogde transfer Kevin De Bruyne: ’Voetbal van Peter Bosz past perfect bij hem’",
+   "source": "De Telegraaf",
+   "link": "https://www.telegraaf.nl/sport/voetbal/psv-belgen-unaniem-enthousiast-over-beoogde-transfer-kevin-de-bruyne-voetbal-van-peter-bosz-past-perfect-bij-hem/166396587.html",
+   "published": "2026-12-17T16:26:48Z",
+   "clubs": [
+    "psv"
+   ]
+  },
+  {
+   "id": "f8840a4f0b3c",
+   "title": "Driessen kraakt Feyenoord-leiding na vertrek: 'Horen nu al aan de beurt te zijn'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2171313/derksen-en-driessen-halen-uit-naar-directie-feyenoord.html",
+   "published": "2026-12-17T15:57:00Z",
+   "clubs": [
+    "feyenoord"
+   ]
+  },
   {
    "id": "a6f3acb642fe",
    "title": "Ajax-huurling blikt terug op vertrek uit Amsterdam: 'Natuurlijk deed het pijn'",
