@@ -374,6 +374,14 @@
   "checked": "2026-12-15T11:56:03+00:00",
   "player": null
  },
+ "daley blind": {
+  "checked": "2026-12-17T15:56:56+00:00",
+  "player": {
+   "name": "Daley Blind",
+   "photo": null,
+   "qid": "Q128912"
+  }
+ },
  "danny buijs": {
   "checked": "2026-11-18T03:10:31+00:00",
   "player": {
@@ -1479,6 +1487,10 @@
   "checked": "2026-12-12T21:29:47+00:00",
   "player": null
  },
+ "natuurlijk|ajax": {
+  "checked": "2026-12-17T15:56:52+00:00",
+  "player": null
+ },
  "natuurlijk|feyenoord": {
   "checked": "2026-12-15T11:55:50+00:00",
   "player": null
@@ -2074,6 +2086,10 @@
   "checked": "2026-12-07T19:50:27+00:00",
   "player": null
  },
+ "transfervrij|feyenoord": {
+  "checked": "2026-12-17T15:57:00+00:00",
+  "player": null
+ },
  "trauner|feyenoord": {
   "checked": "2026-12-01T02:19:51+00:00",
   "player": null
@@ -2104,6 +2120,10 @@
  },
  "united|ajax": {
   "checked": "2026-12-03T18:18:41+00:00",
+  "player": null
+ },
+ "united|willem2": {
+  "checked": "2026-12-17T15:56:58+00:00",
   "player": null
  },
  "unuvar|ajax": {

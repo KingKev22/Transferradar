@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T15:02:19Z",
+ "updated": "2026-12-17T15:56:46Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -107,6 +107,76 @@
   }
  ],
  "items": [
+  {
+   "id": "a6f3acb642fe",
+   "title": "Ajax-huurling blikt terug op vertrek uit Amsterdam: 'Natuurlijk deed het pijn'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2171297/don-angelo-konadu-blikt-terug-op-vertrek-bij-ajax-en-ontwikkeling-bij-lommel.html",
+   "published": "2026-12-17T15:51:39Z",
+   "clubs": [
+    "ajax"
+   ],
+   "player": null
+  },
+  {
+   "id": "141c067cb1a9",
+   "title": "Daley Blind doet boekje open over terugkeer bij Ajax: 'Dat gaat me niet gebeuren'",
+   "source": "FCUpdate",
+   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/daley-blind-ajax-terugkeer-interview-rugblessure-rentree-2026",
+   "published": "2026-12-17T15:37:00Z",
+   "clubs": [
+    "ajax"
+   ],
+   "player": {
+    "name": "Daley Blind",
+    "qid": "Q128912",
+    "photo": null
+   }
+  },
+  {
+   "id": "96d3f4a804e7",
+   "title": "Míchel tast in het duister over afgeketste Ajax-transfer: 'We weten niet waarom'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2171247/michel-sanchez-over-mislukte-transfer-ouazane-naar-real-madrid.html",
+   "published": "2026-12-17T15:33:00Z",
+   "clubs": [
+    "ajax"
+   ],
+   "player": {
+    "name": "Míchel",
+    "photo": {
+     "artist": "HulkMadridista",
+     "license": "CC BY-SA 3.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Michel09.jpg",
+     "src": "https://upload.wikimedia.org/wikipedia/commons/9/90/Michel09.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/9/90/Michel09.jpg"
+    },
+    "qid": "Q558689"
+   }
+  },
+  {
+   "id": "1b85baf2b8b6",
+   "title": "'Willem II dreigt Obi kwijt te raken: United in gesprek over opvallende transfer'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2171274/manchester-united-in-gesprek-met-hammarby-over-willem-ii-huurling-chido-obi.html",
+   "published": "2026-12-17T15:21:52Z",
+   "clubs": [
+    "willem2"
+   ],
+   "player": null
+  },
+  {
+   "id": "7d379ea39e8b",
+   "title": "'Transfervrij vertrek lonkt bij Feyenoord: interesse vanuit Engeland en Duitsland'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2171278/mannou-berger-lijkt-transfervrij-te-vertrekken-bij-feyenoord.html",
+   "published": "2026-12-17T15:19:00Z",
+   "clubs": [
+    "feyenoord"
+   ],
+   "player": null
+  },
   {
    "id": "43718a5d79d4",
    "title": "'PSV maakt interesse kenbaar bij Brentford, huurdeal lijkt onwaarschijnlijk'",
@@ -7891,28 +7961,6 @@
      "artist": "Knurftendans",
      "license": "Public domain",
      "license_url": ""
-    }
-   }
-  },
-  {
-   "id": "6d7c49ffd1ea",
-   "title": "TransferTalk | John van ‘t Schip weg als bondscoach van Kazachstan, PSV doet openingsbod op Kevin De Bruyne",
-   "source": "AD",
-   "link": "https://www.ad.nl/voetbal/transfertalk-john-van-t-schip-weg-als-bondscoach-van-kazachstan-psv-doet-openingsbod-op-kevin-de-bruyne~abfbf81f/",
-   "published": "2026-11-17T15:16:00Z",
-   "clubs": [
-    "psv"
-   ],
-   "player": {
-    "name": "John van 't Schip",
-    "qid": "Q529563",
-    "photo": {
-     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Van_%27t_Schip_2012.jpg/500px-Van_%27t_Schip_2012.jpg",
-     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Van_%27t_Schip_2012.jpg/500px-Van_%27t_Schip_2012.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Van_%27t_Schip_2012.jpg",
-     "artist": "Wim Hollemans",
-     "license": "CC BY-SA 2.0",
-     "license_url": "https://creativecommons.org/licenses/by-sa/2.0"
     }
    }
   }
