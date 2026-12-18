@@ -267,6 +267,10 @@
    "qid": "Q191848"
   }
  },
+ "bounida|ajax": {
+  "checked": "2026-12-18T21:13:34+00:00",
+  "player": null
+ },
  "boze|feyenoord": {
   "checked": "2026-12-13T23:21:37+00:00",
   "player": null
@@ -536,6 +540,10 @@
  },
  "doel|excelsior": {
   "checked": "2026-11-20T18:14:48+00:00",
+  "player": null
+ },
+ "doet|feyenoord": {
+  "checked": "2026-12-18T21:13:42+00:00",
   "player": null
  },
  "domstad|utrecht": {
@@ -978,7 +986,7 @@
   "player": null
  },
  "hij|ajax": {
-  "checked": "2026-12-03T18:18:30+00:00",
+  "checked": "2026-12-18T21:13:46+00:00",
   "player": null
  },
  "hij|excelsior,feyenoord": {
@@ -1015,6 +1023,10 @@
  },
  "houd|ajax": {
   "checked": "2026-12-14T16:58:05+00:00",
+  "player": null
+ },
+ "hulshoff|feyenoord": {
+  "checked": "2026-12-18T21:13:49+00:00",
   "player": null
  },
  "iedereen|twente": {
@@ -1074,6 +1086,10 @@
  },
  "jan joost van gangelen": {
   "checked": "2026-12-13T23:21:35+00:00",
+  "player": null
+ },
+ "janse|ajax": {
+  "checked": "2026-12-18T21:13:36+00:00",
   "player": null
  },
  "jerayno schaken": {
@@ -1295,6 +1311,10 @@
  },
  "leeuwarden|cambuur": {
   "checked": "2026-12-17T21:54:15+00:00",
+  "player": null
+ },
+ "leeuwarden|cambuur,psv": {
+  "checked": "2026-12-18T21:13:56+00:00",
   "player": null
  },
  "leonardo|ajax": {
@@ -1572,6 +1592,10 @@
  },
  "natuurlijk|feyenoord": {
   "checked": "2026-12-15T11:55:50+00:00",
+  "player": null
+ },
+ "nederlandse|twente": {
+  "checked": "2026-12-18T21:13:30+00:00",
   "player": null
  },
  "nemanja gudelj": {
@@ -1984,6 +2008,10 @@
   "checked": "2026-11-27T11:12:18+00:00",
   "player": null
  },
+ "slot|feyenoord": {
+  "checked": "2026-12-18T21:13:51+00:00",
+  "player": null
+ },
  "smans|az": {
   "checked": "2026-12-12T23:19:57+00:00",
   "player": null
@@ -1994,6 +2022,10 @@
  },
  "speelstijl|feyenoord": {
   "checked": "2026-11-19T21:09:45+00:00",
+  "player": null
+ },
+ "staat|feyenoord": {
+  "checked": "2026-12-18T21:13:54+00:00",
   "player": null
  },
  "stam|psv": {
@@ -2159,6 +2191,10 @@
  },
  "transferklapper|twente": {
   "checked": "2026-11-19T01:36:46+00:00",
+  "player": null
+ },
+ "transferupdates|ajax": {
+  "checked": "2026-12-18T21:13:32+00:00",
   "player": null
  },
  "transfervrije paal": {
@@ -2336,6 +2372,10 @@
   "checked": "2026-11-23T15:28:13+00:00",
   "player": null
  },
+ "verweij|ajax": {
+  "checked": "2026-12-18T21:13:44+00:00",
+  "player": null
+ },
  "verweij|psv": {
   "checked": "2026-11-24T04:21:57+00:00",
   "player": null
@@ -2502,6 +2542,10 @@
  },
  "zou|ajax": {
   "checked": "2026-12-12T13:44:20+00:00",
+  "player": null
+ },
+ "zuid korea|gae": {
+  "checked": "2026-12-18T21:13:39+00:00",
   "player": null
  }
 }

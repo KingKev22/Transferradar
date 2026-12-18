@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T16:21:56Z",
+ "updated": "2026-12-18T21:13:25Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -108,6 +108,161 @@
  ],
  "items": [
   {
+   "id": "b93d71c0d3d6",
+   "title": "Willem II als hekkensluiter de winterstop in: ongeslagen reeks strandt bij Telstar",
+   "source": "NU.nl",
+   "link": "https://www.nu.nl/voetbal/6420393/willem-ii-als-hekkensluiter-de-winterstop-in-ongeslagen-reeks-strandt-bij-telstar.html",
+   "published": "2026-12-18T20:52:37Z",
+   "clubs": [
+    "telstar",
+    "willem2"
+   ],
+   "player": null
+  },
+  {
+   "id": "745daebf6bd4",
+   "title": "FC Twente sleept zich op het tandvlees naar de winterstop, maar zorgt wel voor Nederlandse primeur",
+   "source": "De Telegraaf",
+   "link": "https://www.telegraaf.nl/sport/voetbal/fc-twente-sleept-zich-op-het-tandvlees-naar-de-winterstop-maar-zorgt-wel-voor-nederlandse-primeur/166477770.html",
+   "published": "2026-12-18T19:00:00Z",
+   "clubs": [
+    "twente"
+   ],
+   "player": null
+  },
+  {
+   "id": "827f58095257",
+   "title": "Míchel onthult grootste transferwens bij Ajax: 'Ander type dan Tolu en Leonardo'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2171812/michel-onthult-grootste-transferwens-ajax-ander-type-dan-tolu-en-leonardo.html",
+   "published": "2026-12-18T18:40:16Z",
+   "clubs": [
+    "ajax"
+   ],
+   "player": {
+    "name": "Míchel",
+    "photo": {
+     "artist": "HulkMadridista",
+     "license": "CC BY-SA 3.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Michel09.jpg",
+     "src": "https://upload.wikimedia.org/wikipedia/commons/9/90/Michel09.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/9/90/Michel09.jpg"
+    },
+    "qid": "Q558689"
+   }
+  },
+  {
+   "id": "ad01ba786deb",
+   "title": "Napoli geeft duidelijkheid over blessure van PSV-target De Bruyne",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2171808/napoli-komt-met-nieuwe-blessure-update-over-de-bruyne.html",
+   "published": "2026-12-18T18:09:00Z",
+   "clubs": [
+    "psv"
+   ],
+   "player": {
+    "name": "Kevin De Bruyne",
+    "photo": {
+     "artist": "Bryan Berlin",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_(cropped).jpg",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/960px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/500px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg"
+    },
+    "qid": "Q357984"
+   }
+  },
+  {
+   "id": "18d7387eea53",
+   "title": "Live | Transferupdates | Ajax-trainer Míchel wil extra spits na wegvallen Dolberg",
+   "source": "NU.nl",
+   "link": "https://www.nu.nl/voetbal/6420386/transferupdates-ajax-trainer-michel-wil-extra-spits-na-wegvallen-dolberg.html",
+   "published": "2026-12-18T18:01:46Z",
+   "clubs": [
+    "ajax"
+   ],
+   "player": {
+    "name": "Míchel",
+    "photo": {
+     "artist": "HulkMadridista",
+     "license": "CC BY-SA 3.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Michel09.jpg",
+     "src": "https://upload.wikimedia.org/wikipedia/commons/9/90/Michel09.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/9/90/Michel09.jpg"
+    },
+    "qid": "Q558689"
+   }
+  },
+  {
+   "id": "cd77cfc309f2",
+   "title": "Ajax wacht op Bounida en Janse, Míchel hoopt op aanvallende versterking",
+   "source": "VI",
+   "link": "https://www.vi.nl/nieuws/ajax-wacht-op-bounida-en-janse-michel-hoopt-op-aanvallende-versterking",
+   "published": "2026-12-18T18:01:00Z",
+   "clubs": [
+    "ajax"
+   ],
+   "player": {
+    "name": "Míchel",
+    "photo": {
+     "artist": "HulkMadridista",
+     "license": "CC BY-SA 3.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Michel09.jpg",
+     "src": "https://upload.wikimedia.org/wikipedia/commons/9/90/Michel09.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/9/90/Michel09.jpg"
+    },
+    "qid": "Q558689"
+   }
+  },
+  {
+   "id": "b4f09524e851",
+   "title": "PSV toont interesse in Hamache, nieuwe gesprekken over De Bruyne",
+   "source": "VI",
+   "link": "https://www.vi.nl/nieuws/psv-toont-interesse-in-hamache-nieuwe-gesprekken-over-de-bruyne",
+   "published": "2026-12-18T17:23:38Z",
+   "clubs": [
+    "psv"
+   ],
+   "player": {
+    "name": "Kevin De Bruyne",
+    "photo": {
+     "artist": "Bryan Berlin",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_(cropped).jpg",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/960px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/500px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg"
+    },
+    "qid": "Q357984"
+   }
+  },
+  {
+   "id": "5cffe58a1b5c",
+   "title": "Sipke Hulshoff kijkt na vertrek Giovanni van Bronckhorst bij Feyenoord ook in de spiegel: ’Ik twijfel elke dag’",
+   "source": "De Telegraaf",
+   "link": "https://www.telegraaf.nl/sport/voetbal/sipke-hulshoff-kijkt-na-vertrek-giovanni-van-bronckhorst-bij-feyenoord-ook-in-de-spiegel-ik-twijfel-elke-dag/166493497.html",
+   "published": "2026-12-18T16:52:34Z",
+   "clubs": [
+    "feyenoord"
+   ],
+   "player": {
+    "name": "Giovanni van Bronckhorst",
+    "photo": {
+     "artist": "Beşiktaş JK",
+     "license": "CC BY 2.0",
+     "license_url": "https://creativecommons.org/licenses/by/2.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Giovanni_van_Brocnkhorst_20240803.jpg",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Giovanni_van_Brocnkhorst_20240803.jpg/960px-Giovanni_van_Brocnkhorst_20240803.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Giovanni_van_Brocnkhorst_20240803.jpg/500px-Giovanni_van_Brocnkhorst_20240803.jpg"
+    },
+    "qid": "Q173360"
+   }
+  },
+  {
    "id": "e42d1c115fa4",
    "title": "Aanvoerder Janice Cayman verlengt contract bij PSV Vrouwen tot 2028",
    "source": "ESPN",
@@ -126,7 +281,12 @@
    "published": "2026-12-18T16:06:44Z",
    "clubs": [
     "gae"
-   ]
+   ],
+   "player": {
+    "name": "Melvin Boel",
+    "photo": null,
+    "qid": "Q96654583"
+   }
   },
   {
    "id": "91785947967c",
@@ -136,7 +296,19 @@
    "published": "2026-12-18T15:47:00Z",
    "clubs": [
     "feyenoord"
-   ]
+   ],
+   "player": {
+    "name": "Giovanni van Bronckhorst",
+    "photo": {
+     "artist": "Beşiktaş JK",
+     "license": "CC BY 2.0",
+     "license_url": "https://creativecommons.org/licenses/by/2.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Giovanni_van_Brocnkhorst_20240803.jpg",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Giovanni_van_Brocnkhorst_20240803.jpg/960px-Giovanni_van_Brocnkhorst_20240803.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Giovanni_van_Brocnkhorst_20240803.jpg/500px-Giovanni_van_Brocnkhorst_20240803.jpg"
+    },
+    "qid": "Q173360"
+   }
   },
   {
    "id": "47cf82f08ca2",
@@ -146,7 +318,8 @@
    "published": "2026-12-18T15:35:00Z",
    "clubs": [
     "ajax"
-   ]
+   ],
+   "player": null
   },
   {
    "id": "f014def146e4",
@@ -156,7 +329,8 @@
    "published": "2026-12-18T14:40:00Z",
    "clubs": [
     "feyenoord"
-   ]
+   ],
+   "player": null
   },
   {
    "id": "1dcc5d9c18fd",
@@ -167,7 +341,8 @@
    "clubs": [
     "psv",
     "cambuur"
-   ]
+   ],
+   "player": null
   },
   {
    "id": "63a80059b00e",
@@ -7858,50 +8033,6 @@
     "twente"
    ],
    "player": null
-  },
-  {
-   "id": "a947e8fb4569",
-   "title": "Ajax-spits Leonardo zegt keihard nee tegen transfer: 'Blij met interesse, maar...'",
-   "source": "Voetbalprimeur",
-   "link": "https://www.voetbalprimeur.nl/nieuws/2160382/ajax-spits-marcos-leonardo-zegt-keihard-nee-tegen-transfer.html",
-   "published": "2026-11-18T20:37:57Z",
-   "clubs": [
-    "ajax"
-   ],
-   "player": null
-  },
-  {
-   "id": "a76682e8dfc5",
-   "title": "Heerenveen staat open voor winters vertrek sterkhouder: 'Dan mag hij gaan'",
-   "source": "Voetbalprimeur",
-   "link": "https://www.voetbalprimeur.nl/nieuws/2160344/heerenveen-staat-open-voor-winters-vertrek-braude.html",
-   "published": "2026-11-18T17:05:52Z",
-   "clubs": [
-    "heerenveen"
-   ],
-   "player": null
-  },
-  {
-   "id": "98dc710b072c",
-   "title": "'PSV informeerde bij Napoli naar opvallend detail in contract De Bruyne'",
-   "source": "Voetbalprimeur",
-   "link": "https://www.voetbalprimeur.nl/nieuws/2160339/psv-informeerde-bij-napoli-eerst-naar-contractoptie-kevin-de-bruyne.html",
-   "published": "2026-11-18T16:53:00Z",
-   "clubs": [
-    "psv"
-   ],
-   "player": {
-    "name": "Kevin De Bruyne",
-    "photo": {
-     "artist": "Bryan Berlin",
-     "license": "CC BY-SA 4.0",
-     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-     "page": "https://commons.wikimedia.org/wiki/File:Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_(cropped).jpg",
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/960px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg",
-     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/500px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg"
-    },
-    "qid": "Q357984"
-   }
   }
  ]
 }
