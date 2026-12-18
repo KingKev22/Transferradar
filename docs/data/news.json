@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T09:49:45Z",
+ "updated": "2026-12-18T16:21:56Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -107,6 +107,68 @@
   }
  ],
  "items": [
+  {
+   "id": "e42d1c115fa4",
+   "title": "Aanvoerder Janice Cayman verlengt contract bij PSV Vrouwen tot 2028",
+   "source": "ESPN",
+   "link": "https://www.espn.nl/voetbal/artikel/_/id/17654264/psv-vrouwen-aanvoerder-janice-cayman-verlengt-2028",
+   "published": "2026-12-18T16:06:44Z",
+   "clubs": [
+    "psv"
+   ],
+   "player": null
+  },
+  {
+   "id": "81525d0c4922",
+   "title": "Melvin Boel gaat na vertrek bij Go Ahead aan de slag in Zuid-Korea",
+   "source": "ESPN",
+   "link": "https://www.espn.nl/voetbal/artikel/_/id/17653469/melvin-boel-go-ahead-eagles-trainer-pohang-steelers-zuid-korea",
+   "published": "2026-12-18T16:06:44Z",
+   "clubs": [
+    "gae"
+   ]
+  },
+  {
+   "id": "91785947967c",
+   "title": "Driessen ziet ideale opvolger Van Bronckhorst bij Feyenoord: 'Doet het geweldig'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2171754/driessen-ziet-ideale-opvolger-van-bronckhorst-bij-feyenoord.html",
+   "published": "2026-12-18T15:47:00Z",
+   "clubs": [
+    "feyenoord"
+   ]
+  },
+  {
+   "id": "47cf82f08ca2",
+   "title": "Verweij heeft transfernieuws: 'Hij wil volgens mij wel graag naar Ajax toe'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2171732/mike-verweij-over-noa-lang-en-winterse-transferplannen-van-ajax.html",
+   "published": "2026-12-18T15:35:00Z",
+   "clubs": [
+    "ajax"
+   ]
+  },
+  {
+   "id": "f014def146e4",
+   "title": "Hulshoff geeft inkijkje in Feyenoord-contract na vraag over Slot: 'Staat er niet'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/videos/2171695/sipke-hulshoff-ontkent-arne-slot-clausule-in-contract-bij-feyenoord.html",
+   "published": "2026-12-18T14:40:00Z",
+   "clubs": [
+    "feyenoord"
+   ]
+  },
+  {
+   "id": "1dcc5d9c18fd",
+   "title": "'PSV meldt zich in Leeuwarden en toont serieuze interesse in Cambuur-aanvaller'",
+   "source": "FCUpdate",
+   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/psv-interesse-ilyes-hamache-sc-cambuur-leeuwarden",
+   "published": "2026-12-18T13:10:09Z",
+   "clubs": [
+    "psv",
+    "cambuur"
+   ]
+  },
   {
    "id": "63a80059b00e",
    "title": "Feyenoord na de winterstop gelijk tegen PSV en Ajax: bekerprogramma is bekend",
@@ -7839,215 +7901,6 @@
      "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/500px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg"
     },
     "qid": "Q357984"
-   }
-  },
-  {
-   "id": "00bd021a8f55",
-   "title": "SC Heerenveen wil contract openbreken: 'De intenties zijn in ieder geval positief'",
-   "source": "Voetbalprimeur",
-   "link": "https://www.voetbalprimeur.nl/nieuws/2160299/robin-veldman-en-sc-heerenveen-praten-over-langer-contract.html",
-   "published": "2026-11-18T15:21:00Z",
-   "clubs": [
-    "heerenveen"
-   ],
-   "player": null
-  },
-  {
-   "id": "581cf740e1ea",
-   "title": "Buijs gaat verder in op Fortuna-vertrek: 'Heb ik bij Groningen prijs voor betaald'",
-   "source": "Voetbalprimeur",
-   "link": "https://www.voetbalprimeur.nl/nieuws/2160253/buijs-licht-vertrek-bij-fortuna-sittard-verder-toe.html",
-   "published": "2026-11-18T13:55:13Z",
-   "clubs": [
-    "fortuna"
-   ],
-   "player": {
-    "name": "Danny Buijs",
-    "photo": {
-     "artist": "Knurftendans",
-     "license": "Public domain",
-     "license_url": "",
-     "page": "https://commons.wikimedia.org/wiki/File:Danny_Buijs_008.jpg",
-     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Danny_Buijs_008.jpg/500px-Danny_Buijs_008.jpg",
-     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Danny_Buijs_008.jpg/500px-Danny_Buijs_008.jpg"
-    },
-    "qid": "Q779338"
-   }
-  },
-  {
-   "id": "f28feba97556",
-   "title": "Mogelijke PSV-transfer De Bruyne kan eervolle lijst aanvoeren: 'Met stip op één'",
-   "source": "Voetbalprimeur",
-   "link": "https://www.voetbalprimeur.nl/videos/2160257/mogelijke-psv-transfer-de-bruyne-kan-eervolle-lijst-aanvoeren.html",
-   "published": "2026-11-18T13:53:53Z",
-   "clubs": [
-    "psv"
-   ],
-   "player": {
-    "name": "Kevin De Bruyne",
-    "photo": {
-     "artist": "Bryan Berlin",
-     "license": "CC BY-SA 4.0",
-     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-     "page": "https://commons.wikimedia.org/wiki/File:Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_(cropped).jpg",
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/960px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg",
-     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/500px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg"
-    },
-    "qid": "Q357984"
-   }
-  },
-  {
-   "id": "0a7e959c6fd4",
-   "title": "'FC Twente genoemd in Israël: vermeende interesse in mogelijke Nijstad-opvolger'",
-   "source": "Voetbalprimeur",
-   "link": "https://www.voetbalprimeur.nl/nieuws/2160219/twente-lijkt-te-zoeken-naar-nijstad-opvolger-in-israel.html",
-   "published": "2026-11-18T12:48:58Z",
-   "clubs": [
-    "twente"
-   ],
-   "player": {
-    "name": "Ruud Nijstad",
-    "qid": "Q136294994",
-    "photo": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Ruud_Nijstad_2025.jpg/960px-Ruud_Nijstad_2025.jpg",
-     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Ruud_Nijstad_2025.jpg/500px-Ruud_Nijstad_2025.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Ruud_Nijstad_2025.jpg",
-     "artist": "BasFCT",
-     "license": "CC0",
-     "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
-    }
-   }
-  },
-  {
-   "id": "3def4dfd0969",
-   "title": "De Ajax-huurlingen: spanning rond koopopties, twee trappen na richting Amsterdam",
-   "source": "Voetbalprimeur",
-   "link": "https://www.voetbalprimeur.nl/nieuws/2160134/de-verrichtingen-van-de-acht-huurlingen-van-ajax-op-een-rij.html",
-   "published": "2026-11-18T12:00:00Z",
-   "clubs": [
-    "ajax"
-   ],
-   "player": null
-  },
-  {
-   "id": "37ba88d139cb",
-   "title": "'PSV-beul met prijskaartje van zestig miljoen mikt op transfer naar AC Milan'",
-   "source": "Voetbalprimeur",
-   "link": "https://www.voetbalprimeur.nl/nieuws/2160165/ac-milan-aast-op-tresoldi-club-brugge-vraagt-60-miljoen.html",
-   "published": "2026-11-18T11:39:13Z",
-   "clubs": [
-    "psv"
-   ],
-   "player": null
-  },
-  {
-   "id": "dc5789ab7fe4",
-   "title": "Buijs dicht bij speciale mijlpaal bij start afscheidstournee met Fortuna",
-   "source": "VI",
-   "link": "https://www.vi.nl/nieuws/buijs-dicht-bij-speciale-mijlpaal-bij-start-afscheidstournee-met-fortuna",
-   "published": "2026-11-18T11:16:14Z",
-   "clubs": [
-    "fortuna"
-   ],
-   "player": {
-    "name": "Danny Buijs",
-    "photo": {
-     "artist": "Knurftendans",
-     "license": "Public domain",
-     "license_url": "",
-     "page": "https://commons.wikimedia.org/wiki/File:Danny_Buijs_008.jpg",
-     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Danny_Buijs_008.jpg/500px-Danny_Buijs_008.jpg",
-     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Danny_Buijs_008.jpg/500px-Danny_Buijs_008.jpg"
-    },
-    "qid": "Q779338"
-   }
-  },
-  {
-   "id": "c6408e9d12e7",
-   "title": "Danny Buijs is klaar voor ’nieuwe uitdaging’ en kondigt vertrek bij Fortuna Sittard aan",
-   "source": "De Telegraaf",
-   "link": "https://www.telegraaf.nl/sport/voetbal/danny-buijs-is-klaar-voor-nieuwe-uitdaging-en-kondigt-vertrek-bij-fortuna-sittard-aan/164723641.html",
-   "published": "2026-11-18T10:01:12Z",
-   "clubs": [
-    "fortuna"
-   ],
-   "player": {
-    "name": "Danny Buijs",
-    "photo": {
-     "artist": "Knurftendans",
-     "license": "Public domain",
-     "license_url": "",
-     "page": "https://commons.wikimedia.org/wiki/File:Danny_Buijs_008.jpg",
-     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Danny_Buijs_008.jpg/500px-Danny_Buijs_008.jpg",
-     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Danny_Buijs_008.jpg/500px-Danny_Buijs_008.jpg"
-    },
-    "qid": "Q779338"
-   }
-  },
-  {
-   "id": "63410f358e29",
-   "title": "Buijs bevestigt nieuws en vertrekt bij Fortuna: 'Merk dat moment is aangebroken'",
-   "source": "Voetbalprimeur",
-   "link": "https://www.voetbalprimeur.nl/nieuws/2160125/fortuna-komt-met-bevestiging-over-buis-trainer-na-dit-seizoen-weg.html",
-   "published": "2026-11-18T09:57:04Z",
-   "clubs": [
-    "fortuna"
-   ],
-   "player": {
-    "name": "Danny Buijs",
-    "photo": {
-     "artist": "Knurftendans",
-     "license": "Public domain",
-     "license_url": "",
-     "page": "https://commons.wikimedia.org/wiki/File:Danny_Buijs_008.jpg",
-     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Danny_Buijs_008.jpg/500px-Danny_Buijs_008.jpg",
-     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Danny_Buijs_008.jpg/500px-Danny_Buijs_008.jpg"
-    },
-    "qid": "Q779338"
-   }
-  },
-  {
-   "id": "0d46fb0c8d26",
-   "title": "Trainer Buijs vertrekt na dit seizoen bij Fortuna: 'Tijd voor een nieuwe uitdaging'",
-   "source": "NU.nl",
-   "link": "https://www.nu.nl/voetbal/6416965/trainer-buijs-vertrekt-na-dit-seizoen-bij-fortuna-tijd-voor-een-nieuwe-uitdaging.html",
-   "published": "2026-11-18T09:55:54Z",
-   "clubs": [
-    "fortuna"
-   ],
-   "player": {
-    "name": "Danny Buijs",
-    "photo": {
-     "artist": "Knurftendans",
-     "license": "Public domain",
-     "license_url": "",
-     "page": "https://commons.wikimedia.org/wiki/File:Danny_Buijs_008.jpg",
-     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Danny_Buijs_008.jpg/500px-Danny_Buijs_008.jpg",
-     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Danny_Buijs_008.jpg/500px-Danny_Buijs_008.jpg"
-    },
-    "qid": "Q779338"
-   }
-  },
-  {
-   "id": "a92f1a5bbc2a",
-   "title": "Buijs vertrekt na dit seizoen bij Fortuna Sittard: 'Toe aan nieuwe uitdaging'",
-   "source": "NOS",
-   "link": "https://nos.nl/l/2639992",
-   "published": "2026-11-18T09:52:19Z",
-   "clubs": [
-    "fortuna"
-   ],
-   "player": {
-    "name": "Danny Buijs",
-    "photo": {
-     "artist": "Knurftendans",
-     "license": "Public domain",
-     "license_url": "",
-     "page": "https://commons.wikimedia.org/wiki/File:Danny_Buijs_008.jpg",
-     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Danny_Buijs_008.jpg/500px-Danny_Buijs_008.jpg",
-     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Danny_Buijs_008.jpg/500px-Danny_Buijs_008.jpg"
-    },
-    "qid": "Q779338"
    }
   }
  ]

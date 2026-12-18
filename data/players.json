@@ -1,4 +1,8 @@
 {
+ "aanvoerder janice cayman": {
+  "checked": "2026-12-18T16:22:01+00:00",
+  "player": null
+ },
  "aanvoerderskwestie|feyenoord": {
   "checked": "2026-12-10T11:58:52+00:00",
   "player": null
@@ -1450,6 +1454,14 @@
    "name": "Melanie Bross",
    "photo": null,
    "qid": "Q57303737"
+  }
+ },
+ "melvin boel": {
+  "checked": "2026-12-18T16:22:03+00:00",
+  "player": {
+   "name": "Melvin Boel",
+   "photo": null,
+   "qid": "Q96654583"
   }
  },
  "merk|fortuna": {
