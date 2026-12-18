@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T22:50:21Z",
+ "updated": "2026-12-18T02:29:02Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -107,6 +107,28 @@
   }
  ],
  "items": [
+  {
+   "id": "49738ca36e58",
+   "title": "Eerbetoon aan overleden Spaanse spits Jesus de Miguel bij beladen bekerduel, Ajax-huurling trefzeker",
+   "source": "AD",
+   "link": "https://www.ad.nl/voetbal/eerbetoon-aan-overleden-spaanse-spits-jesus-de-miguel-bij-beladen-bekerduel-ajax-huurling-trefzeker~a0ec1d4f/",
+   "published": "2026-12-17T23:08:00Z",
+   "clubs": [
+    "ajax"
+   ],
+   "player": {
+    "name": "Jesús de Miguel",
+    "qid": "Q116992476",
+    "photo": {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Deportivo_da_Coru%C3%B1a_-_CD_Castell%C3%B3n%2C_ida_da_final_da_Primeira_RFEF_2023-24_-_13_%28Jes%C3%BAs_de_Miguel%29.jpg/500px-Deportivo_da_Coru%C3%B1a_-_CD_Castell%C3%B3n%2C_ida_da_final_da_Primeira_RFEF_2023-24_-_13_%28Jes%C3%BAs_de_Miguel%29.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Deportivo_da_Coru%C3%B1a_-_CD_Castell%C3%B3n%2C_ida_da_final_da_Primeira_RFEF_2023-24_-_13_%28Jes%C3%BAs_de_Miguel%29.jpg/500px-Deportivo_da_Coru%C3%B1a_-_CD_Castell%C3%B3n%2C_ida_da_final_da_Primeira_RFEF_2023-24_-_13_%28Jes%C3%BAs_de_Miguel%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Deportivo_da_Coru%C3%B1a_-_CD_Castell%C3%B3n,_ida_da_final_da_Primeira_RFEF_2023-24_-_13_(Jes%C3%BAs_de_Miguel).jpg",
+     "artist": "Estevoaei",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+   }
+  },
   {
    "id": "14eea358da9d",
    "title": "Ter Stegen keert terug bij Ajax in Conference League-duel met Getafe",
