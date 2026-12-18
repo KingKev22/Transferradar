@@ -196,6 +196,10 @@
   "checked": "2026-12-03T18:18:10+00:00",
   "player": null
  },
+ "besiktas|ajax": {
+  "checked": "2026-12-18T09:49:57+00:00",
+  "player": null
+ },
  "bijl|excelsior": {
   "checked": "2026-12-04T08:42:56+00:00",
   "player": null
@@ -471,6 +475,10 @@
    "qid": "Q30007142"
   }
  },
+ "deense|utrecht": {
+  "checked": "2026-12-18T09:49:50+00:00",
+  "player": null
+ },
  "denk|feyenoord": {
   "checked": "2026-12-13T23:21:40+00:00",
   "player": null
@@ -524,6 +532,10 @@
  },
  "doel|excelsior": {
   "checked": "2026-11-20T18:14:48+00:00",
+  "player": null
+ },
+ "domstad|utrecht": {
+  "checked": "2026-12-18T09:49:52+00:00",
   "player": null
  },
  "dreun|feyenoord": {
@@ -2151,6 +2163,10 @@
  },
  "tunesie|feyenoord": {
   "checked": "2026-11-18T03:10:16+00:00",
+  "player": null
+ },
+ "turks|ajax": {
+  "checked": "2026-12-18T09:49:55+00:00",
   "player": null
  },
  "twintig|feyenoord": {

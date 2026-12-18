@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T02:29:02Z",
+ "updated": "2026-12-18T09:49:45Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -107,6 +107,63 @@
   }
  ],
  "items": [
+  {
+   "id": "63a80059b00e",
+   "title": "Feyenoord na de winterstop gelijk tegen PSV en Ajax: bekerprogramma is bekend",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2171548/programma-van-achtste-finale-in-knvb-beker-bekend-ajax-feyenoord-op-woensdag.html",
+   "published": "2026-12-18T09:39:00Z",
+   "clubs": [
+    "ajax",
+    "psv",
+    "feyenoord"
+   ],
+   "player": null
+  },
+  {
+   "id": "c335dcbb43a2",
+   "title": "'Transfernieuws: FC Utrecht krijgt Deense topscorer op stage in Domstad'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2171530/valdemar-rosenberg-op-stage-bij-fc-utrecht.html",
+   "published": "2026-12-18T09:31:00Z",
+   "clubs": [
+    "utrecht"
+   ],
+   "player": null
+  },
+  {
+   "id": "21a92367b51c",
+   "title": "'Turks gerucht: voormalig Ajax-flop bedankte voor lucratieve Besiktas-transfer'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2171507/besiktas-wilde-afgelopen-zomer-30-miljoen-euro-betalen-voor-carlos-forbs.html",
+   "published": "2026-12-18T08:43:00Z",
+   "clubs": [
+    "ajax"
+   ],
+   "player": null
+  },
+  {
+   "id": "4ad43eb4767b",
+   "title": "Ajax-trainer Michel haalt vernietigend uit naar Tolu Arokodare: 'Ik wil dit...'",
+   "source": "FCUpdate",
+   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/ajax-michel-sanchez-haalt-hard-uit-arokodare-rode-kaart-getafe-conference",
+   "published": "2026-12-18T07:17:02Z",
+   "clubs": [
+    "ajax"
+   ],
+   "player": {
+    "name": "Tolu Arokodare",
+    "photo": {
+     "artist": "Mtjonenfa",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Tolu_Arokodare_2026.jpg",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Tolu_Arokodare_2026.jpg/960px-Tolu_Arokodare_2026.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Tolu_Arokodare_2026.jpg/500px-Tolu_Arokodare_2026.jpg"
+    },
+    "qid": "Q98509530"
+   }
+  },
   {
    "id": "49738ca36e58",
    "title": "Eerbetoon aan overleden Spaanse spits Jesus de Miguel bij beladen bekerduel, Ajax-huurling trefzeker",
@@ -7991,54 +8048,6 @@
      "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Danny_Buijs_008.jpg/500px-Danny_Buijs_008.jpg"
     },
     "qid": "Q779338"
-   }
-  },
-  {
-   "id": "629b9b265e8a",
-   "title": "Danny Buijs vertrekt na dit seizoen bij Fortuna Sittard",
-   "source": "AD",
-   "link": "https://www.ad.nl/voetbal/danny-buijs-vertrekt-na-dit-seizoen-bij-fortuna-sittard~a4aa892c/",
-   "published": "2026-11-18T09:49:00Z",
-   "clubs": [
-    "fortuna"
-   ],
-   "player": {
-    "name": "Danny Buijs",
-    "photo": {
-     "artist": "Knurftendans",
-     "license": "Public domain",
-     "license_url": "",
-     "page": "https://commons.wikimedia.org/wiki/File:Danny_Buijs_008.jpg",
-     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Danny_Buijs_008.jpg/500px-Danny_Buijs_008.jpg",
-     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Danny_Buijs_008.jpg/500px-Danny_Buijs_008.jpg"
-    },
-    "qid": "Q779338"
-   }
-  },
-  {
-   "id": "b87c420a41b7",
-   "title": "'Ajax blijft altijd bijzonder voor me, een terugkeer zou heel mooi zijn'",
-   "source": "Voetbalprimeur",
-   "link": "https://www.voetbalprimeur.nl/nieuws/2159887/de-lange-van-marseille-zou-graag-bij-ajax-terugkeren.html",
-   "published": "2026-11-18T08:53:33Z",
-   "clubs": [
-    "ajax"
-   ],
-   "player": null
-  },
-  {
-   "id": "ad48eee2d494",
-   "title": "Ajax-aanwinst trekt vergelijking: 'Frenkie de Jong en ik lijken op elkaar'",
-   "source": "Voetbalprimeur",
-   "link": "https://www.voetbalprimeur.nl/nieuws/2160050/bissouma-vindt-dat-hij-op-frenkie-de-jong-lijkt.html",
-   "published": "2026-11-18T06:29:26Z",
-   "clubs": [
-    "ajax"
-   ],
-   "player": {
-    "name": "Frenkie de Jong",
-    "qid": "Q19898898",
-    "photo": null
    }
   }
  ]
