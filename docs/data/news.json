@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T21:13:25Z",
+ "updated": "2026-12-19T00:41:01Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -107,6 +107,30 @@
   }
  ],
  "items": [
+  {
+   "id": "37929a95dee3",
+   "title": "'Excelsior voert gesprekken over transfer van Ajax-beul uit 2023'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2171857/excelsior-voert-gesprekken-over-transfer-van-ajax-beul-paulina.html",
+   "published": "2026-12-18T22:20:38Z",
+   "clubs": [
+    "ajax",
+    "excelsior"
+   ],
+   "player": null
+  },
+  {
+   "id": "cf96a8cf662d",
+   "title": "Telstar stuurt hekkensluiter Willem II met zorgen winterstop in",
+   "source": "NOS",
+   "link": "https://nos.nl/l/2644573",
+   "published": "2026-12-18T21:14:31Z",
+   "clubs": [
+    "telstar",
+    "willem2"
+   ],
+   "player": null
+  },
   {
    "id": "b93d71c0d3d6",
    "title": "Willem II als hekkensluiter de winterstop in: ongeslagen reeks strandt bij Telstar",
@@ -8022,17 +8046,6 @@
     },
     "qid": "Q779338"
    }
-  },
-  {
-   "id": "079fc0980d64",
-   "title": "Transferklapper Twente voorspeld: 'Als dat zo is, dan kost hij 100 miljoen'",
-   "source": "Voetbalprimeur",
-   "link": "https://www.voetbalprimeur.nl/nieuws/2160406/nijstad-vertrekt-niet-in-de-winter-bij-fc-twente.html",
-   "published": "2026-11-18T22:56:00Z",
-   "clubs": [
-    "twente"
-   ],
-   "player": null
   }
  ]
 }
