@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T00:41:01Z",
+ "updated": "2026-12-19T13:22:08Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -107,6 +107,124 @@
   }
  ],
  "items": [
+  {
+   "id": "0c7d426e1e39",
+   "title": "Opvallend gerucht: 'Ajax-huurling geniet interesse van oude liefde in Argentinië'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2171948/ajax-huurling-carrizo-kan-terug-naar-oude-liefde-velez.html",
+   "published": "2026-12-19T11:41:04Z",
+   "clubs": [
+    "ajax"
+   ],
+   "player": null
+  },
+  {
+   "id": "a06d730d4aee",
+   "title": "'Bij PSV-target De Bruyne is de aftakeling, of liever, het verval in volle gang'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2171944/driessen-tempert-enthousiasme-om-de-bruyne-transfer-psv.html",
+   "published": "2026-12-19T10:57:46Z",
+   "clubs": [
+    "psv"
+   ],
+   "player": {
+    "name": "Kevin De Bruyne",
+    "photo": {
+     "artist": "Bryan Berlin",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_(cropped).jpg",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/960px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/500px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg"
+    },
+    "qid": "Q357984"
+   }
+  },
+  {
+   "id": "045a07462931",
+   "title": "Ajax-toekomst Jordi Cruijff onzeker: vertrek dreigt bij één scenario",
+   "source": "FCUpdate",
+   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/jordi-cruijff-ajax-vertrek-kans-uitblijven-landstitel",
+   "published": "2026-12-19T10:55:55Z",
+   "clubs": [
+    "ajax"
+   ],
+   "player": {
+    "name": "Jordi Cruijff",
+    "photo": null,
+    "qid": "Q294593"
+   }
+  },
+  {
+   "id": "7a5d0d28ae55",
+   "title": "Parool: 'Als Ajax geen kampioen wordt, is er een kans dat Cruijff alweer vertrekt'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2171938/het-parool-kans-dat-cruijff-eer-aan-zichzelf-houdt-als-ajax-geen-kampioen-wordt.html",
+   "published": "2026-12-19T10:49:21Z",
+   "clubs": [
+    "ajax"
+   ],
+   "player": {
+    "name": "Jesjua Angoy i Cruijff",
+    "photo": null,
+    "qid": "Q16727324"
+   }
+  },
+  {
+   "id": "ff7f2daf7781",
+   "title": "LIVE Eredivisie | Feyenoord neemt zondag afscheid van Timon Wellenreuther, Justin Bijlow na winterstop aan de beurt",
+   "source": "De Telegraaf",
+   "link": "https://www.telegraaf.nl/sport/voetbal/live-eredivisie-feyenoord-neemt-zondag-afscheid-van-timon-wellenreuther-justin-bijlow-na-winterstop-aan-de-beurt/166444985.html",
+   "published": "2026-12-19T10:16:08Z",
+   "clubs": [
+    "feyenoord"
+   ],
+   "player": {
+    "name": "Timon Wellenreuther",
+    "qid": "Q18948080",
+    "photo": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Timon_Wellenreuther_20150413.jpg/960px-Timon_Wellenreuther_20150413.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Timon_Wellenreuther_20150413.jpg/500px-Timon_Wellenreuther_20150413.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Timon_Wellenreuther_20150413.jpg",
+     "artist": "Der Auslöser",
+     "license": "CC BY 2.0",
+     "license_url": "https://creativecommons.org/licenses/by/2.0"
+    }
+   }
+  },
+  {
+   "id": "d56453a9608a",
+   "title": "Bosz zorgt voor hilariteit met opmerkelijke winterstopregel voor PSV'ers",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/videos/2171920/peter-bosz-grapt-over-winterstopregels-voor-psv-selectie.html",
+   "published": "2026-12-19T10:10:00Z",
+   "clubs": [
+    "psv"
+   ],
+   "player": null
+  },
+  {
+   "id": "1c13bbb23dfe",
+   "title": "Feyenoord neemt komende thuiswedstrijden afscheid van Bijlow en Wellenreuther",
+   "source": "VI",
+   "link": "https://www.vi.nl/nieuws/feyenoord-neemt-komende-thuiswedstrijden-afscheid-van-bijlow-en-wellenreuther",
+   "published": "2026-12-19T09:51:21Z",
+   "clubs": [
+    "feyenoord"
+   ],
+   "player": {
+    "name": "Timon Wellenreuther",
+    "qid": "Q18948080",
+    "photo": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Timon_Wellenreuther_20150413.jpg/960px-Timon_Wellenreuther_20150413.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Timon_Wellenreuther_20150413.jpg/500px-Timon_Wellenreuther_20150413.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Timon_Wellenreuther_20150413.jpg",
+     "artist": "Der Auslöser",
+     "license": "CC BY 2.0",
+     "license_url": "https://creativecommons.org/licenses/by/2.0"
+    }
+   }
+  },
   {
    "id": "37929a95dee3",
    "title": "'Excelsior voert gesprekken over transfer van Ajax-beul uit 2023'",
@@ -7979,72 +8097,6 @@
      "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/500px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg"
     },
     "qid": "Q357984"
-   }
-  },
-  {
-   "id": "1383b22d7821",
-   "title": "Ajax-spits Tolu niet happig op transfer: 'Ze boden me vijf, zes keer mijn salaris'",
-   "source": "Voetbalprimeur",
-   "link": "https://www.voetbalprimeur.nl/nieuws/2160549/tolu-arokodare-wees-aanbieding-trabzonspor-af-boden-vijf-zes-keer-mijn-salaris.html",
-   "published": "2026-11-19T12:44:12Z",
-   "clubs": [
-    "ajax"
-   ],
-   "player": null
-  },
-  {
-   "id": "d0891fdf44a1",
-   "title": "Ambitieus Heerenveen mikt op Europees voetbal én contractverlenging Veldman",
-   "source": "ESPN",
-   "link": "https://www.espn.nl/voetbal/artikel/_/id/17529766/ambitieus-heerenveen-wil-contract-veldman-verlengen-en-europees-voetbal-halen",
-   "published": "2026-11-19T12:00:51Z",
-   "clubs": [
-    "heerenveen"
-   ],
-   "player": null
-  },
-  {
-   "id": "0e414f5ad3ee",
-   "title": "VP-Voetbalkantine: ‘PSV moet niet akkoord gaan met vraagprijs voor De Bruyne’",
-   "source": "Voetbalprimeur",
-   "link": "https://www.voetbalprimeur.nl/nieuws/2160512/vp-voetbalkantine-psv-moet-niet-akkoord-gaan-met-vraagprijs-voor-de-bruyne.html",
-   "published": "2026-11-19T10:00:00Z",
-   "clubs": [
-    "psv"
-   ],
-   "player": {
-    "name": "Kevin De Bruyne",
-    "photo": {
-     "artist": "Bryan Berlin",
-     "license": "CC BY-SA 4.0",
-     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-     "page": "https://commons.wikimedia.org/wiki/File:Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_(cropped).jpg",
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/960px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg",
-     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/500px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg"
-    },
-    "qid": "Q357984"
-   }
-  },
-  {
-   "id": "3ac369256888",
-   "title": "Guth verrast door vertrek Buijs bij Fortuna: \"Had het niet verwacht\"",
-   "source": "ESPN",
-   "link": "https://www.espn.nl/voetbal/artikel/_/id/17529791/guth-verrast-door-vertrek-buijs-fortuna-sittard",
-   "published": "2026-11-19T09:10:45Z",
-   "clubs": [
-    "fortuna"
-   ],
-   "player": {
-    "name": "Danny Buijs",
-    "photo": {
-     "artist": "Knurftendans",
-     "license": "Public domain",
-     "license_url": "",
-     "page": "https://commons.wikimedia.org/wiki/File:Danny_Buijs_008.jpg",
-     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Danny_Buijs_008.jpg/500px-Danny_Buijs_008.jpg",
-     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Danny_Buijs_008.jpg/500px-Danny_Buijs_008.jpg"
-    },
-    "qid": "Q779338"
    }
   }
  ]
