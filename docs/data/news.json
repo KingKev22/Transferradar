@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T18:33:14Z",
+ "updated": "2026-12-19T22:17:40Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -107,6 +107,47 @@
   }
  ],
  "items": [
+  {
+   "id": "2d5298817afb",
+   "title": "'Ajax ziet eerste club zich melden voor megatransfer Youri Baas'",
+   "source": "FCUpdate",
+   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/youri-baas-galatasaray-navraag-ajax-transfer-winter",
+   "published": "2026-12-19T20:51:03Z",
+   "clubs": [
+    "ajax"
+   ]
+  },
+  {
+   "id": "af54988cbc90",
+   "title": "Sparta beëindigt slechte reeks met zege bij Fortuna Sittard, supporters eisen vertrek trainer Rogier Meijer",
+   "source": "De Telegraaf",
+   "link": "https://www.telegraaf.nl/sport/voetbal/sparta-beeindigt-slechte-reeks-met-zege-bij-fortuna-sittard-supporters-eisen-vertrek-trainer-rogier-meijer/166512365.html",
+   "published": "2026-12-19T19:53:00Z",
+   "clubs": [
+    "sparta",
+    "fortuna"
+   ]
+  },
+  {
+   "id": "0163aca0701f",
+   "title": "Diemers spreekt duidelijke wens uit na Cambuur-vertrek: 'Ik ben ervan overtuigd'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2172090/diemers-gevraagd-naar-cambuur-terugkeer.html",
+   "published": "2026-12-19T19:10:00Z",
+   "clubs": [
+    "cambuur"
+   ]
+  },
+  {
+   "id": "5aacf2328ce2",
+   "title": "Buijs reageert op Feyenoord-geruchten: 'Dan moeten ze zich melden'",
+   "source": "FCUpdate",
+   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/buijs-reageert-op-feyenoord-geruchten-dan-moeten-ze-zich-melden",
+   "published": "2026-12-19T18:50:00Z",
+   "clubs": [
+    "feyenoord"
+   ]
+  },
   {
    "id": "b7438fa9fb2b",
    "title": "AZ staat open voor komst geldschieter: 'In het wielrennen gezien dat het kán'",
@@ -8020,39 +8061,6 @@
     "ado"
    ],
    "player": null
-  },
-  {
-   "id": "29869ce5fffe",
-   "title": "Hofstede verlengt contract en is voortaan technisch directeur Telstar",
-   "source": "ESPN",
-   "link": "https://www.espn.nl/voetbal/artikel/_/id/17534901/peter-hofstede-telstar-technisch-directeur",
-   "published": "2026-11-19T20:07:00Z",
-   "clubs": [
-    "telstar"
-   ],
-   "player": null
-  },
-  {
-   "id": "0cab7484ba49",
-   "title": "'Ajax-doelman Ter Stegen wil terug naar Spanje, La Liga-club toont interesse'",
-   "source": "Voetbalprimeur",
-   "link": "https://www.voetbalprimeur.nl/nieuws/2160687/valencia-toont-interesse-voor-ajax-doelman-ter-stegen.html",
-   "published": "2026-11-19T18:50:36Z",
-   "clubs": [
-    "ajax"
-   ],
-   "player": {
-    "name": "Marc-André ter Stegen",
-    "qid": "Q160472",
-    "photo": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Marc-Andre_Ter_Stegen_ACCI_FCBARCELONA_Turisme_Catalunya_gira_pretemporada_CATPRESS.jpg/960px-Marc-Andre_Ter_Stegen_ACCI_FCBARCELONA_Turisme_Catalunya_gira_pretemporada_CATPRESS.jpg",
-     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Marc-Andre_Ter_Stegen_ACCI_FCBARCELONA_Turisme_Catalunya_gira_pretemporada_CATPRESS.jpg/500px-Marc-Andre_Ter_Stegen_ACCI_FCBARCELONA_Turisme_Catalunya_gira_pretemporada_CATPRESS.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Marc-Andre_Ter_Stegen_ACCI_FCBARCELONA_Turisme_Catalunya_gira_pretemporada_CATPRESS.jpg",
-     "artist": "Government of Catalonia",
-     "license": "CC0",
-     "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
-    }
-   }
   }
  ]
 }
