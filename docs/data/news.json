@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T13:22:08Z",
+ "updated": "2026-12-19T18:33:14Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -107,6 +107,49 @@
   }
  ],
  "items": [
+  {
+   "id": "b7438fa9fb2b",
+   "title": "AZ staat open voor komst geldschieter: 'In het wielrennen gezien dat het kán'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2172083/az-staat-open-voor-geldschieter-in-wielrennen-gezien-dat-het-kan.html",
+   "published": "2026-12-19T18:28:46Z",
+   "clubs": [
+    "az"
+   ],
+   "player": null
+  },
+  {
+   "id": "7185c89a4e63",
+   "title": "Feyenoord gaat met slechtste klassering sinds rampjaar 2010 de winterstop in",
+   "source": "NU.nl",
+   "link": "https://www.nu.nl/voetbal/6420472/feyenoord-gaat-met-slechtste-klassering-sinds-rampjaar-2010-de-winterstop-in.html",
+   "published": "2026-12-19T18:04:50Z",
+   "clubs": [
+    "feyenoord"
+   ],
+   "player": null
+  },
+  {
+   "id": "5b55e2327b0b",
+   "title": "Ajax-fans verrast door groot transfernieuws: 'We hadden hem wel kunnen gebruiken'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2172029/ajax-fans-verrast-door-groot-transfernieuws.html",
+   "published": "2026-12-19T15:58:04Z",
+   "clubs": [
+    "ajax"
+   ],
+   "player": null
+  },
+  {
+   "id": "b35f84ea6977",
+   "title": "Geen Ajax, maar Antwerp: Zinchenko tekent in België",
+   "source": "VI",
+   "link": "https://www.vi.nl/nieuws/geen-ajax-maar-antwerp-zinchenko-tekent-in-belgie",
+   "published": "2026-12-19T15:07:47Z",
+   "clubs": [
+    "ajax"
+   ]
+  },
   {
    "id": "0c7d426e1e39",
    "title": "Opvallend gerucht: 'Ajax-huurling geniet interesse van oude liefde in Argentinië'",
@@ -337,6 +380,17 @@
     },
     "qid": "Q558689"
    }
+  },
+  {
+   "id": "c34d3881ba10",
+   "title": "Live | Transferupdates | Fortuna-trainer Buijs is nog niet gebeld door Feyenoord",
+   "source": "NU.nl",
+   "link": "https://www.nu.nl/voetbal/6420386/transferupdates-fortuna-trainer-buijs-is-nog-niet-gebeld-door-feyenoord.html",
+   "published": "2026-12-18T18:01:46Z",
+   "clubs": [
+    "feyenoord",
+    "fortuna"
+   ]
   },
   {
    "id": "cd77cfc309f2",
@@ -7998,105 +8052,6 @@
      "license": "CC0",
      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     }
-   }
-  },
-  {
-   "id": "9d168e54430d",
-   "title": "TransferTalk | Ronaldinho mogelijk opnieuw in actie, Hofstede krijgt nieuwe functie bij Telstar",
-   "source": "AD",
-   "link": "https://www.ad.nl/voetbal/transfertalk-ronaldinho-mogelijk-opnieuw-in-actie-hofstede-krijgt-nieuwe-functie-bij-telstar~abfbf81f/",
-   "published": "2026-11-19T17:23:00Z",
-   "clubs": [
-    "telstar"
-   ],
-   "player": {
-    "name": "Ronaldinho",
-    "qid": "Q39444",
-    "photo": {
-     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/Ronaldinho_in_2019.jpg/500px-Ronaldinho_in_2019.jpg",
-     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/Ronaldinho_in_2019.jpg/500px-Ronaldinho_in_2019.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Ronaldinho_in_2019.jpg",
-     "artist": "Marcos Corrêa/PR",
-     "license": "CC BY 2.0",
-     "license_url": "https://creativecommons.org/licenses/by/2.0"
-    }
-   }
-  },
-  {
-   "id": "111f14c15d99",
-   "title": "Transfers PSV: Italiaanse media noemen transfersom voor De Bruyne",
-   "source": "VI",
-   "link": "https://www.vi.nl/nieuws/volg-in-dit-liveblog-alle-transferperikelen-rondom-psv-2026-27",
-   "published": "2026-11-19T16:51:07Z",
-   "clubs": [
-    "psv"
-   ],
-   "player": {
-    "name": "Kevin De Bruyne",
-    "photo": {
-     "artist": "Bryan Berlin",
-     "license": "CC BY-SA 4.0",
-     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-     "page": "https://commons.wikimedia.org/wiki/File:Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_(cropped).jpg",
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/960px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg",
-     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/500px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg"
-    },
-    "qid": "Q357984"
-   }
-  },
-  {
-   "id": "cac0b38780a6",
-   "title": "Opsteker voor Ajax en Míchel: drietal keert terug op trainingsveld na blessures",
-   "source": "Voetbalprimeur",
-   "link": "https://www.voetbalprimeur.nl/nieuws/2160652/brandt-berghuis-en-gaaei-keren-terug-op-trainingsveld-bij-ajax.html",
-   "published": "2026-11-19T16:36:00Z",
-   "clubs": [
-    "ajax"
-   ],
-   "player": {
-    "name": "Míchel",
-    "qid": "Q558689",
-    "photo": {
-     "src": "https://upload.wikimedia.org/wikipedia/commons/9/90/Michel09.jpg",
-     "src_small": "https://upload.wikimedia.org/wikipedia/commons/9/90/Michel09.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Michel09.jpg",
-     "artist": "HulkMadridista",
-     "license": "CC BY-SA 3.0",
-     "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
-    }
-   }
-  },
-  {
-   "id": "2990f3cf3d03",
-   "title": "Feyenoord-aanwinst verklaart moeilijke start: 'Speelstijl was heel anders'",
-   "source": "Voetbalprimeur",
-   "link": "https://www.voetbalprimeur.nl/nieuws/2160636/feyenoord-spits-nacho-ferri-verklaart-moeizame-seizoenstart.html",
-   "published": "2026-11-19T16:04:00Z",
-   "clubs": [
-    "feyenoord"
-   ],
-   "player": null
-  },
-  {
-   "id": "890d8ac1bb42",
-   "title": "Transfergekte in Eindhoven, merkt onze clubwatcher: ‘Het is duidelijk dat PSV en De Bruyne graag willen’",
-   "source": "AD",
-   "link": "https://www.ad.nl/voetbal/transfergekte-in-eindhoven-merkt-onze-clubwatcher-het-is-duidelijk-dat-psv-en-de-bruyne-graag-willen~a4a371d6/",
-   "published": "2026-11-19T14:00:00Z",
-   "clubs": [
-    "psv"
-   ],
-   "player": {
-    "name": "Kevin De Bruyne",
-    "photo": {
-     "artist": "Bryan Berlin",
-     "license": "CC BY-SA 4.0",
-     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-     "page": "https://commons.wikimedia.org/wiki/File:Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_(cropped).jpg",
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/960px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg",
-     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/500px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg"
-    },
-    "qid": "Q357984"
    }
   }
  ]
