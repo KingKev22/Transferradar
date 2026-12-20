@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T08:21:43Z",
+ "updated": "2026-12-20T15:18:01Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -107,6 +107,95 @@
   }
  ],
  "items": [
+  {
+   "id": "7ceecaefdccd",
+   "title": "Mooi moment in De Kuip: Wellenreuther neemt definitief afscheid van Feyenoord",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2172308/feyenoord-fans-bedanken-wellenreuther.html",
+   "published": "2026-12-20T13:33:03Z",
+   "clubs": [
+    "feyenoord"
+   ],
+   "player": {
+    "name": "Timon Wellenreuther",
+    "photo": {
+     "artist": "Der Auslöser",
+     "license": "CC BY 2.0",
+     "license_url": "https://creativecommons.org/licenses/by/2.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Timon_Wellenreuther_20150413.jpg",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Timon_Wellenreuther_20150413.jpg/960px-Timon_Wellenreuther_20150413.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Timon_Wellenreuther_20150413.jpg/500px-Timon_Wellenreuther_20150413.jpg"
+    },
+    "qid": "Q18948080"
+   }
+  },
+  {
+   "id": "b0e693a4c3be",
+   "title": "ADO met degradatiezorgen winterstop in: NEC boekt probleemloze zege op Haags tiental",
+   "source": "AD",
+   "link": "https://www.ad.nl/voetbal/ado-met-degradatiezorgen-winterstop-in-nec-boekt-probleemloze-zege-op-haags-tiental~ac272641/",
+   "published": "2026-12-20T13:08:00Z",
+   "clubs": [
+    "nec",
+    "ado"
+   ],
+   "player": null
+  },
+  {
+   "id": "45db4fb722d3",
+   "title": "Geheime gesprekken Feyenoord onthuld: miljoenenbod Erik ten Hag niet voldoende",
+   "source": "FCUpdate",
+   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/jerayno-schaken-feyenoord-fc-twente-transferpoging-vader-ruben",
+   "published": "2026-12-20T12:32:00Z",
+   "clubs": [
+    "feyenoord"
+   ],
+   "player": {
+    "name": "Erik ten Hag",
+    "photo": {
+     "artist": "Olga Shcherbytska",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D1%82%D0%B0%D1%8F_%D1%82%D1%80%D0%B5%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B0_%C2%AB%D0%90%D1%8F%D0%BA%D1%81%D0%B0%C2%BB_%D0%BF%D0%B5%D1%80%D0%B5%D0%B4_%D0%BC%D0%B0%D1%82%D1%87%D0%B5%D0%BC_%D1%81_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB._27_%D0%B0%D0%B2%D0%B3%D1%83%D1%81%D1%82%D0%B0_2018_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_900304_(Erik_ten_Hag).jpg",
+     "src": "https://upload.wikimedia.org/wikipedia/commons/f/fc/%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D1%82%D0%B0%D1%8F_%D1%82%D1%80%D0%B5%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B0_%C2%AB%D0%90%D1%8F%D0%BA%D1%81%D0%B0%C2%BB_%D0%BF%D0%B5%D1%80%D0%B5%D0%B4_%D0%BC%D0%B0%D1%82%D1%87%D0%B5%D0%BC_%D1%81_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB._27_%D0%B0%D0%B2%D0%B3%D1%83%D1%81%D1%82%D0%B0_2018_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_900304_%28Erik_ten_Hag%29.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/f/fc/%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D1%82%D0%B0%D1%8F_%D1%82%D1%80%D0%B5%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B0_%C2%AB%D0%90%D1%8F%D0%BA%D1%81%D0%B0%C2%BB_%D0%BF%D0%B5%D1%80%D0%B5%D0%B4_%D0%BC%D0%B0%D1%82%D1%87%D0%B5%D0%BC_%D1%81_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB._27_%D0%B0%D0%B2%D0%B3%D1%83%D1%81%D1%82%D0%B0_2018_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_900304_%28Erik_ten_Hag%29.jpg"
+    },
+    "qid": "Q2844569"
+   }
+  },
+  {
+   "id": "812ce0906e39",
+   "title": "Feyenoord-directeur Rigaux zet eigen positie op het spel met opvolger Van Bronckhorst",
+   "source": "FCUpdate",
+   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/feyenoord-rigaux-zoekt-opvolger-van-bronckhorst-onder-druk",
+   "published": "2026-12-20T10:33:02Z",
+   "clubs": [
+    "feyenoord"
+   ],
+   "player": {
+    "name": "Giovanni van Bronckhorst",
+    "photo": {
+     "artist": "Beşiktaş JK",
+     "license": "CC BY 2.0",
+     "license_url": "https://creativecommons.org/licenses/by/2.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Giovanni_van_Brocnkhorst_20240803.jpg",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Giovanni_van_Brocnkhorst_20240803.jpg/960px-Giovanni_van_Brocnkhorst_20240803.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Giovanni_van_Brocnkhorst_20240803.jpg/500px-Giovanni_van_Brocnkhorst_20240803.jpg"
+    },
+    "qid": "Q173360"
+   }
+  },
+  {
+   "id": "5fb258735e60",
+   "title": "Voormalig Feyenoord-speler baalt van vertrek uit Rotterdam: 'Voelde als wegpesten'",
+   "source": "FCUpdate",
+   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/dylan-vente-interview-feyenoord-vertrek-clubgevoel-kapot",
+   "published": "2026-12-20T09:00:30Z",
+   "clubs": [
+    "feyenoord"
+   ],
+   "player": null
+  },
   {
    "id": "7fffebb5cb66",
    "title": "TransferTalk | Oud-coach FC Twente aan de slag op vierde niveau Engeland, Zinchenko naar Royal Antwerp",
@@ -239,6 +328,17 @@
    "title": "Feyenoord gaat met slechtste klassering sinds rampjaar 2010 de winterstop in",
    "source": "NU.nl",
    "link": "https://www.nu.nl/voetbal/6420472/feyenoord-gaat-met-slechtste-klassering-sinds-rampjaar-2010-de-winterstop-in.html",
+   "published": "2026-12-19T18:04:50Z",
+   "clubs": [
+    "feyenoord"
+   ],
+   "player": null
+  },
+  {
+   "id": "758ff9f81bfb",
+   "title": "Feyenoord gaat winterstop in met slechtste klassering sinds rampjaar 2010",
+   "source": "NU.nl",
+   "link": "https://www.nu.nl/voetbal/6420472/feyenoord-gaat-winterstop-in-met-slechtste-klassering-sinds-rampjaar-2010.html",
    "published": "2026-12-19T18:04:50Z",
    "clubs": [
     "feyenoord"
@@ -8048,105 +8148,6 @@
    "published": "2026-11-20T15:45:00Z",
    "clubs": [
     "excelsior"
-   ],
-   "player": null
-  },
-  {
-   "id": "daec235dcf44",
-   "title": "Bosz gaat in op belangstelling PSV voor 'grote naam' De Bruyne",
-   "source": "VI",
-   "link": "https://www.vi.nl/nieuws/psv-trainer-bosz-gaat-in-op-geruchten-over-grote-naam-de-bruyne",
-   "published": "2026-11-20T12:58:31Z",
-   "clubs": [
-    "psv"
-   ],
-   "player": {
-    "name": "Kevin De Bruyne",
-    "photo": {
-     "artist": "Bryan Berlin",
-     "license": "CC BY-SA 4.0",
-     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-     "page": "https://commons.wikimedia.org/wiki/File:Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_(cropped).jpg",
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/960px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg",
-     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/500px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg"
-    },
-    "qid": "Q357984"
-   }
-  },
-  {
-   "id": "22e738040768",
-   "title": "Bosz gaat in op PSV-interesse in De Bruyne: 'Natuurlijk praat ik met Stewart'",
-   "source": "Voetbalprimeur",
-   "link": "https://www.voetbalprimeur.nl/videos/2160891/bosz-gaat-in-op-psv-interesse-in-de-bruyne.html",
-   "published": "2026-11-20T12:30:42Z",
-   "clubs": [
-    "psv"
-   ],
-   "player": {
-    "name": "Kevin De Bruyne",
-    "photo": {
-     "artist": "Bryan Berlin",
-     "license": "CC BY-SA 4.0",
-     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-     "page": "https://commons.wikimedia.org/wiki/File:Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_(cropped).jpg",
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/960px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg",
-     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/500px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg"
-    },
-    "qid": "Q357984"
-   }
-  },
-  {
-   "id": "84569613f751",
-   "title": "PSV-trainer Bosz wil niet praten over mogelijke komst De Bruyne: 'Niet respectvol'",
-   "source": "NU.nl",
-   "link": "https://www.nu.nl/voetbal/6417233/psv-trainer-bosz-wil-niet-praten-over-mogelijke-komst-de-bruyne-niet-respectvol.html",
-   "published": "2026-11-20T12:22:12Z",
-   "clubs": [
-    "psv"
-   ],
-   "player": {
-    "name": "Kevin De Bruyne",
-    "photo": {
-     "artist": "Bryan Berlin",
-     "license": "CC BY-SA 4.0",
-     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-     "page": "https://commons.wikimedia.org/wiki/File:Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_(cropped).jpg",
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/960px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg",
-     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/500px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg"
-    },
-    "qid": "Q357984"
-   }
-  },
-  {
-   "id": "3d55b6199cc1",
-   "title": "'Groot nieuws: De Bruyne stemt in met PSV-voorstel, deal met Napoli dichterbij'",
-   "source": "Voetbalprimeur",
-   "link": "https://www.voetbalprimeur.nl/nieuws/2160873/psv-zet-grote-stap-principeakkoord-met-de-bruyne-napoli-laat-prijs-zakken.html",
-   "published": "2026-11-20T11:53:17Z",
-   "clubs": [
-    "psv"
-   ],
-   "player": {
-    "name": "Kevin De Bruyne",
-    "photo": {
-     "artist": "Bryan Berlin",
-     "license": "CC BY-SA 4.0",
-     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-     "page": "https://commons.wikimedia.org/wiki/File:Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_(cropped).jpg",
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/960px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg",
-     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/500px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg"
-    },
-    "qid": "Q357984"
-   }
-  },
-  {
-   "id": "77ed4e429be3",
-   "title": "Driessen snapt weinig van ADO-terugkeer Steijn: 'Dat loopt meestal niet goed af'",
-   "source": "Voetbalprimeur",
-   "link": "https://www.voetbalprimeur.nl/nieuws/2160824/driessen-kritisch-op-ado-terugkeer-van-maurice-steijn.html",
-   "published": "2026-11-20T10:23:00Z",
-   "clubs": [
-    "ado"
    ],
    "player": null
   }
