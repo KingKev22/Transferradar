@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T20:09:35Z",
+ "updated": "2026-12-20T23:40:48Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -108,6 +108,27 @@
  ],
  "items": [
   {
+   "id": "d865767d8899",
+   "title": "Cambuur houdt rekening met vertrek Hamache, maar: \"Wij moeten niks\"",
+   "source": "ESPN",
+   "link": "https://www.espn.nl/voetbal/artikel/_/id/17661933/cambuur-voelt-geen-noodzaak-om-hamache-te-verkopen",
+   "published": "2026-12-20T22:35:01Z",
+   "clubs": [
+    "cambuur"
+   ]
+  },
+  {
+   "id": "eec587a34024",
+   "title": "Programma, stand en topscorers eredivisie | Koppositie voor PSV, Feyenoord volgt op 15 punten: dit is de ranglijst in de winterstop",
+   "source": "AD",
+   "link": "https://www.ad.nl/voetbal/programma-stand-en-topscorers-eredivisie-koppositie-voor-psv-feyenoord-volgt-op-15-punten-dit-is-de-ranglijst-in-de-winterstop~a5ebff08/",
+   "published": "2026-12-20T20:55:00Z",
+   "clubs": [
+    "psv",
+    "feyenoord"
+   ]
+  },
+  {
    "id": "cba96ac24fb6",
    "title": "Míchel spreekt dubbele transferwens uit bij Ajax: 'Hebben daar een speler nodig'",
    "source": "Voetbalprimeur",
@@ -137,6 +158,17 @@
    "published": "2026-12-20T19:18:47Z",
    "clubs": [
     "ajax"
+   ]
+  },
+  {
+   "id": "f31dee793ae2",
+   "title": "Samenvatting: Van Bergen wijst FC Groningen de weg bij Cambuur",
+   "source": "VI",
+   "link": "https://www.vi.nl/video/samenvatting-van-bergen-wijst-fc-groningen-de-weg-bij-cambuur",
+   "published": "2026-12-20T19:00:00Z",
+   "clubs": [
+    "groningen",
+    "cambuur"
    ]
   },
   {
@@ -201,6 +233,16 @@
     },
     "qid": "Q18948080"
    }
+  },
+  {
+   "id": "3269510a9adc",
+   "title": "Polak zal niet zomaar vertrekken bij ADO Vrouwen: \"Dan moeten ze me doodschieten\"",
+   "source": "ESPN",
+   "link": "https://www.espn.nl/voetbal/artikel/_/id/17657684/polak-gaat-niet-zomaar-weg-bij-ado-vrouwen-dan-moeten-ze-me-doodschieten",
+   "published": "2026-12-20T13:11:54Z",
+   "clubs": [
+    "ado"
+   ]
   },
   {
    "id": "b0e693a4c3be",
@@ -441,6 +483,16 @@
    "player": null
   },
   {
+   "id": "65dc8bf8693f",
+   "title": "Meerdere clubs melden zich bij N.E.C. voor huur Sierhuis",
+   "source": "ESPN",
+   "link": "https://www.espn.nl/voetbal/artikel/_/id/17657251/kaj-sierhuis-kan-nec-op-huurbasis-verlaten-duitsland-cyprus",
+   "published": "2026-12-19T14:31:30Z",
+   "clubs": [
+    "nec"
+   ]
+  },
+  {
    "id": "0c7d426e1e39",
    "title": "Opvallend gerucht: 'Ajax-huurling geniet interesse van oude liefde in Argentinië'",
    "source": "Voetbalprimeur",
@@ -557,6 +609,16 @@
      "license_url": "https://creativecommons.org/licenses/by/2.0"
     }
    }
+  },
+  {
+   "id": "0a72b2881e6f",
+   "title": "Koeman Jr. blij met Telstar-zege én winterstop: \"Ben er meer dan ooit aan toe\"",
+   "source": "ESPN",
+   "link": "https://www.espn.nl/voetbal/artikel/_/id/17655551/ronald-koeman-blij-met-zege-van-telstar-en-winterstop",
+   "published": "2026-12-19T08:27:36Z",
+   "clubs": [
+    "telstar"
+   ]
   },
   {
    "id": "37929a95dee3",
@@ -8134,50 +8196,6 @@
      "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Marc-Andre_Ter_Stegen_ACCI_FCBARCELONA_Turisme_Catalunya_gira_pretemporada_CATPRESS.jpg/500px-Marc-Andre_Ter_Stegen_ACCI_FCBARCELONA_Turisme_Catalunya_gira_pretemporada_CATPRESS.jpg"
     },
     "qid": "Q160472"
-   }
-  },
-  {
-   "id": "12c64e1c1cec",
-   "title": "Mokio blij met goede band met Míchel, zijn nieuwe contract bij Ajax én GTA",
-   "source": "ESPN",
-   "link": "https://www.espn.nl/voetbal/artikel/_/id/17537362/ajax-jorthy-mokio-eredivisie-contract-gta-michel",
-   "published": "2026-11-20T23:04:51Z",
-   "clubs": [
-    "ajax"
-   ],
-   "player": {
-    "name": "Míchel",
-    "photo": {
-     "artist": "HulkMadridista",
-     "license": "CC BY-SA 3.0",
-     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-     "page": "https://commons.wikimedia.org/wiki/File:Michel09.jpg",
-     "src": "https://upload.wikimedia.org/wikipedia/commons/9/90/Michel09.jpg",
-     "src_small": "https://upload.wikimedia.org/wikipedia/commons/9/90/Michel09.jpg"
-    },
-    "qid": "Q558689"
-   }
-  },
-  {
-   "id": "34e379271b19",
-   "title": "Derksen waarschuwt PSV voor De Bruyne-deal: 'Dat moeten ze niet doen'",
-   "source": "Voetbalprimeur",
-   "link": "https://www.voetbalprimeur.nl/nieuws/2161099/derksen-over-mogelijke-transfersom-van-psv-target-de-bruyne.html",
-   "published": "2026-11-20T22:08:54Z",
-   "clubs": [
-    "psv"
-   ],
-   "player": {
-    "name": "Kevin De Bruyne",
-    "photo": {
-     "artist": "Bryan Berlin",
-     "license": "CC BY-SA 4.0",
-     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-     "page": "https://commons.wikimedia.org/wiki/File:Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_(cropped).jpg",
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/960px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg",
-     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/500px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg"
-    },
-    "qid": "Q357984"
    }
   }
  ]
