@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T01:59:16Z",
+ "updated": "2026-12-20T08:21:43Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -107,6 +107,28 @@
   }
  ],
  "items": [
+  {
+   "id": "7fffebb5cb66",
+   "title": "TransferTalk | Oud-coach FC Twente aan de slag op vierde niveau Engeland, Zinchenko naar Royal Antwerp",
+   "source": "AD",
+   "link": "https://www.ad.nl/voetbal/transfertalk-oud-coach-fc-twente-aan-de-slag-op-vierde-niveau-engeland-zinchenko-naar-royal-antwerp~abfbf81f/",
+   "published": "2026-12-20T07:05:00Z",
+   "clubs": [
+    "twente"
+   ],
+   "player": null
+  },
+  {
+   "id": "2ae8900a85be",
+   "title": "Komst van De Bruyne is signaal: 'PSV is nu bestemming voor wereldsterren'",
+   "source": "NOS",
+   "link": "https://nos.nl/l/2644725",
+   "published": "2026-12-20T04:56:01Z",
+   "clubs": [
+    "psv"
+   ],
+   "player": null
+  },
   {
    "id": "766b724a1b37",
    "title": "Veldman reageert op Feyenoord-geruchten: 'Ik heb mijn gesprekken met Heerenveen'",
