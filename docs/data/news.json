@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T15:18:01Z",
+ "updated": "2026-12-20T20:09:35Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -107,6 +107,79 @@
   }
  ],
  "items": [
+  {
+   "id": "cba96ac24fb6",
+   "title": "Míchel spreekt dubbele transferwens uit bij Ajax: 'Hebben daar een speler nodig'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/videos/2172437/michel-sanchez-hoopt-op-winterse-versterkingen-bij-ajax.html",
+   "published": "2026-12-20T19:45:00Z",
+   "clubs": [
+    "ajax"
+   ],
+   "player": {
+    "name": "Míchel",
+    "photo": {
+     "artist": "HulkMadridista",
+     "license": "CC BY-SA 3.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Michel09.jpg",
+     "src": "https://upload.wikimedia.org/wikipedia/commons/9/90/Michel09.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/9/90/Michel09.jpg"
+    },
+    "qid": "Q558689"
+   }
+  },
+  {
+   "id": "acf5b5e1d85d",
+   "title": "Gaat Ajax onrustig de winterstop in? 'Mijn hoofd is niet goed voor ze'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/videos/2172440/gaat-ajax-onrustig-de-winterstop-in-mijn-hoofd-is-niet-goed-voor-ze.html",
+   "published": "2026-12-20T19:18:47Z",
+   "clubs": [
+    "ajax"
+   ]
+  },
+  {
+   "id": "b5630d89ffcc",
+   "title": "Míchel komt op laatste persconferentie van 2026 met duidelijke transferwens voor Ajax",
+   "source": "FCUpdate",
+   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/michel-maakt-winterse-transferwensen-ajax-bekend",
+   "published": "2026-12-20T18:52:51Z",
+   "clubs": [
+    "ajax"
+   ]
+  },
+  {
+   "id": "7b5e702cae93",
+   "title": "Slecht Ajax komt niet langs Go Ahead en gaat met kater de winterstop in",
+   "source": "FCUpdate",
+   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/slecht-ajax-komt-niet-langs-go-ahead-eagles-en-gaat-met-kater-de-winterstop-in",
+   "published": "2026-12-20T17:39:06Z",
+   "clubs": [
+    "ajax",
+    "gae"
+   ]
+  },
+  {
+   "id": "610a3f7997a5",
+   "title": "Feyenoord volledig murw gebeukt na dramatische seizoenshelft: ’Ik ben blij dat het winterstop is’",
+   "source": "De Telegraaf",
+   "link": "https://www.telegraaf.nl/sport/voetbal/feyenoord-volledig-murw-gebeukt-na-dramatische-seizoenshelft-ik-ben-blij-dat-het-winterstop-is/166543849.html",
+   "published": "2026-12-20T17:09:17Z",
+   "clubs": [
+    "feyenoord"
+   ]
+  },
+  {
+   "id": "5d8216e39fb3",
+   "title": "Feyenoord snakt naar winterstop: 'Die rode kaart kun je Van Persie kwalijk nemen'",
+   "source": "NU.nl",
+   "link": "https://www.nu.nl/voetbal/6420528/feyenoord-snakt-naar-winterstop-die-rode-kaart-kun-je-van-persie-kwalijk-nemen.html",
+   "published": "2026-12-20T16:18:30Z",
+   "clubs": [
+    "feyenoord"
+   ]
+  },
   {
    "id": "7ceecaefdccd",
    "title": "Mooi moment in De Kuip: Wellenreuther neemt definitief afscheid van Feyenoord",
@@ -8106,50 +8179,6 @@
     },
     "qid": "Q357984"
    }
-  },
-  {
-   "id": "2c855ee3a87b",
-   "title": "Vermoedelijke opstelling Feyenoord: basisdebuut lonkt door kwetsuur Hadj Moussa",
-   "source": "Voetbalprimeur",
-   "link": "https://www.voetbalprimeur.nl/nieuws/2161036/vermoedelijke-opstelling-feyenoord-tegen-excelsior.html",
-   "published": "2026-11-20T17:45:00Z",
-   "clubs": [
-    "feyenoord"
-   ],
-   "player": null
-  },
-  {
-   "id": "9ae0aab00186",
-   "title": "De Bruyne-nieuws uit Italië tegengesproken: 'PSV wil eerst akkoord met Napoli'",
-   "source": "Voetbalprimeur",
-   "link": "https://www.voetbalprimeur.nl/nieuws/2161002/geen-akkoord-tussen-de-bruyne-en-psv.html",
-   "published": "2026-11-20T16:00:22Z",
-   "clubs": [
-    "psv"
-   ],
-   "player": {
-    "name": "Kevin De Bruyne",
-    "photo": {
-     "artist": "Bryan Berlin",
-     "license": "CC BY-SA 4.0",
-     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-     "page": "https://commons.wikimedia.org/wiki/File:Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_(cropped).jpg",
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/960px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg",
-     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/500px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg"
-    },
-    "qid": "Q357984"
-   }
-  },
-  {
-   "id": "368bff0cee52",
-   "title": "Van Bronkchorst blij met Excelsior-huurlingen: 'Doel is om ze terug te halen'",
-   "source": "VI",
-   "link": "https://www.vi.nl/video/van-bronkchorst-blij-met-excelsior-huurlingen-doel-is-om-ze-terug-te-halen",
-   "published": "2026-11-20T15:45:00Z",
-   "clubs": [
-    "excelsior"
-   ],
-   "player": null
   }
  ]
 }
