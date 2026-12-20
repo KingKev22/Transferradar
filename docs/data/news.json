@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T22:17:40Z",
+ "updated": "2026-12-20T01:59:16Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -108,6 +108,29 @@
  ],
  "items": [
   {
+   "id": "766b724a1b37",
+   "title": "Veldman reageert op Feyenoord-geruchten: 'Ik heb mijn gesprekken met Heerenveen'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/videos/2172177/veldman-vereerd-door-link-met-feyenoord.html",
+   "published": "2026-12-19T23:06:01Z",
+   "clubs": [
+    "feyenoord",
+    "heerenveen"
+   ],
+   "player": null
+  },
+  {
+   "id": "3c3fe6c4edd5",
+   "title": "Ajax-huurling Konadu en Seuntjens belangrijk voor Lommel in doelpuntrijk duel",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2172172/lommel-sk-en-raal-la-louviere-spelen-3-3-gelijk-na-spectaculaire-slotfase.html",
+   "published": "2026-12-19T22:42:21Z",
+   "clubs": [
+    "ajax"
+   ],
+   "player": null
+  },
+  {
    "id": "2d5298817afb",
    "title": "'Ajax ziet eerste club zich melden voor megatransfer Youri Baas'",
    "source": "FCUpdate",
@@ -115,7 +138,19 @@
    "published": "2026-12-19T20:51:03Z",
    "clubs": [
     "ajax"
-   ]
+   ],
+   "player": {
+    "name": "Youri Baas",
+    "qid": "Q104153643",
+    "photo": {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/9/99/Youri_Baas%2C_2023_%28cropped%29.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/9/99/Youri_Baas%2C_2023_%28cropped%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Youri_Baas,_2023_(cropped).jpg",
+     "artist": "Carlo Bruil Fotografie",
+     "license": "CC BY 2.0",
+     "license_url": "https://creativecommons.org/licenses/by/2.0"
+    }
+   }
   },
   {
    "id": "af54988cbc90",
@@ -126,7 +161,12 @@
    "clubs": [
     "sparta",
     "fortuna"
-   ]
+   ],
+   "player": {
+    "name": "Rogier Meijer",
+    "qid": "Q965974",
+    "photo": null
+   }
   },
   {
    "id": "0163aca0701f",
@@ -136,7 +176,8 @@
    "published": "2026-12-19T19:10:00Z",
    "clubs": [
     "cambuur"
-   ]
+   ],
+   "player": null
   },
   {
    "id": "5aacf2328ce2",
@@ -146,7 +187,19 @@
    "published": "2026-12-19T18:50:00Z",
    "clubs": [
     "feyenoord"
-   ]
+   ],
+   "player": {
+    "name": "Danny Buijs",
+    "photo": {
+     "artist": "Knurftendans",
+     "license": "Public domain",
+     "license_url": "",
+     "page": "https://commons.wikimedia.org/wiki/File:Danny_Buijs_008.jpg",
+     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Danny_Buijs_008.jpg/500px-Danny_Buijs_008.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Danny_Buijs_008.jpg/500px-Danny_Buijs_008.jpg"
+    },
+    "qid": "Q779338"
+   }
   },
   {
    "id": "b7438fa9fb2b",
@@ -189,7 +242,8 @@
    "published": "2026-12-19T15:07:47Z",
    "clubs": [
     "ajax"
-   ]
+   ],
+   "player": null
   },
   {
    "id": "0c7d426e1e39",
@@ -431,7 +485,19 @@
    "clubs": [
     "feyenoord",
     "fortuna"
-   ]
+   ],
+   "player": {
+    "name": "Danny Buijs",
+    "photo": {
+     "artist": "Knurftendans",
+     "license": "Public domain",
+     "license_url": "",
+     "page": "https://commons.wikimedia.org/wiki/File:Danny_Buijs_008.jpg",
+     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Danny_Buijs_008.jpg/500px-Danny_Buijs_008.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Danny_Buijs_008.jpg/500px-Danny_Buijs_008.jpg"
+    },
+    "qid": "Q779338"
+   }
   },
   {
    "id": "cd77cfc309f2",
