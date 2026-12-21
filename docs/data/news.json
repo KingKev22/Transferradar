@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T05:52:42Z",
+ "updated": "2026-12-21T15:44:37Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -107,6 +107,201 @@
   }
  ],
  "items": [
+  {
+   "id": "50b75e4ff07c",
+   "title": "'Ik word niet de nieuwe trainer van Feyenoord, heb het nu enorm naar m'n zin'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2172776/ron-jans-staat-niet-open-voor-tijdelijke-klus-bij-feyenoord.html",
+   "published": "2026-12-21T15:29:00Z",
+   "clubs": [
+    "feyenoord"
+   ],
+   "player": null
+  },
+  {
+   "id": "496cd1f58d5e",
+   "title": "Ajax’ nieuwelingen langs de meetlat: wie slaagt voor de winterstoptest?",
+   "source": "De Telegraaf",
+   "link": "https://www.telegraaf.nl/sport/voetbal/ajax-nieuwelingen-langs-de-meetlat-wie-slaagt-voor-de-winterstoptest/166565135.html",
+   "published": "2026-12-21T15:20:20Z",
+   "clubs": [
+    "ajax"
+   ],
+   "player": null
+  },
+  {
+   "id": "9295825f6494",
+   "title": "Terugkeer van publiekslieveling Feyenoord geopperd: 'Hoor dat hij wil terugkomen'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/videos/2172768/brunings-en-van-hanegem-zien-terugkeer-bijlow-bij-feyenoord-zitten.html",
+   "published": "2026-12-21T15:20:19Z",
+   "clubs": [
+    "feyenoord"
+   ],
+   "player": null
+  },
+  {
+   "id": "2f01083f7a31",
+   "title": "Wie pakt de titel? Haalt Feyenoord Europees voetbal? En wie degraderen? Dit zijn de kansen volgens Opta",
+   "source": "AD",
+   "link": "https://www.ad.nl/voetbal/wie-pakt-de-titel-haalt-feyenoord-europees-voetbal-en-wie-degraderen-dit-zijn-de-kansen-volgens-opta~a53f3f5f/",
+   "published": "2026-12-21T15:05:34Z",
+   "clubs": [
+    "feyenoord"
+   ],
+   "player": null
+  },
+  {
+   "id": "e76db232892e",
+   "title": "Kanttekening bij 'spectaculaire' PSV-transfer De Bruyne: 'Moet iemand op de bank'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2172761/kanttekening-bij-spectaculaire-psv-transfer-de-bruyne-moet-iemand-op-de-bank.html",
+   "published": "2026-12-21T15:05:00Z",
+   "clubs": [
+    "psv"
+   ],
+   "player": {
+    "name": "Kevin De Bruyne",
+    "photo": {
+     "artist": "Bryan Berlin",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_(cropped).jpg",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/960px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/500px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg"
+    },
+    "qid": "Q357984"
+   }
+  },
+  {
+   "id": "ac4418d758b3",
+   "title": "PSV licht optie in contract Van de Sanden (34)",
+   "source": "VI",
+   "link": "https://www.vi.nl/nieuws/wiegman-met-engeland-dicht-bij-plaatsing-voor-wk-na-zege-op-oekraine",
+   "published": "2026-12-21T15:03:25Z",
+   "clubs": [
+    "psv"
+   ],
+   "player": null
+  },
+  {
+   "id": "40a5716ddb53",
+   "title": "'Ajax-bedwinger mogelijk naar Eredivisie', Duitse pers komt met transferupdate",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2172745/ajax-bedwinger-paulina-mogelijk-naar-eredivisie.html",
+   "published": "2026-12-21T14:35:29Z",
+   "clubs": [
+    "ajax"
+   ],
+   "player": null
+  },
+  {
+   "id": "cf414446bd19",
+   "title": "'PSV overweegt bod op Hamache en denkt aan opvallende constructie voor smaakmaker'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2172729/psv-overweegt-bod-op-hamache-en-denkt-aan-opvallende-constructie.html",
+   "published": "2026-12-21T14:12:50Z",
+   "clubs": [
+    "psv"
+   ],
+   "player": null
+  },
+  {
+   "id": "111f14c15d99",
+   "title": "Transfers PSV: kans is groot dat Man vertrekt, Hamache in beeld",
+   "source": "VI",
+   "link": "https://www.vi.nl/nieuws/volg-in-dit-liveblog-alle-transferperikelen-rondom-psv-2026-27",
+   "published": "2026-12-21T11:37:24Z",
+   "clubs": [
+    "psv"
+   ],
+   "player": null
+  },
+  {
+   "id": "9f5c991cd32d",
+   "title": "Ilyes Hamache eerlijk over PSV: 'Sta ik open voor een vertrek?'",
+   "source": "FCUpdate",
+   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/ilyes-hamache-open-voor-winterse-transfer-psv-cambuur",
+   "published": "2026-12-21T11:16:01Z",
+   "clubs": [
+    "psv"
+   ],
+   "player": {
+    "name": "Ilyes Hamache",
+    "qid": "Q108649631",
+    "photo": null
+   }
+  },
+  {
+   "id": "89eae62662ec",
+   "title": "Napoli-directeur neemt voorschot op vertrek Kevin De Bruyne, transfer naar PSV mogelijk over kerst heen getild",
+   "source": "De Telegraaf",
+   "link": "https://www.telegraaf.nl/sport/voetbal/napoli-directeur-neemt-voorschot-op-vertrek-kevin-de-bruyne-transfer-naar-psv-mogelijk-over-kerst-heen-getild/166566221.html",
+   "published": "2026-12-21T11:05:54Z",
+   "clubs": [
+    "psv"
+   ],
+   "player": {
+    "name": "Kevin De Bruyne",
+    "photo": {
+     "artist": "Bryan Berlin",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_(cropped).jpg",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/960px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/500px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg"
+    },
+    "qid": "Q357984"
+   }
+  },
+  {
+   "id": "bb55ce7486d6",
+   "title": "Cambuur-revelatie Ilyes Hamache geniet interesse van PSV: ’Ik sta open voor een vertrek’",
+   "source": "De Telegraaf",
+   "link": "https://www.telegraaf.nl/sport/voetbal/cambuur-revelatie-ilyes-hamache-geniet-interesse-van-psv-ik-sta-open-voor-een-vertrek/166557100.html",
+   "published": "2026-12-21T08:47:03Z",
+   "clubs": [
+    "psv",
+    "cambuur"
+   ],
+   "player": {
+    "name": "Ilyes Hamache",
+    "qid": "Q108649631",
+    "photo": null
+   }
+  },
+  {
+   "id": "3bd6d4ae0832",
+   "title": "Weg naar PSV ligt wagenwijd open: ‘Napoli bevestigt vertrek van Kevin De Bruyne deze winter’",
+   "source": "AD",
+   "link": "https://www.ad.nl/voetbal/weg-naar-psv-ligt-wagenwijd-open-napoli-bevestigt-vertrek-van-kevin-de-bruyne-deze-winter~a6fe5b2d/",
+   "published": "2026-12-21T08:25:45Z",
+   "clubs": [
+    "psv"
+   ],
+   "player": {
+    "name": "Kevin De Bruyne",
+    "photo": {
+     "artist": "Bryan Berlin",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_(cropped).jpg",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/960px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/500px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg"
+    },
+    "qid": "Q357984"
+   }
+  },
+  {
+   "id": "b2b39c3e8712",
+   "title": "Feyenoord-legende wijst opvolger Van Bronckhorst aan: 'Hij is de oplossing'",
+   "source": "FCUpdate",
+   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/feyenoord-trainer-van-hanegem-ronald-koeman-oplossing-korte-termijn",
+   "published": "2026-12-21T07:21:02Z",
+   "clubs": [
+    "feyenoord"
+   ]
+  },
   {
    "id": "d865767d8899",
    "title": "Cambuur houdt rekening met vertrek Hamache, maar: \"Wij moeten niks\"",
@@ -8151,74 +8346,6 @@
     "psv"
    ],
    "player": null
-  },
-  {
-   "id": "6766fe215ed5",
-   "title": "VP-Voetbalkantine: ‘PSV moet Mijnans gewoon betrekken in De Bruyne-deal’",
-   "source": "Voetbalprimeur",
-   "link": "https://www.voetbalprimeur.nl/nieuws/2161220/vp-voetbalkantine-xavi-had-valente-moeten-oproepen-voor-het-nederlands-elftal.html",
-   "published": "2026-11-21T15:00:00Z",
-   "clubs": [
-    "psv"
-   ],
-   "player": {
-    "name": "Kevin De Bruyne",
-    "photo": {
-     "artist": "Bryan Berlin",
-     "license": "CC BY-SA 4.0",
-     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-     "page": "https://commons.wikimedia.org/wiki/File:Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_(cropped).jpg",
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/960px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg",
-     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/500px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg"
-    },
-    "qid": "Q357984"
-   }
-  },
-  {
-   "id": "80e4acf0425c",
-   "title": "'Monza taxeert vermeend target van PSV en Ajax: bedrag van 35 miljoen genoemd'",
-   "source": "Voetbalprimeur",
-   "link": "https://www.voetbalprimeur.nl/nieuws/2161267/ajax-en-psv-zien-gustavo-varela-onbetaalbaar-worden.html",
-   "published": "2026-11-21T13:39:16Z",
-   "clubs": [
-    "ajax",
-    "psv"
-   ],
-   "player": null
-  },
-  {
-   "id": "59d1609ec4a1",
-   "title": "Steijn keert terug bij ADO en treft direct Ajax: 'Niet jaloers aangelegd'",
-   "source": "Voetbalprimeur",
-   "link": "https://www.voetbalprimeur.nl/videos/2161165/maurice-steijn-terug-bij-ado-den-haag-interview-voor-duel-met-ajax.html",
-   "published": "2026-11-21T09:05:00Z",
-   "clubs": [
-    "ajax",
-    "ado"
-   ],
-   "player": null
-  },
-  {
-   "id": "2685e3bf0481",
-   "title": "Nieuw Ajax-verhuur in de maak voor Ter Stegen? 'Dat gaat niet gebeuren'",
-   "source": "Voetbalprimeur",
-   "link": "https://www.voetbalprimeur.nl/videos/2161151/hoe-ziet-de-toekomst-van-marc-ter-stegen-eruit-bij-barcelona.html",
-   "published": "2026-11-21T08:45:00Z",
-   "clubs": [
-    "ajax"
-   ],
-   "player": {
-    "name": "Marc-André ter Stegen",
-    "photo": {
-     "artist": "Government of Catalonia",
-     "license": "CC0",
-     "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-     "page": "https://commons.wikimedia.org/wiki/File:Marc-Andre_Ter_Stegen_ACCI_FCBARCELONA_Turisme_Catalunya_gira_pretemporada_CATPRESS.jpg",
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Marc-Andre_Ter_Stegen_ACCI_FCBARCELONA_Turisme_Catalunya_gira_pretemporada_CATPRESS.jpg/960px-Marc-Andre_Ter_Stegen_ACCI_FCBARCELONA_Turisme_Catalunya_gira_pretemporada_CATPRESS.jpg",
-     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Marc-Andre_Ter_Stegen_ACCI_FCBARCELONA_Turisme_Catalunya_gira_pretemporada_CATPRESS.jpg/500px-Marc-Andre_Ter_Stegen_ACCI_FCBARCELONA_Turisme_Catalunya_gira_pretemporada_CATPRESS.jpg"
-    },
-    "qid": "Q160472"
-   }
   }
  ]
 }

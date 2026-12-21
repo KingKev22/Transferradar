@@ -602,6 +602,10 @@
   "checked": "2026-12-01T19:08:42+00:00",
   "player": null
  },
+ "duitse|ajax": {
+  "checked": "2026-12-21T15:44:51+00:00",
+  "player": null
+ },
  "duurste nederlandse": {
   "checked": "2026-11-18T03:10:48+00:00",
   "player": null
@@ -945,6 +949,10 @@
   "checked": "2026-12-20T15:18:07+00:00",
   "player": null
  },
+ "haalt europees": {
+  "checked": "2026-12-21T15:44:45+00:00",
+  "player": null
+ },
  "haal|feyenoord": {
   "checked": "2026-12-10T11:58:55+00:00",
   "player": null
@@ -971,6 +979,10 @@
  },
  "hamache|cambuur": {
   "checked": "2026-12-21T05:52:46+00:00",
+  "player": null
+ },
+ "hamache|psv": {
+  "checked": "2026-12-21T15:44:53+00:00",
   "player": null
  },
  "hammarby|willem2": {
@@ -1057,6 +1069,10 @@
   "checked": "2026-11-18T03:10:18+00:00",
   "player": null
  },
+ "hoor|feyenoord": {
+  "checked": "2026-12-21T15:44:44+00:00",
+  "player": null
+ },
  "horen|feyenoord": {
   "checked": "2026-12-17T17:52:29+00:00",
   "player": null
@@ -1092,6 +1108,14 @@
  "ijsselmeervogels|feyenoord,sparta": {
   "checked": "2026-11-26T14:32:15+00:00",
   "player": null
+ },
+ "ilyes hamache": {
+  "checked": "2026-12-21T15:44:58+00:00",
+  "player": {
+   "name": "Ilyes Hamache",
+   "photo": null,
+   "qid": "Q108649631"
+  }
  },
  "impuls|ajax": {
   "checked": "2026-12-14T16:57:47+00:00",
@@ -1448,6 +1472,10 @@
   "checked": "2026-11-28T13:24:39+00:00",
   "player": null
  },
+ "man|psv": {
+  "checked": "2026-12-21T15:44:55+00:00",
+  "player": null
+ },
  "marcos leonardo": {
   "checked": "2026-12-14T16:57:59+00:00",
   "player": {
@@ -1751,6 +1779,10 @@
  },
  "opsteker|ajax": {
   "checked": "2026-11-19T21:09:41+00:00",
+  "player": null
+ },
+ "opta|feyenoord": {
+  "checked": "2026-12-21T15:44:47+00:00",
   "player": null
  },
  "opvallende|ajax": {
@@ -2148,6 +2180,10 @@
   "checked": "2026-12-15T23:39:07+00:00",
   "player": null
  },
+ "sta|psv": {
+  "checked": "2026-12-21T15:45:00+00:00",
+  "player": null
+ },
  "steijn|ado": {
   "checked": "2026-11-18T03:10:42+00:00",
   "player": null
@@ -2240,6 +2276,10 @@
  },
  "terugkeer paul wanner": {
   "checked": "2026-11-28T08:24:12+00:00",
+  "player": null
+ },
+ "terugkeer|feyenoord": {
+  "checked": "2026-12-21T15:44:41+00:00",
   "player": null
  },
  "thomas|nec,twente": {
@@ -2422,6 +2462,10 @@
  },
  "van bronkhorst|feyenoord": {
   "checked": "2026-12-15T23:38:49+00:00",
+  "player": null
+ },
+ "van de sanden|psv": {
+  "checked": "2026-12-21T15:44:48+00:00",
   "player": null
  },
  "van den brom|twente": {
