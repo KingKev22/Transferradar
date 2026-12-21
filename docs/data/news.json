@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T15:44:37Z",
+ "updated": "2026-12-21T23:05:49Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -107,6 +107,86 @@
   }
  ],
  "items": [
+  {
+   "id": "f20ea03a7c65",
+   "title": "'Is Míchel op de hoogte van de clausule in het contract van Ajax-speler Bissouma?'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2172907/spaan-ik-zag-ajax-speler-bissouma-spelen-en-dacht-wat-kan-hij-eigenlijk.html",
+   "published": "2026-12-21T22:38:49Z",
+   "clubs": [
+    "ajax"
+   ]
+  },
+  {
+   "id": "0f1f04f10f48",
+   "title": "Opvallende geluiden over wintertransfer bij Feyenoord: 'Hij wil terugkeren'",
+   "source": "FCUpdate",
+   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/justin-bijlow-terugkeer-feyenoord-van-hanegem-brunings-willem-wessel",
+   "published": "2026-12-21T21:54:59Z",
+   "clubs": [
+    "feyenoord"
+   ]
+  },
+  {
+   "id": "517e4cffb995",
+   "title": "Míchel Sánchez wijst naar specifieke versterking voor Ajax: 'We missen zo'n speler'",
+   "source": "FCUpdate",
+   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/ajax-michel-sanchez-zoekt-aanvaller-winterstop-dolberg-blessure",
+   "published": "2026-12-21T21:14:15Z",
+   "clubs": [
+    "ajax"
+   ]
+  },
+  {
+   "id": "846799373477",
+   "title": "Groot nieuws: PSV vreest vertrek Sergiño Dest na megabod van 25 miljoen euro",
+   "source": "FCUpdate",
+   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/psv-sergino-dest-as-roma-bod-25-miljoen-euro-vertrek",
+   "published": "2026-12-21T20:32:06Z",
+   "clubs": [
+    "psv"
+   ]
+  },
+  {
+   "id": "19b66eec6293",
+   "title": "NOS: 'Italiaanse topclub bereidt bod van 25 miljoen euro voor op PSV'er Dest'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2172876/as-roma-bereidt-miljoenenbod-voor-op-psv-verdediger-sergino-dest.html",
+   "published": "2026-12-21T20:23:00Z",
+   "clubs": [
+    "psv"
+   ]
+  },
+  {
+   "id": "7e8c062f1012",
+   "title": "Excelsior wil zich versterken na blessure Naujoks en onderzoekt komst Paulina",
+   "source": "VI",
+   "link": "https://www.vi.nl/nieuws/excelsior-wil-zich-versterken-na-blessure-naujoks-en-onderzoekt-komst-paulina",
+   "published": "2026-12-21T20:02:00Z",
+   "clubs": [
+    "excelsior"
+   ]
+  },
+  {
+   "id": "3b3eb3072a03",
+   "title": "Feyenoord-watcher onthult: 'Feyenoord al redelijk ver met een nieuwe trainer'",
+   "source": "FCUpdate",
+   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/feyenoord-nieuwe-trainer-krabbendam-zoektocht-vergevorderd-winterstop",
+   "published": "2026-12-21T19:29:30Z",
+   "clubs": [
+    "feyenoord"
+   ]
+  },
+  {
+   "id": "7da09e6cf8ac",
+   "title": "FIFA-regels steken mogelijk stokje voor opvallende uitgaande Ajax-transfer",
+   "source": "FCUpdate",
+   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/ajax-maher-carrizo-zoekt-nieuwe-huurclub-velez-sarsfield",
+   "published": "2026-12-21T19:01:56Z",
+   "clubs": [
+    "ajax"
+   ]
+  },
   {
    "id": "50b75e4ff07c",
    "title": "'Ik word niet de nieuwe trainer van Feyenoord, heb het nu enorm naar m'n zin'",
@@ -8277,73 +8357,6 @@
    "published": "2026-11-22T08:32:00Z",
    "clubs": [
     "ajax"
-   ],
-   "player": null
-  },
-  {
-   "id": "d878cf55ac8e",
-   "title": "Allegri spreekt vertrouwen uit in PSV-target De Bruyne: 'Ik ben erg blij met hem'",
-   "source": "Voetbalprimeur",
-   "link": "https://www.voetbalprimeur.nl/nieuws/2161442/allegri-over-noa-lang-en-kevin-de-bruyne-na-zege-op-torino.html",
-   "published": "2026-11-21T22:58:09Z",
-   "clubs": [
-    "psv"
-   ],
-   "player": {
-    "name": "Kevin De Bruyne",
-    "photo": {
-     "artist": "Bryan Berlin",
-     "license": "CC BY-SA 4.0",
-     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-     "page": "https://commons.wikimedia.org/wiki/File:Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_(cropped).jpg",
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/960px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg",
-     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/500px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg"
-    },
-    "qid": "Q357984"
-   }
-  },
-  {
-   "id": "ec95995dfdec",
-   "title": "FC Utrecht-huurling juicht met Cambuur: 'Had van toegevoegde waarde kunnen zijn'",
-   "source": "VI",
-   "link": "https://www.vi.nl/nieuws/fc-utrecht-huurling-juicht-met-cambuur-had-van-toegevoegde-waarde-kunnen-zijn",
-   "published": "2026-11-21T22:35:28Z",
-   "clubs": [
-    "utrecht",
-    "cambuur"
-   ],
-   "player": null
-  },
-  {
-   "id": "f54f523ecc67",
-   "title": "Luciano Valente trekt boetekleed aan na blamage Feyenoord: ’Dat begint te irriteren’",
-   "source": "De Telegraaf",
-   "link": "https://www.telegraaf.nl/sport/voetbal/luciano-valente-trekt-boetekleed-aan-na-blamage-feyenoord-dat-begint-te-irriteren/164911553.html",
-   "published": "2026-11-21T20:36:55Z",
-   "clubs": [
-    "feyenoord"
-   ],
-   "player": {
-    "name": "Luciano Valente",
-    "qid": "Q113548346",
-    "photo": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Luciano_valente-1662326033.jpg/960px-Luciano_valente-1662326033.jpg",
-     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Luciano_valente-1662326033.jpg/500px-Luciano_valente-1662326033.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Luciano_valente-1662326033.jpg",
-     "artist": "Bé Speelman",
-     "license": "CC BY-SA 4.0",
-     "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
-    }
-   }
-  },
-  {
-   "id": "57735f47e312",
-   "title": "Maduro voorziet toptransfer voor PSV-uitblinker: 'Het is een machine'",
-   "source": "Voetbalprimeur",
-   "link": "https://www.voetbalprimeur.nl/nieuws/2161349/maduro-voorziet-toptransfer-voor-psv-uitblinker.html",
-   "published": "2026-11-21T18:31:52Z",
-   "clubs": [
-    "psv"
    ],
    "player": null
   }
