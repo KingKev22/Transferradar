@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T23:40:48Z",
+ "updated": "2026-12-21T05:52:42Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -115,7 +115,8 @@
    "published": "2026-12-20T22:35:01Z",
    "clubs": [
     "cambuur"
-   ]
+   ],
+   "player": null
   },
   {
    "id": "eec587a34024",
@@ -126,7 +127,8 @@
    "clubs": [
     "psv",
     "feyenoord"
-   ]
+   ],
+   "player": null
   },
   {
    "id": "cba96ac24fb6",
@@ -158,7 +160,8 @@
    "published": "2026-12-20T19:18:47Z",
    "clubs": [
     "ajax"
-   ]
+   ],
+   "player": null
   },
   {
    "id": "f31dee793ae2",
@@ -169,7 +172,8 @@
    "clubs": [
     "groningen",
     "cambuur"
-   ]
+   ],
+   "player": null
   },
   {
    "id": "b5630d89ffcc",
@@ -179,7 +183,19 @@
    "published": "2026-12-20T18:52:51Z",
    "clubs": [
     "ajax"
-   ]
+   ],
+   "player": {
+    "name": "Míchel",
+    "photo": {
+     "artist": "HulkMadridista",
+     "license": "CC BY-SA 3.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Michel09.jpg",
+     "src": "https://upload.wikimedia.org/wikipedia/commons/9/90/Michel09.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/9/90/Michel09.jpg"
+    },
+    "qid": "Q558689"
+   }
   },
   {
    "id": "7b5e702cae93",
@@ -190,7 +206,8 @@
    "clubs": [
     "ajax",
     "gae"
-   ]
+   ],
+   "player": null
   },
   {
    "id": "610a3f7997a5",
@@ -200,7 +217,8 @@
    "published": "2026-12-20T17:09:17Z",
    "clubs": [
     "feyenoord"
-   ]
+   ],
+   "player": null
   },
   {
    "id": "5d8216e39fb3",
@@ -210,7 +228,8 @@
    "published": "2026-12-20T16:18:30Z",
    "clubs": [
     "feyenoord"
-   ]
+   ],
+   "player": null
   },
   {
    "id": "7ceecaefdccd",
@@ -242,7 +261,8 @@
    "published": "2026-12-20T13:11:54Z",
    "clubs": [
     "ado"
-   ]
+   ],
+   "player": null
   },
   {
    "id": "b0e693a4c3be",
@@ -490,7 +510,8 @@
    "published": "2026-12-19T14:31:30Z",
    "clubs": [
     "nec"
-   ]
+   ],
+   "player": null
   },
   {
    "id": "0c7d426e1e39",
@@ -618,7 +639,8 @@
    "published": "2026-12-19T08:27:36Z",
    "clubs": [
     "telstar"
-   ]
+   ],
+   "player": null
   },
   {
    "id": "37929a95dee3",
