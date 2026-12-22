@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T03:57:50Z",
+ "updated": "2026-12-22T11:45:19Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -107,6 +107,157 @@
   }
  ],
  "items": [
+  {
+   "id": "433970ceb7f9",
+   "title": "Kopzorgen bij NEC: 'Dick Schreuder dreigt te vertrekken en voerde al gesprekken'",
+   "source": "FCUpdate",
+   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/nec-dick-schreuder-sporting-kansas-city-gesprekken-afkoopsom",
+   "published": "2026-12-22T11:18:18Z",
+   "clubs": [
+    "nec"
+   ],
+   "player": {
+    "name": "Dick Schreuder",
+    "photo": null,
+    "qid": "Q2212041"
+   }
+  },
+  {
+   "id": "8efe6f5dd80b",
+   "title": "TransferTalk | MLS-club wil Dick Schreuder, Schaken langer bij Feyenoord en Boel aan de slag in Zuid-Korea",
+   "source": "AD",
+   "link": "https://www.ad.nl/voetbal/transfertalk-mls-club-wil-dick-schreuder-schaken-langer-bij-feyenoord-en-boel-aan-de-slag-in-zuid-korea~abfbf81f/",
+   "published": "2026-12-22T11:08:00Z",
+   "clubs": [
+    "feyenoord"
+   ],
+   "player": {
+    "name": "Dick Schreuder",
+    "photo": null,
+    "qid": "Q2212041"
+   }
+  },
+  {
+   "id": "9e7654ab87b7",
+   "title": "Transfers Feyenoord: Schaken officieel langer in De Kuip",
+   "source": "VI",
+   "link": "https://www.vi.nl/nieuws/transfers-feyenoord-schaken-officieel-langer-in-de-kuip",
+   "published": "2026-12-22T10:13:27Z",
+   "clubs": [
+    "feyenoord"
+   ],
+   "player": null
+  },
+  {
+   "id": "2d5f9309485a",
+   "title": "'PSV denkt aan definitieve transfer van Braziliaanse aanvaller, vraagprijs bekend'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2173000/psv-denkt-aan-definitieve-transfer-matheus-goncalves-van-al-ahli.html",
+   "published": "2026-12-22T10:10:00Z",
+   "clubs": [
+    "psv"
+   ],
+   "player": null
+  },
+  {
+   "id": "0dc1043c896f",
+   "title": "'Terugkeer Duits toptalent kan perspectief bieden voor PSV-target Tillman'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2172979/terugkeer-onyeka-kan-gevolgen-hebben-voor-toekomst-malik-tillman.html",
+   "published": "2026-12-22T09:35:10Z",
+   "clubs": [
+    "psv"
+   ],
+   "player": null
+  },
+  {
+   "id": "395ae07120ab",
+   "title": "Fabrizio Romano bevestigt naderend vertrek bij Willem II: 'Dat is de beslissing'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2172951/manchester-united-gaat-chido-obi-vervroegd-terughalen-bij-willem-ii.html",
+   "published": "2026-12-22T09:33:00Z",
+   "clubs": [
+    "willem2"
+   ],
+   "player": null
+  },
+  {
+   "id": "fd68e50d74fa",
+   "title": "'Feyenoord ziet transfergeruchten Givairo Read oplaaien: twee nieuwe clubs genoemd'",
+   "source": "FCUpdate",
+   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/feyenoord-givairo-read-transfergeruchten-arsenal-manchester-city",
+   "published": "2026-12-22T09:28:09Z",
+   "clubs": [
+    "feyenoord"
+   ],
+   "player": {
+    "name": "Givairo Read",
+    "photo": {
+     "artist": "Hans Reefman",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Givairo_read-1772634849.JPG",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Givairo_read-1772634849.JPG/960px-Givairo_read-1772634849.JPG",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Givairo_read-1772634849.JPG/500px-Givairo_read-1772634849.JPG"
+    },
+    "qid": "Q119949323"
+   }
+  },
+  {
+   "id": "e39d25a388f0",
+   "title": "Steven Gerrard genoemd als opvolger Van Bronckhorst bij Feyenoord",
+   "source": "FCUpdate",
+   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/steven-gerrard-geopperd-als-nieuwe-trainer-van-feyenoord-gelijk-doen",
+   "published": "2026-12-22T09:06:00Z",
+   "clubs": [
+    "feyenoord"
+   ],
+   "player": {
+    "name": "Steven Gerrard",
+    "qid": "Q459830",
+    "photo": {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Steven_Gerrard_2018.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Steven_Gerrard_2018.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Steven_Gerrard_2018.jpg",
+     "artist": "Эдгар Брещанов",
+     "license": "CC BY-SA 3.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+   }
+  },
+  {
+   "id": "f9193f05451e",
+   "title": "'FC Barcelona kijkt met belangstelling naar transferontwikkelingen rond PSV'er'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2172948/fc-barcelona-profiteert-mee-van-mogelijke-transfer-sergino-dest.html",
+   "published": "2026-12-22T08:34:00Z",
+   "clubs": [
+    "psv"
+   ],
+   "player": null
+  },
+  {
+   "id": "fd684db86b8e",
+   "title": "Engels gerucht: Feyenoord-sterkhouder staat op shortlist van Arsenal en Man City",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2172945/feyenoord-verdediger-read-gelinkt-aan-arsenal-en-manchester-city.html",
+   "published": "2026-12-22T08:26:00Z",
+   "clubs": [
+    "feyenoord"
+   ],
+   "player": null
+  },
+  {
+   "id": "8b0458616d8b",
+   "title": "Manchester United-huurling lijkt alweer te vertrekken bij Willem II",
+   "source": "VI",
+   "link": "https://www.vi.nl/video/manchester-united-huurling-lijkt-alweer-te-vertrekken-bij-willem-ii",
+   "published": "2026-12-22T06:25:00Z",
+   "clubs": [
+    "willem2"
+   ],
+   "player": null
+  },
   {
    "id": "f20ea03a7c65",
    "title": "'Is Míchel op de hoogte van de clausule in het contract van Ajax-speler Bissouma?'",
@@ -8383,39 +8534,6 @@
     },
     "qid": "Q357984"
    }
-  },
-  {
-   "id": "8058b4a71b30",
-   "title": "'Feyenoord-fan' Plug trekt conclusie over eigen goal in de Kuip: 'Lullig'",
-   "source": "Voetbalprimeur",
-   "link": "https://www.voetbalprimeur.nl/nieuws/2161523/feyenoord-fan-plug-vertelt-over-eigen-goal-in-de-kuip.html",
-   "published": "2026-11-22T10:20:34Z",
-   "clubs": [
-    "feyenoord"
-   ],
-   "player": null
-  },
-  {
-   "id": "ba98116a248c",
-   "title": "ESPN-analist haalt uit naar arbitrage na penalty PSV: 'Moet VAR vanaf blijven'",
-   "source": "Voetbalprimeur",
-   "link": "https://www.voetbalprimeur.nl/nieuws/2161505/van-polen-begrijpt-niets-van-penalty-bij-nec-psv.html",
-   "published": "2026-11-22T10:02:24Z",
-   "clubs": [
-    "psv"
-   ],
-   "player": null
-  },
-  {
-   "id": "97928489dd32",
-   "title": "'Dit Ajax-gerucht is een vreemd verhaal, tien miljoen euro is veel geld'",
-   "source": "Voetbalprimeur",
-   "link": "https://www.voetbalprimeur.nl/videos/2161486/dit-ajax-gerucht-over-tete-is-een-vreemd-verhaal.html",
-   "published": "2026-11-22T08:32:00Z",
-   "clubs": [
-    "ajax"
-   ],
-   "player": null
   }
  ]
 }
