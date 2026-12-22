@@ -39,6 +39,10 @@
   "checked": "2026-11-29T09:10:37+00:00",
   "player": null
  },
+ "akkoord|nec": {
+  "checked": "2026-12-22T19:27:20+00:00",
+  "player": null
+ },
  "al hilal|ajax": {
   "checked": "2026-12-14T16:58:03+00:00",
   "player": null
@@ -73,6 +77,10 @@
  },
  "ambitieus|heerenveen": {
   "checked": "2026-11-19T21:09:48+00:00",
+  "player": null
+ },
+ "american dream": {
+  "checked": "2026-12-22T19:27:17+00:00",
   "player": null
  },
  "amerikaan|ado,feyenoord": {
@@ -261,6 +269,10 @@
  },
  "boel|feyenoord": {
   "checked": "2026-12-22T11:45:29+00:00",
+  "player": null
+ },
+ "boel|gae": {
+  "checked": "2026-12-22T19:27:12+00:00",
   "player": null
  },
  "bologna|az": {
@@ -604,6 +616,21 @@
  "domstad|utrecht": {
   "checked": "2026-12-18T09:49:52+00:00",
   "player": null
+ },
+ "donny van de beek": {
+  "checked": "2026-12-22T19:27:07+00:00",
+  "player": {
+   "name": "Donny van de Beek",
+   "photo": {
+    "artist": "Ardfern",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Donny_van_de_Beek_2021_(cropped).jpg",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Donny_van_de_Beek_2021_%28cropped%29.jpg/500px-Donny_van_de_Beek_2021_%28cropped%29.jpg",
+    "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Donny_van_de_Beek_2021_%28cropped%29.jpg/500px-Donny_van_de_Beek_2021_%28cropped%29.jpg"
+   },
+   "qid": "Q19059840"
+  }
  },
  "dreun|feyenoord": {
   "checked": "2026-12-15T23:39:43+00:00",
@@ -1292,6 +1319,10 @@
   "checked": "2026-12-01T19:08:26+00:00",
   "player": null
  },
+ "kansas city": {
+  "checked": "2026-12-22T19:27:15+00:00",
+  "player": null
+ },
  "kans|nec,twente": {
   "checked": "2026-11-27T11:12:08+00:00",
   "player": null
@@ -1458,6 +1489,10 @@
  },
  "lig|fortuna": {
   "checked": "2026-12-06T19:17:55+00:00",
+  "player": null
+ },
+ "lille|nec": {
+  "checked": "2026-12-22T19:26:59+00:00",
   "player": null
  },
  "litouwen|excelsior": {
@@ -1719,6 +1754,10 @@
  },
  "mogelijke|feyenoord": {
   "checked": "2026-12-14T18:44:09+00:00",
+  "player": null
+ },
+ "mogelijk|nec": {
+  "checked": "2026-12-22T19:27:01+00:00",
   "player": null
  },
  "mokio|ajax": {
@@ -1997,6 +2036,10 @@
   "checked": "2026-12-21T05:53:07+00:00",
   "player": null
  },
+ "portugees|feyenoord": {
+  "checked": "2026-12-22T19:27:09+00:00",
+  "player": null
+ },
  "praag|az,feyenoord": {
   "checked": "2026-11-23T15:28:00+00:00",
   "player": null
@@ -2184,7 +2227,7 @@
   "player": null
  },
  "schreuder|nec": {
-  "checked": "2026-11-30T13:45:50+00:00",
+  "checked": "2026-12-22T19:27:03+00:00",
   "player": null
  },
  "sergino dest": {
@@ -2704,6 +2747,10 @@
   "checked": "2026-12-15T09:24:10+00:00",
   "player": null
  },
+ "voormalig|nec": {
+  "checked": "2026-12-22T19:26:57+00:00",
+  "player": null
+ },
  "vraagtekens|ajax": {
   "checked": "2026-12-01T00:08:56+00:00",
   "player": null
@@ -2795,6 +2842,21 @@
   "checked": "2026-11-25T22:19:37+00:00",
   "player": null
  },
+ "yves bissouma": {
+  "checked": "2026-12-22T19:27:26+00:00",
+  "player": {
+   "name": "Yves Bissouma",
+   "photo": {
+    "artist": "James Boyes from UK",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bissouma_2018.jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Bissouma_2018.jpg/960px-Bissouma_2018.jpg",
+    "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Bissouma_2018.jpg/500px-Bissouma_2018.jpg"
+   },
+   "qid": "Q22683033"
+  }
+ },
  "zaakwaarnemers|psv": {
   "checked": "2026-12-16T07:23:41+00:00",
   "player": null
@@ -2869,6 +2931,10 @@
  },
  "zuid korea|gae": {
   "checked": "2026-12-18T21:13:39+00:00",
+  "player": null
+ },
+ "zuid korea|nec": {
+  "checked": "2026-12-22T19:27:22+00:00",
   "player": null
  }
 }

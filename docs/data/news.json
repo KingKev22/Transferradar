@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T11:45:19Z",
+ "updated": "2026-12-22T19:26:51Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -107,6 +107,234 @@
   }
  ],
  "items": [
+  {
+   "id": "b9418d3f08d8",
+   "title": "Heerenveen houdt rekening met twee uitgaande transfers, nieuwe rechtsbuiten welkom",
+   "source": "VI",
+   "link": "https://www.vi.nl/nieuws/volg-in-dit-liveblog-alle-transfers-en-geruchten-in-nederland-eredivisie-en-kkd",
+   "published": "2026-12-22T19:05:32Z",
+   "clubs": [
+    "heerenveen"
+   ],
+   "player": null
+  },
+  {
+   "id": "43597cc59b20",
+   "title": "De transferspanning keert terug bij SC Heerenveen",
+   "source": "VI",
+   "link": "https://www.vi.nl/pro/de-transferspanning-keert-terug-bij-sc-heerenveen",
+   "published": "2026-12-22T19:00:00Z",
+   "clubs": [
+    "heerenveen"
+   ],
+   "player": null
+  },
+  {
+   "id": "51d4cc809a8a",
+   "title": "9 mogelijke opvolgers van Dick Schreuder bij NEC",
+   "source": "FCUpdate",
+   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/9-mogelijke-opvolgers-van-dick-schreuder-bij-nec",
+   "published": "2026-12-22T18:36:01Z",
+   "clubs": [
+    "nec"
+   ],
+   "player": {
+    "name": "Dick Schreuder",
+    "photo": null,
+    "qid": "Q2212041"
+   }
+  },
+  {
+   "id": "4a1f5662d096",
+   "title": "'Voormalig NEC-smaakmaker lijkt na halfjaar alweer te mogen vertrekken bij Lille'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2173197/basar-onal-mag-vertrekken-bij-losc-lille.html",
+   "published": "2026-12-22T18:35:50Z",
+   "clubs": [
+    "nec"
+   ],
+   "player": null
+  },
+  {
+   "id": "dc5620bb2083",
+   "title": "NEC-supporters net voor kerst opgeschrikt door mogelijk vertrek succestrainer Dick Schreuder, die al eerder een onorthodoxe keuze maakte",
+   "source": "De Telegraaf",
+   "link": "https://www.telegraaf.nl/sport/voetbal/nec-supporters-net-voor-kerst-opgeschrikt-door-mogelijk-vertrek-succestrainer-dick-schreuder-die-al-eerder-een-onorthodoxe-keuze-maakte/166656247.html",
+   "published": "2026-12-22T18:22:10Z",
+   "clubs": [
+    "nec"
+   ],
+   "player": {
+    "name": "Dick Schreuder",
+    "photo": null,
+    "qid": "Q2212041"
+   }
+  },
+  {
+   "id": "d212eea7538c",
+   "title": "Mogelijk vertrek Schreuder 'bom' voor NEC: 'Het slechtst mogelijke scenario'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/videos/2173167/mogelijk-vertrek-dick-schreuder-bij-nec-naar-major-league-soccer-besproken.html",
+   "published": "2026-12-22T16:30:00Z",
+   "clubs": [
+    "nec"
+   ],
+   "player": null
+  },
+  {
+   "id": "b30ae1230505",
+   "title": "Donny van de Beek eerlijk over terugkeer bij Ajax: 'Hangt af van...'",
+   "source": "FCUpdate",
+   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/donny-van-de-beek-terugkeer-ajax-hangt-af-van-factoren",
+   "published": "2026-12-22T15:45:02Z",
+   "clubs": [
+    "ajax"
+   ],
+   "player": {
+    "name": "Donny van de Beek",
+    "qid": "Q19059840",
+    "photo": {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Donny_van_de_Beek_2021_%28cropped%29.jpg/500px-Donny_van_de_Beek_2021_%28cropped%29.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Donny_van_de_Beek_2021_%28cropped%29.jpg/500px-Donny_van_de_Beek_2021_%28cropped%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Donny_van_de_Beek_2021_(cropped).jpg",
+     "artist": "Ardfern",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+   }
+  },
+  {
+   "id": "15cb57ebbe18",
+   "title": "Feyenoord is al redelijk ver met zoektocht naar nieuwe trainer",
+   "source": "VI",
+   "link": "https://www.vi.nl/video/feyenoord-is-al-redelijk-ver-met-zoektocht-naar-nieuwe-trainer",
+   "published": "2026-12-22T15:45:00Z",
+   "clubs": [
+    "feyenoord"
+   ],
+   "player": null
+  },
+  {
+   "id": "2af28d5334e8",
+   "title": "Transfers Feyenoord: Portugees gerucht over nieuwe trainer",
+   "source": "VI",
+   "link": "https://www.vi.nl/nieuws/volg-in-dit-liveblog-alle-transferperikelen-rondom-feyenoord",
+   "published": "2026-12-22T15:35:02Z",
+   "clubs": [
+    "feyenoord"
+   ],
+   "player": null
+  },
+  {
+   "id": "4bd132f1d9fd",
+   "title": "Officieel: Boel kiest halfjaar na vertrek bij Go Ahead voor avontuur in Azië",
+   "source": "VI",
+   "link": "https://www.vi.nl/nieuws/boel-kiest-halfjaar-na-vertrek-bij-go-ahead-voor-avontuur-in-azie",
+   "published": "2026-12-22T15:09:55Z",
+   "clubs": [
+    "gae"
+   ]
+  },
+  {
+   "id": "d44ed169e07e",
+   "title": "’Sporting Kansas City en NEC naderen akkoord over trainer Dick Schreuder’",
+   "source": "De Telegraaf",
+   "link": "https://www.telegraaf.nl/sport/voetbal/sporting-kansas-city-en-nec-naderen-akkoord-over-trainer-dick-schreuder/166625810.html",
+   "published": "2026-12-22T14:49:42Z",
+   "clubs": [
+    "nec"
+   ],
+   "player": {
+    "name": "Dick Schreuder",
+    "photo": null,
+    "qid": "Q2212041"
+   }
+  },
+  {
+   "id": "b08b4ca2e40b",
+   "title": "'American Dream voor Schreuder: NEC nadert akkoord met Kansas City'",
+   "source": "VI",
+   "link": "https://www.vi.nl/nieuws/american-dream-voor-schreuder-nec-nadert-akkoord-met-kansas-city",
+   "published": "2026-12-22T14:40:00Z",
+   "clubs": [
+    "nec"
+   ],
+   "player": null
+  },
+  {
+   "id": "1c6c5491bac6",
+   "title": "'PSV verhoogt bod op De Bruyne, Napoli heeft duidelijke reactie'",
+   "source": "FCUpdate",
+   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/psv-bod-kevin-de-bruyne-napoli-reactie-transfer-winter",
+   "published": "2026-12-22T14:39:02Z",
+   "clubs": [
+    "psv"
+   ],
+   "player": {
+    "name": "Kevin De Bruyne",
+    "photo": {
+     "artist": "Bryan Berlin",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_(cropped).jpg",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/960px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/500px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg"
+    },
+    "qid": "Q357984"
+   }
+  },
+  {
+   "id": "46ed6e6709b2",
+   "title": "Akkoord nadert: Dick Schreuder wil weg en gaat NEC spoedig verlaten",
+   "source": "FCUpdate",
+   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/akkoord-nadert-dick-schreuder-wil-weg-en-gaat-nec-spoedig-verlaten",
+   "published": "2026-12-22T14:19:00Z",
+   "clubs": [
+    "nec"
+   ],
+   "player": {
+    "name": "Dick Schreuder",
+    "photo": null,
+    "qid": "Q2212041"
+   }
+  },
+  {
+   "id": "80828ee6c070",
+   "title": "TransferTalk | MLS-club wil Dick Schreuder weghalen bij NEC, Melvin Boel aan de slag in Zuid-Korea",
+   "source": "AD",
+   "link": "https://www.ad.nl/voetbal/transfertalk-mls-club-wil-dick-schreuder-weghalen-bij-nec-melvin-boel-aan-de-slag-in-zuid-korea~abfbf81f/",
+   "published": "2026-12-22T12:26:00Z",
+   "clubs": [
+    "nec"
+   ],
+   "player": {
+    "name": "Dick Schreuder",
+    "photo": null,
+    "qid": "Q2212041"
+   }
+  },
+  {
+   "id": "c6e4a7211361",
+   "title": "Ajax wordt gewaarschuwd: Yves Bissouma heeft opvallende clausule in contract",
+   "source": "FCUpdate",
+   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/ajax-yves-bissouma-clausule-contract-verlenging-spaan-kritiek",
+   "published": "2026-12-22T11:57:00Z",
+   "clubs": [
+    "ajax"
+   ],
+   "player": {
+    "name": "Yves Bissouma",
+    "qid": "Q22683033",
+    "photo": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Bissouma_2018.jpg/960px-Bissouma_2018.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Bissouma_2018.jpg/500px-Bissouma_2018.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Bissouma_2018.jpg",
+     "artist": "James Boyes from UK",
+     "license": "CC BY 2.0",
+     "license_url": "https://creativecommons.org/licenses/by/2.0"
+    }
+   }
+  },
   {
    "id": "433970ceb7f9",
    "title": "Kopzorgen bij NEC: 'Dick Schreuder dreigt te vertrekken en voerde al gesprekken'",
@@ -8378,161 +8606,6 @@
      "license": "CC BY-SA 4.0",
      "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
     }
-   }
-  },
-  {
-   "id": "8e7521051954",
-   "title": "Ajax wint, maar onrust keert terug: Míchel baalt van mentaliteit en blessure Jorthy Mokio",
-   "source": "AD",
-   "link": "https://www.ad.nl/voetbal/ajax-wint-maar-onrust-keert-terug-michel-baalt-van-mentaliteit-en-blessure-jorthy-mokio~a0a16851/",
-   "published": "2026-11-22T19:00:00Z",
-   "clubs": [
-    "ajax"
-   ],
-   "player": {
-    "name": "Jorthy Mokio",
-    "qid": "Q125130980",
-    "photo": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Jorthy_Mokio.JPG/960px-Jorthy_Mokio.JPG",
-     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Jorthy_Mokio.JPG/500px-Jorthy_Mokio.JPG",
-     "page": "https://commons.wikimedia.org/wiki/File:Jorthy_Mokio.JPG",
-     "artist": "Hans Reefman",
-     "license": "CC BY-SA 4.0",
-     "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
-    }
-   }
-  },
-  {
-   "id": "fb7b8dde5a5c",
-   "title": "Vertrekkende Buijs raast door met Fortuna: 'Jongens vechten voor elke grasspriet'",
-   "source": "VI",
-   "link": "https://www.vi.nl/nieuws/vertrekkende-buijs-raast-door-met-fortuna-jongens-vechten-voor-elke-grasspriet",
-   "published": "2026-11-22T18:32:32Z",
-   "clubs": [
-    "fortuna"
-   ],
-   "player": null
-  },
-  {
-   "id": "9a21f1902f23",
-   "title": "Fortuna Sittard verlengt fraaie reeks met zege bij Go Ahead Eagles",
-   "source": "NU.nl",
-   "link": "https://www.nu.nl/voetbal/6417439/fortuna-sittard-verlengt-fraaie-reeks-met-zege-bij-go-ahead-eagles.html",
-   "published": "2026-11-22T17:37:17Z",
-   "clubs": [
-    "fortuna",
-    "gae"
-   ],
-   "player": null
-  },
-  {
-   "id": "723be9a3abc7",
-   "title": "Bruggink trekt fel van leer na blessure Mokio bij Ajax: 'Dit is écht heel lelijk'",
-   "source": "Voetbalprimeur",
-   "link": "https://www.voetbalprimeur.nl/nieuws/2161636/bruggink-trekt-fel-van-leer-na-blessure-mokio-bij-ajax-echt-lelijk.html",
-   "published": "2026-11-22T15:43:16Z",
-   "clubs": [
-    "ajax"
-   ],
-   "player": {
-    "name": "Jorthy Mokio",
-    "qid": "Q125130980",
-    "photo": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Jorthy_Mokio.JPG/960px-Jorthy_Mokio.JPG",
-     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Jorthy_Mokio.JPG/500px-Jorthy_Mokio.JPG",
-     "page": "https://commons.wikimedia.org/wiki/File:Jorthy_Mokio.JPG",
-     "artist": "Hans Reefman",
-     "license": "CC BY-SA 4.0",
-     "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
-    }
-   }
-  },
-  {
-   "id": "19ab0087979a",
-   "title": "Ruud Nijstad (18) rukt met FC Twente op naar plek drie en laat zich niet gek maken door interesse Barcelona: ’Die krant is een mooi souvenirtje’",
-   "source": "De Telegraaf",
-   "link": "https://www.telegraaf.nl/sport/voetbal/ruud-nijstad-18-rukt-met-fc-twente-op-naar-plek-drie-en-laat-zich-niet-gek-maken-door-interesse-barcelona-die-krant-is-een-mooi-souvenirtje/164929602.html",
-   "published": "2026-11-22T15:31:00Z",
-   "clubs": [
-    "twente"
-   ],
-   "player": {
-    "name": "Ruud Nijstad",
-    "qid": "Q136294994",
-    "photo": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Ruud_Nijstad_2025.jpg/960px-Ruud_Nijstad_2025.jpg",
-     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Ruud_Nijstad_2025.jpg/500px-Ruud_Nijstad_2025.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Ruud_Nijstad_2025.jpg",
-     "artist": "BasFCT",
-     "license": "CC0",
-     "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
-    }
-   }
-  },
-  {
-   "id": "4a4c4e4cfafa",
-   "title": "FC Twente-verdediger Ruud Nijstad (18) laat zich niet gek maken door interesse FC Barcelona: ’Die krant is een mooi souvenirtje’",
-   "source": "De Telegraaf",
-   "link": "https://www.telegraaf.nl/sport/voetbal/fc-twente-verdediger-ruud-nijstad-18-laat-zich-niet-gek-maken-door-interesse-fc-barcelona-die-krant-is-een-mooi-souvenirtje/164929602.html",
-   "published": "2026-11-22T15:31:00Z",
-   "clubs": [
-    "twente"
-   ],
-   "player": {
-    "name": "Ruud Nijstad",
-    "qid": "Q136294994",
-    "photo": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Ruud_Nijstad_2025.jpg/960px-Ruud_Nijstad_2025.jpg",
-     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Ruud_Nijstad_2025.jpg/500px-Ruud_Nijstad_2025.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Ruud_Nijstad_2025.jpg",
-     "artist": "BasFCT",
-     "license": "CC0",
-     "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
-    }
-   }
-  },
-  {
-   "id": "29231f167892",
-   "title": "Transfers Ajax: Pascal Jansen houdt deur open voor functie in Amsterdam",
-   "source": "VI",
-   "link": "https://www.vi.nl/nieuws/volg-in-dit-liveblog-alle-transferperikelen-rondom-ajax-2026-27",
-   "published": "2026-11-22T13:00:45Z",
-   "clubs": [
-    "ajax"
-   ],
-   "player": {
-    "name": "Pascal Jansen",
-    "qid": "Q20978395",
-    "photo": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Pascal_Jansen_NYCFC_v_Charlotte_20_Sep_2025-042_%28cropped%29.jpg/960px-Pascal_Jansen_NYCFC_v_Charlotte_20_Sep_2025-042_%28cropped%29.jpg",
-     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Pascal_Jansen_NYCFC_v_Charlotte_20_Sep_2025-042_%28cropped%29.jpg/500px-Pascal_Jansen_NYCFC_v_Charlotte_20_Sep_2025-042_%28cropped%29.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Pascal_Jansen_NYCFC_v_Charlotte_20_Sep_2025-042_(cropped).jpg",
-     "artist": "Bryan Berlin",
-     "license": "CC BY-SA 4.0",
-     "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
-    }
-   }
-  },
-  {
-   "id": "73d2971fd834",
-   "title": "De Bruyne 'perfecte' aanwinst voor PSV: 'Ik durf daar mijn geld wel op te zetten'",
-   "source": "Voetbalprimeur",
-   "link": "https://www.voetbalprimeur.nl/nieuws/2161552/de-bruyne-nieuws-maakt-veel-los-bij-westerveld-en-van-der-gun.html",
-   "published": "2026-11-22T11:50:48Z",
-   "clubs": [
-    "psv"
-   ],
-   "player": {
-    "name": "Kevin De Bruyne",
-    "photo": {
-     "artist": "Bryan Berlin",
-     "license": "CC BY-SA 4.0",
-     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-     "page": "https://commons.wikimedia.org/wiki/File:Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_(cropped).jpg",
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/960px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg",
-     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/500px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg"
-    },
-    "qid": "Q357984"
    }
   }
  ]
