@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T23:05:49Z",
+ "updated": "2026-12-22T03:57:50Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -115,7 +115,19 @@
    "published": "2026-12-21T22:38:49Z",
    "clubs": [
     "ajax"
-   ]
+   ],
+   "player": {
+    "name": "Yves Bissouma",
+    "qid": "Q22683033",
+    "photo": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Bissouma_2018.jpg/960px-Bissouma_2018.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Bissouma_2018.jpg/500px-Bissouma_2018.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Bissouma_2018.jpg",
+     "artist": "James Boyes from UK",
+     "license": "CC BY 2.0",
+     "license_url": "https://creativecommons.org/licenses/by/2.0"
+    }
+   }
   },
   {
    "id": "0f1f04f10f48",
@@ -125,7 +137,8 @@
    "published": "2026-12-21T21:54:59Z",
    "clubs": [
     "feyenoord"
-   ]
+   ],
+   "player": null
   },
   {
    "id": "517e4cffb995",
@@ -135,7 +148,12 @@
    "published": "2026-12-21T21:14:15Z",
    "clubs": [
     "ajax"
-   ]
+   ],
+   "player": {
+    "name": "Michel Sanchez",
+    "photo": null,
+    "qid": "Q109667572"
+   }
   },
   {
    "id": "846799373477",
@@ -145,7 +163,19 @@
    "published": "2026-12-21T20:32:06Z",
    "clubs": [
     "psv"
-   ]
+   ],
+   "player": {
+    "name": "Sergiño Dest",
+    "qid": "Q57456989",
+    "photo": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Sergino_Dest_Australia_v_USA_19_June_2026-50.jpg/960px-Sergino_Dest_Australia_v_USA_19_June_2026-50.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Sergino_Dest_Australia_v_USA_19_June_2026-50.jpg/500px-Sergino_Dest_Australia_v_USA_19_June_2026-50.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Sergino_Dest_Australia_v_USA_19_June_2026-50.jpg",
+     "artist": "Bryan Berlin",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+   }
   },
   {
    "id": "19b66eec6293",
@@ -155,7 +185,19 @@
    "published": "2026-12-21T20:23:00Z",
    "clubs": [
     "psv"
-   ]
+   ],
+   "player": {
+    "name": "Sergiño Dest",
+    "qid": "Q57456989",
+    "photo": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Sergino_Dest_Australia_v_USA_19_June_2026-50.jpg/960px-Sergino_Dest_Australia_v_USA_19_June_2026-50.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Sergino_Dest_Australia_v_USA_19_June_2026-50.jpg/500px-Sergino_Dest_Australia_v_USA_19_June_2026-50.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Sergino_Dest_Australia_v_USA_19_June_2026-50.jpg",
+     "artist": "Bryan Berlin",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+   }
   },
   {
    "id": "7e8c062f1012",
@@ -165,7 +207,8 @@
    "published": "2026-12-21T20:02:00Z",
    "clubs": [
     "excelsior"
-   ]
+   ],
+   "player": null
   },
   {
    "id": "3b3eb3072a03",
@@ -175,7 +218,8 @@
    "published": "2026-12-21T19:29:30Z",
    "clubs": [
     "feyenoord"
-   ]
+   ],
+   "player": null
   },
   {
    "id": "7da09e6cf8ac",
@@ -185,7 +229,8 @@
    "published": "2026-12-21T19:01:56Z",
    "clubs": [
     "ajax"
-   ]
+   ],
+   "player": null
   },
   {
    "id": "50b75e4ff07c",
@@ -380,7 +425,19 @@
    "published": "2026-12-21T07:21:02Z",
    "clubs": [
     "feyenoord"
-   ]
+   ],
+   "player": {
+    "name": "Giovanni van Bronckhorst",
+    "photo": {
+     "artist": "Beşiktaş JK",
+     "license": "CC BY 2.0",
+     "license_url": "https://creativecommons.org/licenses/by/2.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Giovanni_van_Brocnkhorst_20240803.jpg",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Giovanni_van_Brocnkhorst_20240803.jpg/960px-Giovanni_van_Brocnkhorst_20240803.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Giovanni_van_Brocnkhorst_20240803.jpg/500px-Giovanni_van_Brocnkhorst_20240803.jpg"
+    },
+    "qid": "Q173360"
+   }
   },
   {
    "id": "d865767d8899",

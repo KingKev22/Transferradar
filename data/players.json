@@ -232,6 +232,21 @@
   "checked": "2026-12-04T12:24:28+00:00",
   "player": null
  },
+ "bissouma|ajax": {
+  "checked": "2026-12-22T03:57:58+00:00",
+  "player": {
+   "name": "Yves Bissouma",
+   "photo": {
+    "artist": "James Boyes from UK",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bissouma_2018.jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Bissouma_2018.jpg/960px-Bissouma_2018.jpg",
+    "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Bissouma_2018.jpg/500px-Bissouma_2018.jpg"
+   },
+   "qid": "Q22683033"
+  }
+ },
  "blijkt|ajax": {
   "checked": "2026-12-11T14:02:25+00:00",
   "player": null
@@ -517,6 +532,10 @@
  },
  "derksen|ajax": {
   "checked": "2026-12-11T23:27:11+00:00",
+  "player": null
+ },
+ "dest|psv": {
+  "checked": "2026-12-22T03:58:11+00:00",
   "player": null
  },
  "details|willem2": {
@@ -1045,6 +1064,10 @@
   "checked": "2026-11-23T19:23:37+00:00",
   "player": null
  },
+ "hij|feyenoord": {
+  "checked": "2026-12-22T03:58:02+00:00",
+  "player": null
+ },
  "hij|psv": {
   "checked": "2026-12-08T15:25:05+00:00",
   "player": null
@@ -1121,12 +1144,20 @@
   "checked": "2026-12-14T16:57:47+00:00",
   "player": null
  },
+ "is michel": {
+  "checked": "2026-12-22T03:57:54+00:00",
+  "player": null
+ },
  "israel|twente": {
   "checked": "2026-11-18T16:23:06+00:00",
   "player": null
  },
  "italiaanse|ajax": {
   "checked": "2026-12-03T18:18:23+00:00",
+  "player": null
+ },
+ "italiaanse|psv": {
+  "checked": "2026-12-22T03:58:08+00:00",
   "player": null
  },
  "ivan perisic": {
@@ -1694,6 +1725,10 @@
   "checked": "2026-12-15T11:55:50+00:00",
   "player": null
  },
+ "naujoks|excelsior": {
+  "checked": "2026-12-22T03:58:13+00:00",
+  "player": null
+ },
  "nederlandse|twente": {
   "checked": "2026-12-18T21:13:30+00:00",
   "player": null
@@ -1789,6 +1824,10 @@
   "checked": "2026-12-11T14:02:19+00:00",
   "player": null
  },
+ "opvallende|feyenoord": {
+  "checked": "2026-12-22T03:57:59+00:00",
+  "player": null
+ },
  "opvallend|ajax": {
   "checked": "2026-12-14T20:41:58+00:00",
   "player": null
@@ -1835,6 +1874,10 @@
    },
    "qid": "Q20978395"
   }
+ },
+ "paulina|excelsior": {
+  "checked": "2026-12-22T03:58:15+00:00",
+  "player": null
  },
  "pepi|ajax,psv": {
   "checked": "2026-12-13T16:26:24+00:00",
@@ -2115,6 +2158,21 @@
  "schreuder|nec": {
   "checked": "2026-11-30T13:45:50+00:00",
   "player": null
+ },
+ "sergino dest": {
+  "checked": "2026-12-22T03:58:05+00:00",
+  "player": {
+   "name": "Sergiño Dest",
+   "photo": {
+    "artist": "Bryan Berlin",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sergino_Dest_Australia_v_USA_19_June_2026-50.jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Sergino_Dest_Australia_v_USA_19_June_2026-50.jpg/960px-Sergino_Dest_Australia_v_USA_19_June_2026-50.jpg",
+    "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Sergino_Dest_Australia_v_USA_19_June_2026-50.jpg/500px-Sergino_Dest_Australia_v_USA_19_June_2026-50.jpg"
+   },
+   "qid": "Q57456989"
+  }
  },
  "seuntjens|ajax": {
   "checked": "2026-12-20T01:59:26+00:00",
