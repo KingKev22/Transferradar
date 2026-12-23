@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T15:51:32Z",
+ "updated": "2026-12-23T21:23:23Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -107,6 +107,76 @@
   }
  ],
  "items": [
+  {
+   "id": "96a5fbaaa092",
+   "title": "'Heb met Feyenoord-target Veldman gebeld en hij heeft toch last van die uitspraak'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2173594/heerenveen-trainer-veldman-heeft-last-van-uitspraak-over-feyenoord.html",
+   "published": "2026-12-23T21:16:35Z",
+   "clubs": [
+    "feyenoord"
+   ]
+  },
+  {
+   "id": "cd15d09ad7a6",
+   "title": "'NEC heeft voornaamste kandidaat als opvolger Dick Schreuder in beeld'",
+   "source": "FCUpdate",
+   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/nec-opvolger-dick-schreuder-anthony-correia-voornaamste-kandidaat",
+   "published": "2026-12-23T21:16:17Z",
+   "clubs": [
+    "nec"
+   ]
+  },
+  {
+   "id": "98b125071f97",
+   "title": "Van der Gijp hekelt Feyenoord-transfer: 'Bizar, hij is al drie jaar geblesseerd'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2173589/van-der-gijp-hekelt-st-juste-transfer-naar-feyenoord.html",
+   "published": "2026-12-23T21:04:06Z",
+   "clubs": [
+    "feyenoord"
+   ]
+  },
+  {
+   "id": "57649d70a2d4",
+   "title": "'PSV ontvangt groot nieuws uit Italië omtrent megatransfer Kevin De Bruyne'",
+   "source": "FCUpdate",
+   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/psv-kevin-de-bruyne-transfer-napoli-italiaanse-gazzetta-deal-1-januari",
+   "published": "2026-12-23T20:06:13Z",
+   "clubs": [
+    "psv"
+   ]
+  },
+  {
+   "id": "3bab105652fa",
+   "title": "De mogelijke opvolgers van Dick Schreuder bij NEC",
+   "source": "VI",
+   "link": "https://www.vi.nl/pro/de-mogelijke-opvolgers-van-dick-schreuder-bij-nec",
+   "published": "2026-12-23T20:00:00Z",
+   "clubs": [
+    "nec"
+   ]
+  },
+  {
+   "id": "5d91d42791dd",
+   "title": "Van Hanegem heeft transferadvies voor Feyenoord: 'Moeten dat soort jongens halen'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/videos/2173516/van-hanegem-vindt-dat-feyenoord-minimaal-twee-ervaren-krachten-erbij-moet-halen.html",
+   "published": "2026-12-23T19:25:35Z",
+   "clubs": [
+    "feyenoord"
+   ]
+  },
+  {
+   "id": "b5badd77d999",
+   "title": "Opvallend geluid uit Italië: 'PSV-transfer De Bruyne mogelijk kwestie van uren'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2173564/la-gazzetta-psv-transfer-de-bruyne-mogelijk-kwestie-van-uren.html",
+   "published": "2026-12-23T18:58:01Z",
+   "clubs": [
+    "psv"
+   ]
+  },
   {
    "id": "78f853bf68b6",
    "title": "AD zet streep door volgende Feyenoord-kandidaat: 'Hij is niet in beeld'",
@@ -8656,128 +8726,6 @@
     "ajax"
    ],
    "player": null
-  },
-  {
-   "id": "997f4615eb6b",
-   "title": "PSV-target Kevin De Bruyne haalt uit naar Italiaanse pers bij terugkeer naar City: ’Jullie mogen geen commentaar geven op mijn privéleven’",
-   "source": "De Telegraaf",
-   "link": "https://www.telegraaf.nl/sport/voetbal/psv-target-kevin-de-bruyne-haalt-uit-naar-italiaanse-pers-bij-terugkeer-naar-city-jullie-mogen-geen-commentaar-geven-op-mijn-priveleven/165002508.html",
-   "published": "2026-11-23T21:13:56Z",
-   "clubs": [
-    "psv"
-   ],
-   "player": {
-    "name": "Kevin De Bruyne",
-    "photo": {
-     "artist": "Bryan Berlin",
-     "license": "CC BY-SA 4.0",
-     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-     "page": "https://commons.wikimedia.org/wiki/File:Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_(cropped).jpg",
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/960px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg",
-     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/500px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg"
-    },
-    "qid": "Q357984"
-   }
-  },
-  {
-   "id": "8d2b1dfa9a69",
-   "title": "'Ajax nadert akkoord met nieuwe hoofdsponsor en krijgt 12 miljoen per seizoen'",
-   "source": "Voetbalprimeur",
-   "link": "https://www.voetbalprimeur.nl/nieuws/2162205/ajax-dicht-bij-vijfjarige-sponsordeal-met-abn-amro-van-60-miljoen.html",
-   "published": "2026-11-23T20:52:00Z",
-   "clubs": [
-    "ajax"
-   ],
-   "player": null
-  },
-  {
-   "id": "538e4ffb53f8",
-   "title": "Emre Mor per direct weg bij N.E.C. wegens gezondheidsredenen",
-   "source": "ESPN",
-   "link": "https://www.espn.nl/voetbal/artikel/_/id/17552294/eredivisie-nec-emre-mor-stopt-gezondheidsredenen",
-   "published": "2026-11-23T18:45:38Z",
-   "clubs": [
-    "nec"
-   ],
-   "player": {
-    "name": "Emre Mor",
-    "qid": "Q22007007",
-    "photo": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Emre_mor_%28cropped%29.jpg/960px-Emre_mor_%28cropped%29.jpg",
-     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Emre_mor_%28cropped%29.jpg/500px-Emre_mor_%28cropped%29.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Emre_mor_(cropped).jpg",
-     "artist": "Harpagornis",
-     "license": "CC BY-SA 4.0",
-     "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
-    }
-   }
-  },
-  {
-   "id": "1389ab8370c0",
-   "title": "Hadj Moussa keert terug bij Feyenoord, andere grote naam nog niet: 'Wellicht Ajax'",
-   "source": "Voetbalprimeur",
-   "link": "https://www.voetbalprimeur.nl/videos/2162099/van-bronckhorst-geeft-daags-voor-feyenoord-fc-porto-een-medische-update.html",
-   "published": "2026-11-23T16:30:00Z",
-   "clubs": [
-    "ajax",
-    "feyenoord"
-   ],
-   "player": null
-  },
-  {
-   "id": "2caee4ad2a7d",
-   "title": "Kan Feyenoord investeren in de winterse transferwindow? 'Dat gaan we bekijken'",
-   "source": "Voetbalprimeur",
-   "link": "https://www.voetbalprimeur.nl/videos/2162078/van-bronckhorst-weet-niet-of-feyenoord-deze-winter-de-transfermarkt-op-gaat.html",
-   "published": "2026-11-23T16:14:43Z",
-   "clubs": [
-    "feyenoord"
-   ],
-   "player": null
-  },
-  {
-   "id": "ff1d2c35c212",
-   "title": "’Ruben van Bommel op weg naar recordtransfer voor PSV’",
-   "source": "De Telegraaf",
-   "link": "https://www.telegraaf.nl/podcast/ruben-van-bommel-op-weg-naar-recordtransfer-voor-psv/164986703.html",
-   "published": "2026-11-23T15:58:00Z",
-   "clubs": [
-    "psv"
-   ],
-   "player": {
-    "name": "Ruben van Bommel",
-    "qid": "Q113472436",
-    "photo": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Ruben_van_Bommel_-_Go_Ahead_Eagles_-_AZ_-_53716563287_%282024%29.jpg/960px-Ruben_van_Bommel_-_Go_Ahead_Eagles_-_AZ_-_53716563287_%282024%29.jpg",
-     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Ruben_van_Bommel_-_Go_Ahead_Eagles_-_AZ_-_53716563287_%282024%29.jpg/500px-Ruben_van_Bommel_-_Go_Ahead_Eagles_-_AZ_-_53716563287_%282024%29.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Ruben_van_Bommel_-_Go_Ahead_Eagles_-_AZ_-_53716563287_(2024).jpg",
-     "artist": "Carlo Bruil Fotografie",
-     "license": "CC BY 2.0",
-     "license_url": "https://creativecommons.org/licenses/by/2.0"
-    }
-   }
-  },
-  {
-   "id": "353ac67fce80",
-   "title": "Correia neemt na ontslag afscheid bij FC Utrecht: \"Tijd om alles te laten bezinken\"",
-   "source": "ESPN",
-   "link": "https://www.espn.nl/voetbal/artikel/_/id/17551905/correia-afscheid-fc-utrecht-ontslag-eredivisie",
-   "published": "2026-11-23T15:56:18Z",
-   "clubs": [
-    "utrecht"
-   ],
-   "player": {
-    "name": "Anthony Correia",
-    "photo": {
-     "artist": "Michael Tjon En Fa",
-     "license": "CC BY-SA 4.0",
-     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-     "page": "https://commons.wikimedia.org/wiki/File:Anthony_Correia.jpg",
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Anthony_Correia.jpg/960px-Anthony_Correia.jpg",
-     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Anthony_Correia.jpg/500px-Anthony_Correia.jpg"
-    },
-    "qid": "Q2106776"
-   }
   }
  ]
 }
