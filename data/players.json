@@ -1116,7 +1116,7 @@
   "player": null
  },
  "hij|psv": {
-  "checked": "2026-12-08T15:25:05+00:00",
+  "checked": "2026-12-23T00:33:53+00:00",
   "player": null
  },
  "hij|twente": {
@@ -1475,6 +1475,10 @@
   "checked": "2026-11-26T22:16:27+00:00",
   "player": null
  },
+ "lang|ajax": {
+  "checked": "2026-12-23T00:34:02+00:00",
+  "player": null
+ },
  "leeuwarden|cambuur": {
   "checked": "2026-12-17T21:54:15+00:00",
   "player": null
@@ -1812,6 +1816,21 @@
   "checked": "2026-12-03T18:18:25+00:00",
   "player": null
  },
+ "neymar|nec": {
+  "checked": "2026-12-23T00:33:59+00:00",
+  "player": {
+   "name": "Neymar",
+   "photo": {
+    "artist": "Bryan Berlin",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Neymar_Junior_Brazil_V_Morocco_13_June_2026-40.jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Neymar_Junior_Brazil_V_Morocco_13_June_2026-40.jpg/960px-Neymar_Junior_Brazil_V_Morocco_13_June_2026-40.jpg",
+    "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Neymar_Junior_Brazil_V_Morocco_13_June_2026-40.jpg/500px-Neymar_Junior_Brazil_V_Morocco_13_June_2026-40.jpg"
+   },
+   "qid": "Q142794"
+  }
+ },
  "niet|ado,ajax": {
   "checked": "2026-11-21T15:06:12+00:00",
   "player": null
@@ -2070,6 +2089,10 @@
  },
  "psv telstar|ajax,psv": {
   "checked": "2026-12-13T16:26:27+00:00",
+  "player": null
+ },
+ "radio|psv": {
+  "checked": "2026-12-23T00:33:47+00:00",
   "player": null
  },
  "rayane bounida": {
@@ -2500,6 +2523,10 @@
   "checked": "2026-12-04T22:12:18+00:00",
   "player": null
  },
+ "transferblog|nec": {
+  "checked": "2026-12-23T00:33:55+00:00",
+  "player": null
+ },
  "transferklapper|twente": {
   "checked": "2026-11-19T01:36:46+00:00",
   "player": null
@@ -2687,6 +2714,10 @@
   "checked": "2026-11-18T03:10:24+00:00",
   "player": null
  },
+ "vertrek schreuder": {
+  "checked": "2026-12-23T00:33:54+00:00",
+  "player": null
+ },
  "vertrek van bronckhorst": {
   "checked": "2026-12-16T03:59:35+00:00",
   "player": null
@@ -2786,6 +2817,10 @@
    "photo": null,
    "qid": "Q124086"
   }
+ },
+ "wijnand|psv": {
+  "checked": "2026-12-23T00:33:50+00:00",
+  "player": null
  },
  "wijndal|ajax": {
   "checked": "2026-12-04T19:35:07+00:00",

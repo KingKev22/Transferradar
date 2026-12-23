@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T19:26:51Z",
+ "updated": "2026-12-23T00:33:41Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -107,6 +107,92 @@
   }
  ],
  "items": [
+  {
+   "id": "9c949378b711",
+   "title": "Feyenoord ziet weinig heil in akkoord topclubs: 'Ik vraag me af of dit logisch is'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2170576/ajax-psv-feyenoord-az-en-fc-utrecht-maken-afspraken-over-jeugdspelers.html",
+   "published": "2026-12-22T23:02:00Z",
+   "clubs": [
+    "feyenoord"
+   ],
+   "player": null
+  },
+  {
+   "id": "26a0a0aec3ba",
+   "title": "Radio-dj Wijnand voorspelt grote PSV-transfer: 'Hij vertrekt voor heel veel geld'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/videos/2173259/radio-dj-wijnand-voorspelt-grote-psv-transfer.html",
+   "published": "2026-12-22T22:51:07Z",
+   "clubs": [
+    "psv"
+   ],
+   "player": null
+  },
+  {
+   "id": "486f25c012af",
+   "title": "Transferblog: 'Vertrek Schreuder bij N.E.C. dreigt' • Neymar verlengt",
+   "source": "ESPN",
+   "link": "https://www.espn.nl/voetbal/artikel/_/id/17667429/transferblog-winter-2026-2027-transfers-laatste-nieuws",
+   "published": "2026-12-22T21:59:38Z",
+   "clubs": [
+    "nec"
+   ],
+   "player": {
+    "name": "Neymar",
+    "qid": "Q142794",
+    "photo": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Neymar_Junior_Brazil_V_Morocco_13_June_2026-40.jpg/960px-Neymar_Junior_Brazil_V_Morocco_13_June_2026-40.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Neymar_Junior_Brazil_V_Morocco_13_June_2026-40.jpg/500px-Neymar_Junior_Brazil_V_Morocco_13_June_2026-40.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Neymar_Junior_Brazil_V_Morocco_13_June_2026-40.jpg",
+     "artist": "Bryan Berlin",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+   }
+  },
+  {
+   "id": "8d7714aed070",
+   "title": "'Ajax momenteel belangrijkste club met interesse in Lang, concurrentie uit Italië'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2173239/ajax-toont-meeste-interesse-in-lang-ook-as-roma-heeft-nederlander-in-vizier.html",
+   "published": "2026-12-22T21:53:10Z",
+   "clubs": [
+    "ajax"
+   ],
+   "player": {
+    "name": "Noa Lang",
+    "photo": {
+     "artist": "Steindy (talk) 23:03, 30 March 2017 (UTC)",
+     "license": "CC BY 3.0",
+     "license_url": "https://creativecommons.org/licenses/by/3.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Austria_U-18_vs._Netherlands_U-18_2017-03-23_(094).jpg",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Austria_U-18_vs._Netherlands_U-18_2017-03-23_%28094%29.jpg/960px-Austria_U-18_vs._Netherlands_U-18_2017-03-23_%28094%29.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Austria_U-18_vs._Netherlands_U-18_2017-03-23_%28094%29.jpg/500px-Austria_U-18_vs._Netherlands_U-18_2017-03-23_%28094%29.jpg"
+    },
+    "qid": "Q29441778"
+   }
+  },
+  {
+   "id": "964c0dacea8a",
+   "title": "Ronald de Boer raadt Ajax dure transfer af: ‘Hij is een hoofdpijndossier’",
+   "source": "FCUpdate",
+   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/ronald-de-boer-raadt-ajax-transfer-af",
+   "published": "2026-12-22T20:57:11Z",
+   "clubs": [
+    "ajax"
+   ]
+  },
+  {
+   "id": "6870b6c252aa",
+   "title": "Spijt van transfer? ‘Ik was gelukkiger bij Feyenoord dan dat ik nu ben’",
+   "source": "FCUpdate",
+   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/spijt-transfer-mist-feyenoord",
+   "published": "2026-12-22T19:46:30Z",
+   "clubs": [
+    "feyenoord"
+   ]
+  },
   {
    "id": "b9418d3f08d8",
    "title": "Heerenveen houdt rekening met twee uitgaande transfers, nieuwe rechtsbuiten welkom",
@@ -509,6 +595,16 @@
    }
   },
   {
+   "id": "e863f35e4acc",
+   "title": "Krabbendam: \"Feyenoord redelijk ver met nieuwe trainer\"",
+   "source": "ESPN",
+   "link": "https://www.espn.nl/voetbal/artikel/_/id/17666220/krabbendam-feyenoord-redelijk-ver-met-nieuwe-trainer",
+   "published": "2026-12-21T22:29:18Z",
+   "clubs": [
+    "feyenoord"
+   ]
+  },
+  {
    "id": "0f1f04f10f48",
    "title": "Opvallende geluiden over wintertransfer bij Feyenoord: 'Hij wil terugkeren'",
    "source": "FCUpdate",
@@ -533,6 +629,16 @@
     "photo": null,
     "qid": "Q109667572"
    }
+  },
+  {
+   "id": "764aa235014b",
+   "title": "Peter heeft anderhalve maand na vertrek bij ADO nieuwe klus",
+   "source": "ESPN",
+   "link": "https://www.espn.nl/voetbal/artikel/_/id/17666244/peter-heeft-anderhalve-maand-na-vertrek-bij-ado-nieuwe-klus",
+   "published": "2026-12-21T20:35:37Z",
+   "clubs": [
+    "ado"
+   ]
   },
   {
    "id": "846799373477",
@@ -8574,39 +8680,6 @@
     "excelsior"
    ],
    "player": null
-  },
-  {
-   "id": "94628bd10f6d",
-   "title": "FC Utrecht mogelijk niet op zoek naar nieuwe trainer: 'Is niet zomaar een budget'",
-   "source": "Voetbalprimeur",
-   "link": "https://www.voetbalprimeur.nl/nieuws/2161766/rene-van-den-berg-ziet-mark-otten-als-opvolger-bij-fc-utrecht.html",
-   "published": "2026-11-22T22:57:00Z",
-   "clubs": [
-    "utrecht"
-   ],
-   "player": null
-  },
-  {
-   "id": "3ea80d8b2c30",
-   "title": "FC Utrecht neemt afscheid van Anthony Correia na tegenvallende resultaten",
-   "source": "De Telegraaf",
-   "link": "https://www.telegraaf.nl/sport/voetbal/fc-utrecht-neemt-afscheid-van-anthony-correia-na-tegenvallende-resultaten/164943565.html",
-   "published": "2026-11-22T20:32:34Z",
-   "clubs": [
-    "utrecht"
-   ],
-   "player": {
-    "name": "Anthony Correia",
-    "qid": "Q2106776",
-    "photo": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Anthony_Correia.jpg/960px-Anthony_Correia.jpg",
-     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Anthony_Correia.jpg/500px-Anthony_Correia.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Anthony_Correia.jpg",
-     "artist": "Michael Tjon En Fa",
-     "license": "CC BY-SA 4.0",
-     "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
-    }
-   }
   }
  ]
 }
