@@ -184,6 +184,10 @@
    "qid": "Q62085431"
   }
  },
+ "azie|gae": {
+  "checked": "2026-12-23T07:21:53+00:00",
+  "player": null
+ },
  "bakker|ajax": {
   "checked": "2026-12-01T00:08:49+00:00",
   "player": null
@@ -1444,6 +1448,10 @@
   "checked": "2026-11-29T13:25:31+00:00",
   "player": null
  },
+ "krabbendam|feyenoord": {
+  "checked": "2026-12-23T07:21:55+00:00",
+  "player": null
+ },
  "krankzinnig|ajax": {
   "checked": "2026-12-11T08:15:30+00:00",
   "player": null
@@ -2168,6 +2176,21 @@
   "checked": "2026-11-24T11:12:49+00:00",
   "player": null
  },
+ "ronald de boer": {
+  "checked": "2026-12-23T07:21:48+00:00",
+  "player": {
+   "name": "Ronald de Boer",
+   "photo": {
+    "artist": "Паршин Дмитрий",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ronald_de_Boer.jpg",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Ronald_de_Boer.jpg",
+    "src_small": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Ronald_de_Boer.jpg"
+   },
+   "qid": "Q270075"
+  }
+ },
  "ronaldinho|telstar": {
   "checked": "2026-11-19T21:09:40+00:00",
   "player": {
@@ -2314,6 +2337,10 @@
  },
  "speelstijl|feyenoord": {
   "checked": "2026-11-19T21:09:45+00:00",
+  "player": null
+ },
+ "spijt|feyenoord": {
+  "checked": "2026-12-23T07:21:50+00:00",
   "player": null
  },
  "staat|feyenoord": {

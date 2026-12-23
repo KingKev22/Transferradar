@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T00:33:41Z",
+ "updated": "2026-12-23T07:21:41Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -108,6 +108,39 @@
  ],
  "items": [
   {
+   "id": "64f7b8e55ec8",
+   "title": "Feyenoord zet stap: Dévy Rigaux spreekt woensdag met potentiële nieuwe trainer",
+   "source": "FCUpdate",
+   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/feyenoord-directie-spreekt-woensdag-met-potentiele-nieuwe-trainer",
+   "published": "2026-12-23T07:20:00Z",
+   "clubs": [
+    "feyenoord"
+   ],
+   "player": null
+  },
+  {
+   "id": "702e01527f59",
+   "title": "'Feyenoord-miskoop kan terugkeren naar vaderland, twee clubs tonen interesse'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2173278/stephano-carrillo-kan-feyenoord-verlaten-voor-mexicaans-avontuur.html",
+   "published": "2026-12-23T07:03:00Z",
+   "clubs": [
+    "feyenoord"
+   ],
+   "player": null
+  },
+  {
+   "id": "4df6bb2d7e2b",
+   "title": "Ajax zoekt uitweg voor Carrizo bij terugkeer: verhuren, verkopen of houden?",
+   "source": "FCUpdate",
+   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/ajax-carrizo-uitweg-verhuur-verkoop-kopenhagen-terugkeer",
+   "published": "2026-12-23T05:25:05Z",
+   "clubs": [
+    "ajax"
+   ],
+   "player": null
+  },
+  {
    "id": "9c949378b711",
    "title": "Feyenoord ziet weinig heil in akkoord topclubs: 'Ik vraag me af of dit logisch is'",
    "source": "Voetbalprimeur",
@@ -181,7 +214,19 @@
    "published": "2026-12-22T20:57:11Z",
    "clubs": [
     "ajax"
-   ]
+   ],
+   "player": {
+    "name": "Ronald de Boer",
+    "qid": "Q270075",
+    "photo": {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Ronald_de_Boer.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Ronald_de_Boer.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Ronald_de_Boer.jpg",
+     "artist": "Паршин Дмитрий",
+     "license": "CC BY-SA 3.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+   }
   },
   {
    "id": "6870b6c252aa",
@@ -191,7 +236,8 @@
    "published": "2026-12-22T19:46:30Z",
    "clubs": [
     "feyenoord"
-   ]
+   ],
+   "player": null
   },
   {
    "id": "b9418d3f08d8",
@@ -319,7 +365,8 @@
    "published": "2026-12-22T15:09:55Z",
    "clubs": [
     "gae"
-   ]
+   ],
+   "player": null
   },
   {
    "id": "d44ed169e07e",
@@ -602,7 +649,8 @@
    "published": "2026-12-21T22:29:18Z",
    "clubs": [
     "feyenoord"
-   ]
+   ],
+   "player": null
   },
   {
    "id": "0f1f04f10f48",
@@ -638,7 +686,8 @@
    "published": "2026-12-21T20:35:37Z",
    "clubs": [
     "ado"
-   ]
+   ],
+   "player": null
   },
   {
    "id": "846799373477",
