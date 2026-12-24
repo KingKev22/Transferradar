@@ -212,6 +212,10 @@
   "checked": "2026-11-25T11:17:36+00:00",
   "player": null
  },
+ "been|nec": {
+  "checked": "2026-12-24T17:49:33+00:00",
+  "player": null
+ },
  "beker|ajax,feyenoord": {
   "checked": "2026-12-04T19:35:16+00:00",
   "player": null
@@ -366,6 +370,10 @@
   "checked": "2026-11-30T15:28:21+00:00",
   "player": null
  },
+ "broodnodige|feyenoord": {
+  "checked": "2026-12-24T17:49:47+00:00",
+  "player": null
+ },
  "bross|psv": {
   "checked": "2026-12-10T21:39:47+00:00",
   "player": null
@@ -435,6 +443,10 @@
  },
  "concurrentie van como": {
   "checked": "2026-12-16T12:00:10+00:00",
+  "player": null
+ },
+ "concurrentie|psv": {
+  "checked": "2026-12-24T17:49:25+00:00",
   "player": null
  },
  "continu|ajax": {
@@ -775,6 +787,10 @@
  },
  "fabrizio romano": {
   "checked": "2026-12-22T11:45:41+00:00",
+  "player": null
+ },
+ "faliekant|ajax,feyenoord": {
+  "checked": "2026-12-24T17:49:42+00:00",
   "player": null
  },
  "familie|feyenoord": {
@@ -1175,6 +1191,10 @@
   "checked": "2026-12-18T21:13:49+00:00",
   "player": null
  },
+ "identiteit|nec": {
+  "checked": "2026-12-24T17:49:35+00:00",
+  "player": null
+ },
  "iedereen|twente": {
   "checked": "2026-12-11T08:15:28+00:00",
   "player": null
@@ -1372,6 +1392,21 @@
     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Kenneth_Perez.jpg/500px-Kenneth_Perez.jpg"
    },
    "qid": "Q525400"
+  }
+ },
+ "kenneth taylor": {
+  "checked": "2026-12-24T17:49:51+00:00",
+  "player": {
+   "name": "Kenneth Taylor",
+   "photo": {
+    "artist": "Carlo Bruil Fotografie",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:GAE_-_Ajax_-_52788474930_(Kenneth_Taylor).jpg",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/GAE_-_Ajax_-_52788474930_%28Kenneth_Taylor%29.jpg/500px-GAE_-_Ajax_-_52788474930_%28Kenneth_Taylor%29.jpg",
+    "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/GAE_-_Ajax_-_52788474930_%28Kenneth_Taylor%29.jpg/500px-GAE_-_Ajax_-_52788474930_%28Kenneth_Taylor%29.jpg"
+   },
+   "qid": "Q57457130"
   }
  },
  "kerstmis|psv": {
@@ -2091,6 +2126,10 @@
   "checked": "2026-12-22T19:27:09+00:00",
   "player": null
  },
+ "pothuizen|nec": {
+  "checked": "2026-12-24T17:49:30+00:00",
+  "player": null
+ },
  "praag|az,feyenoord": {
   "checked": "2026-11-23T15:28:00+00:00",
   "player": null
@@ -2388,7 +2427,7 @@
   "player": null
  },
  "steijn|ado": {
-  "checked": "2026-11-18T03:10:42+00:00",
+  "checked": "2026-12-24T17:49:38+00:00",
   "player": null
  },
  "steijn|ado,ajax": {
@@ -2569,6 +2608,21 @@
  "tolu|ajax": {
   "checked": "2026-12-07T00:01:58+00:00",
   "player": null
+ },
+ "tomasson|feyenoord": {
+  "checked": "2026-12-24T17:49:46+00:00",
+  "player": {
+   "name": "Jon Dahl Tomasson",
+   "photo": {
+    "artist": "Vyacheslav Evdokimov",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Dahl_Thomasson_2021_(cropped).jpg",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Dahl_Thomasson_2021_%28cropped%29.jpg/500px-Dahl_Thomasson_2021_%28cropped%29.jpg",
+    "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Dahl_Thomasson_2021_%28cropped%29.jpg/500px-Dahl_Thomasson_2021_%28cropped%29.jpg"
+   },
+   "qid": "Q203657"
+  }
  },
  "topclubs|psv": {
   "checked": "2026-12-04T22:12:18+00:00",
@@ -2801,6 +2855,10 @@
   "checked": "2026-12-12T21:29:45+00:00",
   "player": null
  },
+ "villarreal|psv": {
+  "checked": "2026-12-24T17:49:28+00:00",
+  "player": null
+ },
  "voelde|feyenoord": {
   "checked": "2026-12-20T15:18:14+00:00",
   "player": null
@@ -2847,6 +2905,10 @@
  },
  "vrouw|cambuur,heerenveen": {
   "checked": "2026-12-04T19:35:25+00:00",
+  "player": null
+ },
+ "waanzinnige|ado": {
+  "checked": "2026-12-24T17:49:41+00:00",
   "player": null
  },
  "waar|feyenoord": {
@@ -2950,6 +3012,10 @@
    },
    "qid": "Q22683033"
   }
+ },
+ "zaakwaarnemer danny buijs": {
+  "checked": "2026-12-24T17:49:22+00:00",
+  "player": null
  },
  "zaakwaarnemers|psv": {
   "checked": "2026-12-16T07:23:41+00:00",

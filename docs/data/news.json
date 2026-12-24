@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T10:39:12Z",
+ "updated": "2026-12-24T17:49:18Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -108,6 +108,61 @@
  ],
  "items": [
   {
+   "id": "e8d1db53308a",
+   "title": "Zaakwaarnemer Danny Buijs deelt groot nieuws over interesse van Feyenoord",
+   "source": "FCUpdate",
+   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/feyenoord-danny-buijs-zaakwaarnemer-ontkent-contact-trainer",
+   "published": "2026-12-24T16:27:00Z",
+   "clubs": [
+    "feyenoord"
+   ],
+   "player": null
+  },
+  {
+   "id": "5ed10810bfd2",
+   "title": "'Concurrentie voor PSV: Villarreal meldt zich in strijd om transfertarget'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2173892/villarreal-en-psv-gaan-strijd-aan-om-handtekening-van-cambuur-revelatie-hamache.html",
+   "published": "2026-12-24T15:57:00Z",
+   "clubs": [
+    "psv"
+   ],
+   "player": null
+  },
+  {
+   "id": "5aa491d5d6a1",
+   "title": "Feyenoord-fans verbaasd na transfernieuws: 'Dan heb je echt totaal geen idee'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2173874/feyenoord-fans-kritisch-op-clubleiding-tijdens-zoektocht-naar-nieuwe-trainer.html",
+   "published": "2026-12-24T15:16:00Z",
+   "clubs": [
+    "feyenoord"
+   ],
+   "player": null
+  },
+  {
+   "id": "c060b153bcb2",
+   "title": "Pothuizen en Been tippen Schreuder-opvolger bij NEC: 'Identiteit voortzetten'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2173833/pothuizen-en-been-tippen-correia-bij-nec.html",
+   "published": "2026-12-24T14:05:00Z",
+   "clubs": [
+    "nec"
+   ],
+   "player": {
+    "name": "Mario Been",
+    "photo": {
+     "artist": "Мысякин Александр",
+     "license": "CC BY-SA 3.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Mario_Been_(2007).jpg",
+     "src": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Mario_Been_%282007%29.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Mario_Been_%282007%29.jpg"
+    },
+    "qid": "Q654743"
+   }
+  },
+  {
    "id": "aa4a4f1cdd92",
    "title": "Steijn hoopt op ADO-transfer: 'Waanzinnige speler, hij kan heel goed voetballen'",
    "source": "Voetbalprimeur",
@@ -115,7 +170,8 @@
    "published": "2026-12-24T10:28:00Z",
    "clubs": [
     "ado"
-   ]
+   ],
+   "player": null
   },
   {
    "id": "90128c7f6eb2",
@@ -126,7 +182,8 @@
    "clubs": [
     "ajax",
     "feyenoord"
-   ]
+   ],
+   "player": null
   },
   {
    "id": "4109071dd4c0",
@@ -136,7 +193,19 @@
    "published": "2026-12-24T10:05:00Z",
    "clubs": [
     "ajax"
-   ]
+   ],
+   "player": {
+    "name": "Noa Lang",
+    "photo": {
+     "artist": "Steindy (talk) 23:03, 30 March 2017 (UTC)",
+     "license": "CC BY 3.0",
+     "license_url": "https://creativecommons.org/licenses/by/3.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Austria_U-18_vs._Netherlands_U-18_2017-03-23_(094).jpg",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Austria_U-18_vs._Netherlands_U-18_2017-03-23_%28094%29.jpg/960px-Austria_U-18_vs._Netherlands_U-18_2017-03-23_%28094%29.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Austria_U-18_vs._Netherlands_U-18_2017-03-23_%28094%29.jpg/500px-Austria_U-18_vs._Netherlands_U-18_2017-03-23_%28094%29.jpg"
+    },
+    "qid": "Q29441778"
+   }
   },
   {
    "id": "e7f5421ca57b",
@@ -146,7 +215,19 @@
    "published": "2026-12-24T09:24:40Z",
    "clubs": [
     "feyenoord"
-   ]
+   ],
+   "player": {
+    "name": "Jon Dahl Tomasson",
+    "qid": "Q203657",
+    "photo": {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Dahl_Thomasson_2021_%28cropped%29.jpg/500px-Dahl_Thomasson_2021_%28cropped%29.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Dahl_Thomasson_2021_%28cropped%29.jpg/500px-Dahl_Thomasson_2021_%28cropped%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Dahl_Thomasson_2021_(cropped).jpg",
+     "artist": "Vyacheslav Evdokimov",
+     "license": "CC BY-SA 3.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+   }
   },
   {
    "id": "5526c3ae795a",
@@ -156,7 +237,8 @@
    "published": "2026-12-24T09:03:47Z",
    "clubs": [
     "feyenoord"
-   ]
+   ],
+   "player": null
   },
   {
    "id": "fb1ff022ec3b",
@@ -166,7 +248,19 @@
    "published": "2026-12-24T08:30:03Z",
    "clubs": [
     "psv"
-   ]
+   ],
+   "player": {
+    "name": "Ricardo Pepi",
+    "photo": {
+     "artist": "Bryan Berlin",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Ricardo_Pepi_Australia_v_USA_19_June_2026-51_(cropped).jpg",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Ricardo_Pepi_Australia_v_USA_19_June_2026-51_%28cropped%29.jpg/960px-Ricardo_Pepi_Australia_v_USA_19_June_2026-51_%28cropped%29.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Ricardo_Pepi_Australia_v_USA_19_June_2026-51_%28cropped%29.jpg/500px-Ricardo_Pepi_Australia_v_USA_19_June_2026-51_%28cropped%29.jpg"
+    },
+    "qid": "Q62597239"
+   }
   },
   {
    "id": "4ae68b764e96",
@@ -176,7 +270,8 @@
    "published": "2026-12-24T07:38:00Z",
    "clubs": [
     "psv"
-   ]
+   ],
+   "player": null
   },
   {
    "id": "8306bbafcc39",
@@ -186,7 +281,12 @@
    "published": "2026-12-24T06:25:26Z",
    "clubs": [
     "nec"
-   ]
+   ],
+   "player": {
+    "name": "Dick Schreuder",
+    "photo": null,
+    "qid": "Q2212041"
+   }
   },
   {
    "id": "d3368ae17612",
@@ -196,7 +296,19 @@
    "published": "2026-12-24T05:25:02Z",
    "clubs": [
     "ajax"
-   ]
+   ],
+   "player": {
+    "name": "Kenneth Taylor",
+    "qid": "Q57457130",
+    "photo": {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/GAE_-_Ajax_-_52788474930_%28Kenneth_Taylor%29.jpg/500px-GAE_-_Ajax_-_52788474930_%28Kenneth_Taylor%29.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/GAE_-_Ajax_-_52788474930_%28Kenneth_Taylor%29.jpg/500px-GAE_-_Ajax_-_52788474930_%28Kenneth_Taylor%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:GAE_-_Ajax_-_52788474930_(Kenneth_Taylor).jpg",
+     "artist": "Carlo Bruil Fotografie",
+     "license": "CC BY 2.0",
+     "license_url": "https://creativecommons.org/licenses/by/2.0"
+    }
+   }
   },
   {
    "id": "f016d99f793b",
@@ -4684,7 +4796,18 @@
    "clubs": [
     "ajax"
    ],
-   "player": null
+   "player": {
+    "name": "Kenneth Taylor",
+    "qid": "Q57457130",
+    "photo": {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/GAE_-_Ajax_-_52788474930_%28Kenneth_Taylor%29.jpg/500px-GAE_-_Ajax_-_52788474930_%28Kenneth_Taylor%29.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/GAE_-_Ajax_-_52788474930_%28Kenneth_Taylor%29.jpg/500px-GAE_-_Ajax_-_52788474930_%28Kenneth_Taylor%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:GAE_-_Ajax_-_52788474930_(Kenneth_Taylor).jpg",
+     "artist": "Carlo Bruil Fotografie",
+     "license": "CC BY 2.0",
+     "license_url": "https://creativecommons.org/licenses/by/2.0"
+    }
+   }
   },
   {
    "id": "eccdad268b79",
@@ -8733,39 +8856,6 @@
     "psv"
    ],
    "player": null
-  },
-  {
-   "id": "0bce51919bc9",
-   "title": "'Liverpool zet Ajax-toptalent op shortlist en denkt aan winterse transfer'",
-   "source": "Voetbalprimeur",
-   "link": "https://www.voetbalprimeur.nl/nieuws/2162508/liverpool-zet-ajax-toptalent-ouazane-op-shortlist.html",
-   "published": "2026-11-24T17:22:29Z",
-   "clubs": [
-    "ajax"
-   ],
-   "player": null
-  },
-  {
-   "id": "c28a0a4e7481",
-   "title": "PSV-fans dromen van komst De Bruyne: 'Dan is het kampioenschap binnen'",
-   "source": "Voetbalprimeur",
-   "link": "https://www.voetbalprimeur.nl/videos/2162453/psv-fans-dromen-van-komst-kevin-de-bruyne-naar-eindhoven.html",
-   "published": "2026-11-24T16:10:00Z",
-   "clubs": [
-    "psv"
-   ],
-   "player": {
-    "name": "Kevin De Bruyne",
-    "photo": {
-     "artist": "Bryan Berlin",
-     "license": "CC BY-SA 4.0",
-     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-     "page": "https://commons.wikimedia.org/wiki/File:Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_(cropped).jpg",
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/960px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg",
-     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/500px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg"
-    },
-    "qid": "Q357984"
-   }
   }
  ]
 }
