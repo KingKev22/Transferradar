@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T02:44:03Z",
+ "updated": "2026-12-24T10:39:12Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -107,6 +107,97 @@
   }
  ],
  "items": [
+  {
+   "id": "aa4a4f1cdd92",
+   "title": "Steijn hoopt op ADO-transfer: 'Waanzinnige speler, hij kan heel goed voetballen'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2173713/ado-den-haag-trainer-maurice-steijn-hoopt-op-komst-taylor-booth.html",
+   "published": "2026-12-24T10:28:00Z",
+   "clubs": [
+    "ado"
+   ]
+  },
+  {
+   "id": "90128c7f6eb2",
+   "title": "Ajax-watcher trekt pijnlijke conclusie over Ajax en Feyenoord: 'Faliekant mislukt'",
+   "source": "FCUpdate",
+   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/ajax-feyenoord-trainerswissels-johan-inan-arne-slot-gelijkenissen",
+   "published": "2026-12-24T10:15:00Z",
+   "clubs": [
+    "ajax",
+    "feyenoord"
+   ]
+  },
+  {
+   "id": "4109071dd4c0",
+   "title": "'Napoli legt eerste contacten met mogelijke opvolger van Ajax-target Noa Lang'",
+   "source": "FCUpdate",
+   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/napoli-cambiaghi-opvolger-noa-lang-bologna-25-miljoen",
+   "published": "2026-12-24T10:05:00Z",
+   "clubs": [
+    "ajax"
+   ]
+  },
+  {
+   "id": "e7f5421ca57b",
+   "title": "'Terugkeer bij Feyenoord van de baan: Tomasson vindt nieuwe club in Engeland'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2173672/jon-dahl-tomasson-wordt-interim-trainer-norwich-city.html",
+   "published": "2026-12-24T09:24:40Z",
+   "clubs": [
+    "feyenoord"
+   ]
+  },
+  {
+   "id": "5526c3ae795a",
+   "title": "'Broodnodige' versterking voor Feyenoord genoemd: 'Hij speelt alles en is topfit'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/videos/2173662/mogelijke-versterkingen-voor-feyenoord-in-de-winterstop-genoemd.html",
+   "published": "2026-12-24T09:03:47Z",
+   "clubs": [
+    "feyenoord"
+   ]
+  },
+  {
+   "id": "fb1ff022ec3b",
+   "title": "'PSV ziet clubs jagen op Ricardo Pepi: transfer voorlopig om deze reden niet realistich'",
+   "source": "FCUpdate",
+   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/ricardo-pepi-chivas-guadalajara-psv-transfer-prijskaartje-clausura-2027",
+   "published": "2026-12-24T08:30:03Z",
+   "clubs": [
+    "psv"
+   ]
+  },
+  {
+   "id": "4ae68b764e96",
+   "title": "Het kerstrapport van de eredivisie: recordaantal doelpunten lonkt en PSV met kleinste verschil in vier jaar aan de leiding",
+   "source": "AD",
+   "link": "https://www.ad.nl/voetbal/het-kerstrapport-van-de-eredivisie-recordaantal-doelpunten-lonkt-en-psv-met-kleinste-verschil-in-vier-jaar-aan-de-leiding~a4c666ec/",
+   "published": "2026-12-24T07:38:00Z",
+   "clubs": [
+    "psv"
+   ]
+  },
+  {
+   "id": "8306bbafcc39",
+   "title": "NEC-fans vrezen voor vertrek van één speler naar nieuwe club Dick Schreuder",
+   "source": "FCUpdate",
+   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/nec-dick-schreuder-sporting-kansas-city-vertrek-gonzalo-crettaz",
+   "published": "2026-12-24T06:25:26Z",
+   "clubs": [
+    "nec"
+   ]
+  },
+  {
+   "id": "d3368ae17612",
+   "title": "Ajax ziet Kenneth Taylor na vertrek opbloeien in Italië",
+   "source": "FCUpdate",
+   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/kenneth-taylor-lazio-vaste-basisspeler-supercoppa-ajax-vertrek",
+   "published": "2026-12-24T05:25:02Z",
+   "clubs": [
+    "ajax"
+   ]
+  },
   {
    "id": "f016d99f793b",
    "title": "Belgische analisten botsen over PSV-target De Bruyne: 'Club is te klein voor hem'",
@@ -8660,83 +8751,6 @@
    "source": "Voetbalprimeur",
    "link": "https://www.voetbalprimeur.nl/videos/2162453/psv-fans-dromen-van-komst-kevin-de-bruyne-naar-eindhoven.html",
    "published": "2026-11-24T16:10:00Z",
-   "clubs": [
-    "psv"
-   ],
-   "player": {
-    "name": "Kevin De Bruyne",
-    "photo": {
-     "artist": "Bryan Berlin",
-     "license": "CC BY-SA 4.0",
-     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-     "page": "https://commons.wikimedia.org/wiki/File:Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_(cropped).jpg",
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/960px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg",
-     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/500px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg"
-    },
-    "qid": "Q357984"
-   }
-  },
-  {
-   "id": "fcf095e31129",
-   "title": "Romantische Feyenoord-terugkeer geopperd: 'Dat zou hij denk ik wel willen'",
-   "source": "Voetbalprimeur",
-   "link": "https://www.voetbalprimeur.nl/nieuws/2162312/een-terugkeer-van-gimenez-bij-feyenoord-is-geen-gek-idee-hij-zou-dat-wel-willen.html",
-   "published": "2026-11-24T10:14:21Z",
-   "clubs": [
-    "feyenoord"
-   ],
-   "player": null
-  },
-  {
-   "id": "8c1ca3283ce3",
-   "title": "PSV-target De Bruyne boos op Italiaanse pers: 'Onprettig voor mij en mijn vrouw'",
-   "source": "NU.nl",
-   "link": "https://www.nu.nl/voetbal/6417565/psv-target-de-bruyne-boos-op-italiaanse-pers-onprettig-voor-mij-en-mijn-vrouw.html",
-   "published": "2026-11-24T09:02:38Z",
-   "clubs": [
-    "psv"
-   ],
-   "player": {
-    "name": "Kevin De Bruyne",
-    "photo": {
-     "artist": "Bryan Berlin",
-     "license": "CC BY-SA 4.0",
-     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-     "page": "https://commons.wikimedia.org/wiki/File:Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_(cropped).jpg",
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/960px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg",
-     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/500px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg"
-    },
-    "qid": "Q357984"
-   }
-  },
-  {
-   "id": "b7d50c7c40ff",
-   "title": "AZ presenteert plannen om stadion uit te breiden",
-   "source": "VI",
-   "link": "https://www.vi.nl/nieuws/az-presenteert-plannen-om-stadion-uit-te-breiden",
-   "published": "2026-11-24T07:53:15Z",
-   "clubs": [
-    "az"
-   ],
-   "player": null
-  },
-  {
-   "id": "31d0eab8410e",
-   "title": "'Mijn transfer naar Feyenoord is mijn beste beslissing, geen seconde spijt gehad'",
-   "source": "Voetbalprimeur",
-   "link": "https://www.voetbalprimeur.nl/nieuws/2162255/marmol-gelooft-in-ommekeer-bij-feyenoord.html",
-   "published": "2026-11-24T06:53:24Z",
-   "clubs": [
-    "feyenoord"
-   ],
-   "player": null
-  },
-  {
-   "id": "da8c66a20c17",
-   "title": "Door PSV begeerde Kevin De Bruyne haalt bij terugkeer in Manchester uit naar Italiaanse pers",
-   "source": "AD",
-   "link": "https://www.ad.nl/voetbal/door-psv-begeerde-kevin-de-bruyne-haalt-bij-terugkeer-in-manchester-uit-naar-italiaanse-pers~af617191/",
-   "published": "2026-11-24T06:30:00Z",
    "clubs": [
     "psv"
    ],
