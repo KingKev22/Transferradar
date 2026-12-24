@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T21:23:23Z",
+ "updated": "2026-12-24T02:44:03Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -108,6 +108,28 @@
  ],
  "items": [
   {
+   "id": "f016d99f793b",
+   "title": "Belgische analisten botsen over PSV-target De Bruyne: 'Club is te klein voor hem'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2173415/proto-en-vanden-borre-discussieren-over-kevin-de-bruyne.html",
+   "published": "2026-12-23T22:02:00Z",
+   "clubs": [
+    "psv"
+   ],
+   "player": {
+    "name": "Kevin De Bruyne",
+    "photo": {
+     "artist": "Bryan Berlin",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_(cropped).jpg",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/960px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/500px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg"
+    },
+    "qid": "Q357984"
+   }
+  },
+  {
    "id": "96a5fbaaa092",
    "title": "'Heb met Feyenoord-target Veldman gebeld en hij heeft toch last van die uitspraak'",
    "source": "Voetbalprimeur",
@@ -115,7 +137,8 @@
    "published": "2026-12-23T21:16:35Z",
    "clubs": [
     "feyenoord"
-   ]
+   ],
+   "player": null
   },
   {
    "id": "cd15d09ad7a6",
@@ -125,7 +148,12 @@
    "published": "2026-12-23T21:16:17Z",
    "clubs": [
     "nec"
-   ]
+   ],
+   "player": {
+    "name": "Dick Schreuder",
+    "photo": null,
+    "qid": "Q2212041"
+   }
   },
   {
    "id": "98b125071f97",
@@ -135,7 +163,8 @@
    "published": "2026-12-23T21:04:06Z",
    "clubs": [
     "feyenoord"
-   ]
+   ],
+   "player": null
   },
   {
    "id": "57649d70a2d4",
@@ -145,7 +174,19 @@
    "published": "2026-12-23T20:06:13Z",
    "clubs": [
     "psv"
-   ]
+   ],
+   "player": {
+    "name": "Kevin De Bruyne",
+    "photo": {
+     "artist": "Bryan Berlin",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_(cropped).jpg",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/960px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/500px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg"
+    },
+    "qid": "Q357984"
+   }
   },
   {
    "id": "3bab105652fa",
@@ -155,7 +196,12 @@
    "published": "2026-12-23T20:00:00Z",
    "clubs": [
     "nec"
-   ]
+   ],
+   "player": {
+    "name": "Dick Schreuder",
+    "photo": null,
+    "qid": "Q2212041"
+   }
   },
   {
    "id": "5d91d42791dd",
@@ -165,7 +211,8 @@
    "published": "2026-12-23T19:25:35Z",
    "clubs": [
     "feyenoord"
-   ]
+   ],
+   "player": null
   },
   {
    "id": "b5badd77d999",
@@ -175,7 +222,19 @@
    "published": "2026-12-23T18:58:01Z",
    "clubs": [
     "psv"
-   ]
+   ],
+   "player": {
+    "name": "Kevin De Bruyne",
+    "photo": {
+     "artist": "Bryan Berlin",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_(cropped).jpg",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/960px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/500px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg"
+    },
+    "qid": "Q357984"
+   }
   },
   {
    "id": "78f853bf68b6",
@@ -8693,39 +8752,6 @@
     },
     "qid": "Q357984"
    }
-  },
-  {
-   "id": "3e2a2aeb9748",
-   "title": "Verweij verwacht megatransfer bij PSV: 'Hij gaat de recordverkoop worden'",
-   "source": "Voetbalprimeur",
-   "link": "https://www.voetbalprimeur.nl/nieuws/2162226/valentijn-driessen-en-mike-verweij-zijn-lovend-over-ruben-van-bommel-en-dichten-de.html",
-   "published": "2026-11-23T22:50:11Z",
-   "clubs": [
-    "psv"
-   ],
-   "player": null
-  },
-  {
-   "id": "c9c7198531c6",
-   "title": "ABN AMRO staat voor terugkeer als hoofdsponsor van Ajax",
-   "source": "VI",
-   "link": "https://www.vi.nl/nieuws/abn-amro-staat-voor-terugkeer-als-hoofdsponsor-van-ajax",
-   "published": "2026-11-23T22:23:08Z",
-   "clubs": [
-    "ajax"
-   ],
-   "player": null
-  },
-  {
-   "id": "61df8020cbb8",
-   "title": "Driessen verrast door Ajax-deal: 'Ze halen echt veel geld uit de markt'",
-   "source": "Voetbalprimeur",
-   "link": "https://www.voetbalprimeur.nl/nieuws/2162183/valentijn-driessen-verbaasd-over-ajax-deal-met-abn-amro.html",
-   "published": "2026-11-23T22:18:52Z",
-   "clubs": [
-    "ajax"
-   ],
-   "player": null
   }
  ]
 }

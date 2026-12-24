@@ -263,6 +263,10 @@
    "qid": "Q22683033"
   }
  },
+ "bizar|feyenoord": {
+  "checked": "2026-12-24T02:44:16+00:00",
+  "player": null
+ },
  "blijkt|ajax": {
   "checked": "2026-12-11T14:02:25+00:00",
   "player": null
@@ -1079,6 +1083,10 @@
   "checked": "2026-12-13T16:26:22+00:00",
   "player": null
  },
+ "heb|feyenoord": {
+  "checked": "2026-12-24T02:44:09+00:00",
+  "player": null
+ },
  "heb|fortuna": {
   "checked": "2026-11-18T16:23:01+00:00",
   "player": null
@@ -1766,6 +1774,10 @@
  },
  "moeten|ajax": {
   "checked": "2026-12-08T01:43:13+00:00",
+  "player": null
+ },
+ "moeten|feyenoord": {
+  "checked": "2026-12-24T02:44:19+00:00",
   "player": null
  },
  "moet|ajax": {
@@ -2686,6 +2698,10 @@
   "checked": "2026-12-11T08:15:25+00:00",
   "player": null
  },
+ "van der gijp|feyenoord": {
+  "checked": "2026-12-24T02:44:13+00:00",
+  "player": null
+ },
  "van der vaart|ajax": {
   "checked": "2026-12-06T22:07:47+00:00",
   "player": {
@@ -2710,7 +2726,7 @@
   "player": null
  },
  "van hanegem|feyenoord": {
-  "checked": "2026-12-04T22:12:10+00:00",
+  "checked": "2026-12-24T02:44:17+00:00",
   "player": null
  },
  "van persie|feyenoord": {
@@ -2727,6 +2743,10 @@
  },
  "veldman|az": {
   "checked": "2026-12-12T21:29:44+00:00",
+  "player": null
+ },
+ "veldman|feyenoord": {
+  "checked": "2026-12-24T02:44:11+00:00",
   "player": null
  },
  "veldman|feyenoord,heerenveen": {
