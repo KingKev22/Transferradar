@@ -59,6 +59,10 @@
   "checked": "2026-11-29T22:07:36+00:00",
   "player": null
  },
+ "algemeen dagblad": {
+  "checked": "2026-12-25T17:50:22+00:00",
+  "player": null
+ },
  "alkmaarders|az": {
   "checked": "2026-12-16T23:49:53+00:00",
   "player": null
@@ -547,6 +551,10 @@
   "checked": "2026-12-15T11:55:55+00:00",
   "player": null
  },
+ "de telegraaf|feyenoord": {
+  "checked": "2026-12-25T17:50:19+00:00",
+  "player": null
+ },
  "de telegraaf|psv": {
   "checked": "2026-12-01T00:08:58+00:00",
   "player": null
@@ -996,6 +1004,10 @@
   "checked": "2026-12-16T15:06:26+00:00",
   "player": null
  },
+ "gouka|feyenoord": {
+  "checked": "2026-12-25T17:50:24+00:00",
+  "player": null
+ },
  "gozubuyuk|az": {
   "checked": "2026-12-05T23:59:42+00:00",
   "player": null
@@ -1018,6 +1030,10 @@
  },
  "groot|ajax": {
   "checked": "2026-12-16T03:59:43+00:00",
+  "player": null
+ },
+ "groot|feyenoord": {
+  "checked": "2026-12-25T17:50:17+00:00",
   "player": null
  },
  "grote|ajax": {
@@ -1420,6 +1436,10 @@
    },
    "qid": "Q57457130"
   }
+ },
+ "kerstfoto kevin de bruyne": {
+  "checked": "2026-12-25T17:50:14+00:00",
+  "player": null
  },
  "kerstmis|psv": {
   "checked": "2026-12-11T14:02:34+00:00",
@@ -2853,6 +2873,10 @@
  },
  "vertrekkende buijs": {
   "checked": "2026-11-23T15:28:13+00:00",
+  "player": null
+ },
+ "vertrek|feyenoord": {
+  "checked": "2026-12-25T17:50:27+00:00",
   "player": null
  },
  "verweij|ajax": {

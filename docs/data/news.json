@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T10:47:59Z",
+ "updated": "2026-12-25T17:50:10Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -107,6 +107,194 @@
   }
  ],
  "items": [
+  {
+   "id": "6fbd673297f1",
+   "title": "Kerstfoto Kevin De Bruyne nieuws in Italië: 'Dit bevestigt zijn overstap naar PSV'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2173800/kerstfoto-kevin-de-bruyne-nieuws-in-italie-dit-bevestigt-zijn-overstap-naar-psv.html",
+   "published": "2026-12-25T17:44:00Z",
+   "clubs": [
+    "psv"
+   ],
+   "player": null
+  },
+  {
+   "id": "745bb74898d7",
+   "title": "Feyenoord-fans geven massaal één iemand de schuld na komst van Pascal Jansen",
+   "source": "FCUpdate",
+   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/feyenoord-pascal-jansen-fans-kritiek",
+   "published": "2026-12-25T16:54:17Z",
+   "clubs": [
+    "feyenoord"
+   ],
+   "player": {
+    "name": "Pascal Jansen",
+    "photo": {
+     "artist": "Bryan Berlin",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Pascal_Jansen_NYCFC_v_Charlotte_20_Sep_2025-042_(cropped).jpg",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Pascal_Jansen_NYCFC_v_Charlotte_20_Sep_2025-042_%28cropped%29.jpg/960px-Pascal_Jansen_NYCFC_v_Charlotte_20_Sep_2025-042_%28cropped%29.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Pascal_Jansen_NYCFC_v_Charlotte_20_Sep_2025-042_%28cropped%29.jpg/500px-Pascal_Jansen_NYCFC_v_Charlotte_20_Sep_2025-042_%28cropped%29.jpg"
+    },
+    "qid": "Q20978395"
+   }
+  },
+  {
+   "id": "195dc7af1732",
+   "title": "Feyenoord stelt Pascal Jansen aan als opvolger van Giovanni van Bronckhorst",
+   "source": "NU.nl",
+   "link": "https://www.nu.nl/voetbal/6421000/feyenoord-stelt-pascal-jansen-aan-als-opvolger-van-giovanni-van-bronckhorst.html",
+   "published": "2026-12-25T16:12:27Z",
+   "clubs": [
+    "feyenoord"
+   ],
+   "player": {
+    "name": "Giovanni van Bronckhorst",
+    "photo": {
+     "artist": "Beşiktaş JK",
+     "license": "CC BY 2.0",
+     "license_url": "https://creativecommons.org/licenses/by/2.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Giovanni_van_Brocnkhorst_20240803.jpg",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Giovanni_van_Brocnkhorst_20240803.jpg/960px-Giovanni_van_Brocnkhorst_20240803.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Giovanni_van_Brocnkhorst_20240803.jpg/500px-Giovanni_van_Brocnkhorst_20240803.jpg"
+    },
+    "qid": "Q173360"
+   }
+  },
+  {
+   "id": "a1a3f84ffe74",
+   "title": "Feyenoord kiest voor voormalig AZ-coach Pascal Jansen als opvolger van Giovanni van Bronckhorst",
+   "source": "AD",
+   "link": "https://www.ad.nl/voetbal/feyenoord-kiest-voor-voormalig-az-coach-pascal-jansen-als-opvolger-van-giovanni-van-bronckhorst~a491daf5/",
+   "published": "2026-12-25T16:08:00Z",
+   "clubs": [
+    "feyenoord",
+    "az"
+   ],
+   "player": {
+    "name": "Giovanni van Bronckhorst",
+    "photo": {
+     "artist": "Beşiktaş JK",
+     "license": "CC BY 2.0",
+     "license_url": "https://creativecommons.org/licenses/by/2.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Giovanni_van_Brocnkhorst_20240803.jpg",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Giovanni_van_Brocnkhorst_20240803.jpg/960px-Giovanni_van_Brocnkhorst_20240803.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Giovanni_van_Brocnkhorst_20240803.jpg/500px-Giovanni_van_Brocnkhorst_20240803.jpg"
+    },
+    "qid": "Q173360"
+   }
+  },
+  {
+   "id": "bb26d7852695",
+   "title": "Grote verrassing uit De Kuip: Feyenoord stelt Pascal Jansen aan als nieuwe trainer",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2174091/pascal-jansen-aangesteld-als-nieuwe-hoofdtrainer-van-feyenoord.html",
+   "published": "2026-12-25T16:08:00Z",
+   "clubs": [
+    "feyenoord"
+   ],
+   "player": {
+    "name": "Pascal Jansen",
+    "photo": {
+     "artist": "Bryan Berlin",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Pascal_Jansen_NYCFC_v_Charlotte_20_Sep_2025-042_(cropped).jpg",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Pascal_Jansen_NYCFC_v_Charlotte_20_Sep_2025-042_%28cropped%29.jpg/960px-Pascal_Jansen_NYCFC_v_Charlotte_20_Sep_2025-042_%28cropped%29.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Pascal_Jansen_NYCFC_v_Charlotte_20_Sep_2025-042_%28cropped%29.jpg/500px-Pascal_Jansen_NYCFC_v_Charlotte_20_Sep_2025-042_%28cropped%29.jpg"
+    },
+    "qid": "Q20978395"
+   }
+  },
+  {
+   "id": "d22d34f19cca",
+   "title": "Feyenoord vindt in trainer Pascal Jansen opvolger van Giovanni van Bronckhorst",
+   "source": "De Telegraaf",
+   "link": "https://www.telegraaf.nl/sport/voetbal/feyenoord-vindt-in-trainer-pascal-jansen-opvolger-van-giovanni-van-bronckhorst/166746424.html",
+   "published": "2026-12-25T16:04:21Z",
+   "clubs": [
+    "feyenoord"
+   ],
+   "player": {
+    "name": "Giovanni van Bronckhorst",
+    "photo": {
+     "artist": "Beşiktaş JK",
+     "license": "CC BY 2.0",
+     "license_url": "https://creativecommons.org/licenses/by/2.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Giovanni_van_Brocnkhorst_20240803.jpg",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Giovanni_van_Brocnkhorst_20240803.jpg/960px-Giovanni_van_Brocnkhorst_20240803.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Giovanni_van_Brocnkhorst_20240803.jpg/500px-Giovanni_van_Brocnkhorst_20240803.jpg"
+    },
+    "qid": "Q173360"
+   }
+  },
+  {
+   "id": "80f21d77935a",
+   "title": "'Groot nieuws uit Rotterdam: Feyenoord lijkt nieuwe trainer gevonden te hebben'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2174076/feyenoord-lijkt-nieuwe-trainer-gevonden-te-hebben.html",
+   "published": "2026-12-25T15:40:27Z",
+   "clubs": [
+    "feyenoord"
+   ],
+   "player": null
+  },
+  {
+   "id": "9157156a901f",
+   "title": "De Telegraaf: Feyenoord maakt komst van nieuwe trainer binnen 24 uur bekend",
+   "source": "FCUpdate",
+   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/feyenoord-nieuwe-hoofdtrainer-opvolger-van-bronckhorst",
+   "published": "2026-12-25T15:36:47Z",
+   "clubs": [
+    "feyenoord"
+   ],
+   "player": null
+  },
+  {
+   "id": "9a03b32e412d",
+   "title": "'Hamache geeft groen licht voor transfer, Cambuur in vergevorderde gesprekken'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2174060/hamache-geeft-groen-licht-voor-stap-naar-villarreal.html",
+   "published": "2026-12-25T13:29:03Z",
+   "clubs": [
+    "cambuur"
+   ],
+   "player": null
+  },
+  {
+   "id": "215b402e4305",
+   "title": "Algemeen Dagblad houdt rekening met winters vertrek van Feyenoord-grootverdiener",
+   "source": "FCUpdate",
+   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/feyenoord-winterstop-vertrek-gouka-ad",
+   "published": "2026-12-25T13:18:04Z",
+   "clubs": [
+    "feyenoord"
+   ],
+   "player": null
+  },
+  {
+   "id": "c281b383278d",
+   "title": "Feyenoord-watcher Gouka voorspelt: 'Vertrek is voor hem realistisch scenario'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2174048/vertrek-van-moder-realistisch-scenario-voor-feyenoord.html",
+   "published": "2026-12-25T12:58:46Z",
+   "clubs": [
+    "feyenoord"
+   ],
+   "player": null
+  },
+  {
+   "id": "3589b9a605c5",
+   "title": "PSV dreigt achter transferdoelwit te grijpen door miljoenenbod van Villarreal",
+   "source": "FCUpdate",
+   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/psv-villarreal-bod-miljoenen",
+   "published": "2026-12-25T10:50:39Z",
+   "clubs": [
+    "psv"
+   ],
+   "player": null
+  },
   {
    "id": "97a42de760ab",
    "title": "'Cambuur krijgt 'flink miljoenenbod' binnen op Hamache': 'Bijna niet te weigeren'",
@@ -8778,61 +8966,6 @@
    "published": "2026-11-25T20:13:01Z",
    "clubs": [
     "ajax"
-   ],
-   "player": null
-  },
-  {
-   "id": "10b3f96bfa72",
-   "title": "'Deze deal is fantastisch voor Ajax, maar bij ABN Amro kunnen ze niet rekenen'",
-   "source": "Voetbalprimeur",
-   "link": "https://www.voetbalprimeur.nl/nieuws/2162996/woerts-kijkt-op-van-zwaar-overbetaalde-ajax-deal-met-abn-amro.html",
-   "published": "2026-11-25T17:17:14Z",
-   "clubs": [
-    "ajax"
-   ],
-   "player": null
-  },
-  {
-   "id": "9cc8610fb8bc",
-   "title": "Geelen blij met nieuwe Ajax-deal: 'We dachten: dit zou lastig traject kunnen zijn'",
-   "source": "Voetbalprimeur",
-   "link": "https://www.voetbalprimeur.nl/nieuws/2162954/geelen-blij-met-abn-amro-als-nieuwe-hoofdsponsor-van-ajax.html",
-   "published": "2026-11-25T15:42:00Z",
-   "clubs": [
-    "ajax"
-   ],
-   "player": null
-  },
-  {
-   "id": "f34a9ef0da39",
-   "title": "NEC gaat in januari de transfermarkt op voor vervanger Mor",
-   "source": "VI",
-   "link": "https://www.vi.nl/nieuws/villarreal-en-bundesliga-clubs-hebben-fc-twente-revelatie-weidmann-in-vizier",
-   "published": "2026-11-25T11:23:48Z",
-   "clubs": [
-    "nec"
-   ],
-   "player": {
-    "name": "Emre Mor",
-    "photo": {
-     "artist": "Harpagornis",
-     "license": "CC BY-SA 4.0",
-     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-     "page": "https://commons.wikimedia.org/wiki/File:Emre_mor_(cropped).jpg",
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Emre_mor_%28cropped%29.jpg/960px-Emre_mor_%28cropped%29.jpg",
-     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Emre_mor_%28cropped%29.jpg/500px-Emre_mor_%28cropped%29.jpg"
-    },
-    "qid": "Q22007007"
-   }
-  },
-  {
-   "id": "0ebc90a6ab0d",
-   "title": "FC Bankzaken: kaartenhuis Fortuna presenteert subtop KKD-inkomsten",
-   "source": "VI",
-   "link": "https://www.vi.nl/pro/fc-bankzaken-waarom-fortuna-dreigt-te-verdrinken-in-financieel-moeras",
-   "published": "2026-11-25T11:00:00Z",
-   "clubs": [
-    "fortuna"
    ],
    "player": null
   }
