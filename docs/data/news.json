@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T17:50:10Z",
+ "updated": "2026-12-25T23:02:53Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -108,6 +108,56 @@
  ],
  "items": [
   {
+   "id": "371900f2fe5d",
+   "title": "Van der Hoorn verklaart vertrek bij FC Utrecht: 'Ik was niet tevreden'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2173882/van-der-hoorn-onthult-reden-voor-vertrek-bij-fc-utrecht.html",
+   "published": "2026-12-25T21:12:00Z",
+   "clubs": [
+    "utrecht"
+   ]
+  },
+  {
+   "id": "a9ad7e1937a9",
+   "title": "Ronald de Boer over mislukte transfer in Ajax-tijd: 'In mijn hoofd al in Londen'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2173848/arsene-wenger-verrast-ronald-de-boer-met-speciaal-bericht.html",
+   "published": "2026-12-25T20:17:00Z",
+   "clubs": [
+    "ajax"
+   ]
+  },
+  {
+   "id": "c62bba4945df",
+   "title": "TransferTalk | FC Utrecht verlengt met Engwanda, voormalig smaakmaker eredivisie naar Nepal",
+   "source": "AD",
+   "link": "https://www.ad.nl/voetbal/transfertalk-fc-utrecht-verlengt-met-engwanda-voormalig-smaakmaker-eredivisie-naar-nepal~abfbf81f/",
+   "published": "2026-12-25T20:00:00Z",
+   "clubs": [
+    "utrecht"
+   ]
+  },
+  {
+   "id": "aafc9fdeccc4",
+   "title": "'Voormalig PSV'er staat amper halfjaar na Ligue 1-transfer alweer voor vertrek'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2173823/toekomst-thorgan-hazard-bij-rc-lens-onzeker.html",
+   "published": "2026-12-25T18:29:00Z",
+   "clubs": [
+    "psv"
+   ]
+  },
+  {
+   "id": "9df7716e719d",
+   "title": "Kenneth Taylor verovert na vertrek bij Ajax razendsnel Romeinse harten: 'Krankzinnig wat er nu gebeurt'",
+   "source": "AD",
+   "link": "https://www.ad.nl/voetbal/kenneth-taylor-verovert-na-vertrek-bij-ajax-razendsnel-romeinse-harten-krankzinnig-wat-er-nu-gebeurt~adc0c076/",
+   "published": "2026-12-25T18:00:00Z",
+   "clubs": [
+    "ajax"
+   ]
+  },
+  {
    "id": "6fbd673297f1",
    "title": "Kerstfoto Kevin De Bruyne nieuws in Italië: 'Dit bevestigt zijn overstap naar PSV'",
    "source": "Voetbalprimeur",
@@ -206,6 +256,17 @@
     },
     "qid": "Q20978395"
    }
+  },
+  {
+   "id": "cdc28b5d528f",
+   "title": "Feyenoord strikt voormalig AZ-coach Pascal Jansen als opvolger van Giovanni van Bronckhorst",
+   "source": "AD",
+   "link": "https://www.ad.nl/voetbal/feyenoord-strikt-voormalig-az-coach-pascal-jansen-als-opvolger-van-giovanni-van-bronckhorst~a491daf5/",
+   "published": "2026-12-25T16:08:00Z",
+   "clubs": [
+    "feyenoord",
+    "az"
+   ]
   },
   {
    "id": "d22d34f19cca",
@@ -2400,6 +2461,16 @@
     },
     "qid": "Q779338"
    }
+  },
+  {
+   "id": "b601a841cec2",
+   "title": "Live | Transferupdates | Jansen wil Hulshoff als assistent-trainer bij Feyenoord",
+   "source": "NU.nl",
+   "link": "https://www.nu.nl/voetbal/6420386/transferupdates-jansen-wil-hulshoff-als-assistent-trainer-bij-feyenoord.html",
+   "published": "2026-12-18T18:01:46Z",
+   "clubs": [
+    "feyenoord"
+   ]
   },
   {
    "id": "cd77cfc309f2",
@@ -8900,72 +8971,6 @@
    "published": "2026-11-26T06:51:51Z",
    "clubs": [
     "az"
-   ],
-   "player": null
-  },
-  {
-   "id": "3e1583292828",
-   "title": "Heldere boodschap voor PSV-target De Bruyne: 'Gaat bij Napoli geen prijzen pakken'",
-   "source": "Voetbalprimeur",
-   "link": "https://www.voetbalprimeur.nl/nieuws/2162917/degryse-hoopt-op-vertrek-van-de-bruyne-bij-napoli.html",
-   "published": "2026-11-25T22:30:00Z",
-   "clubs": [
-    "psv"
-   ],
-   "player": {
-    "name": "Kevin De Bruyne",
-    "photo": {
-     "artist": "Bryan Berlin",
-     "license": "CC BY-SA 4.0",
-     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-     "page": "https://commons.wikimedia.org/wiki/File:Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_(cropped).jpg",
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/960px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg",
-     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/500px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg"
-    },
-    "qid": "Q357984"
-   }
-  },
-  {
-   "id": "73378ea77362",
-   "title": "AZ wint niet in Youth League ondanks goede tweede helft, cruciale return op komst",
-   "source": "Voetbalprimeur",
-   "link": "https://www.voetbalprimeur.nl/nieuws/2163070/az-speelt-eerste-wedstrijd-in-youth-league-gelijk-tegen-rangers.html",
-   "published": "2026-11-25T21:03:50Z",
-   "clubs": [
-    "az"
-   ],
-   "player": null
-  },
-  {
-   "id": "4b9720abc0da",
-   "title": "Napoli-directeur reageert luid en duidelijk op eventuele PSV-transfer De Bruyne",
-   "source": "Voetbalprimeur",
-   "link": "https://www.voetbalprimeur.nl/nieuws/2163062/napoli-directeur-reageert-luid-en-duidelijk-op-eventuele-psv-transfer-de-bruyne.html",
-   "published": "2026-11-25T20:55:32Z",
-   "clubs": [
-    "psv"
-   ],
-   "player": {
-    "name": "Kevin De Bruyne",
-    "photo": {
-     "artist": "Bryan Berlin",
-     "license": "CC BY-SA 4.0",
-     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-     "page": "https://commons.wikimedia.org/wiki/File:Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_(cropped).jpg",
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/960px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg",
-     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/500px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg"
-    },
-    "qid": "Q357984"
-   }
-  },
-  {
-   "id": "96a0e55989af",
-   "title": "''Ziedende' ABN Amro-leden kondigen actie aan in ArenA na deal met Ajax'",
-   "source": "Voetbalprimeur",
-   "link": "https://www.voetbalprimeur.nl/nieuws/2163047/de-leden-van-de-abn-amro-zijn-ziedend-om-de-nieuwe-sponsordeal-met-ajax.html",
-   "published": "2026-11-25T20:13:01Z",
-   "clubs": [
-    "ajax"
    ],
    "player": null
   }
