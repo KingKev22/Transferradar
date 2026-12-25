@@ -244,6 +244,10 @@
   "checked": "2026-12-04T08:42:56+00:00",
   "player": null
  },
+ "bijna|cambuur": {
+  "checked": "2026-12-25T10:48:05+00:00",
+  "player": null
+ },
  "bijzonder|psv": {
   "checked": "2026-12-17T17:52:20+00:00",
   "player": null
@@ -455,6 +459,10 @@
  },
  "corinthians|ajax": {
   "checked": "2026-12-11T23:27:13+00:00",
+  "player": null
+ },
+ "correia|nec": {
+  "checked": "2026-12-25T10:48:15+00:00",
   "player": null
  },
  "correia|utrecht": {
@@ -998,6 +1006,10 @@
  },
  "groningen|telstar": {
   "checked": "2026-12-05T03:24:00+00:00",
+  "player": null
+ },
+ "groningen|twente": {
+  "checked": "2026-12-25T10:48:13+00:00",
   "player": null
  },
  "groninger|az": {
@@ -2454,7 +2466,7 @@
   }
  },
  "stewart|psv": {
-  "checked": "2026-12-08T11:20:20+00:00",
+  "checked": "2026-12-25T10:48:10+00:00",
   "player": null
  },
  "streppel|willem2": {
@@ -2861,6 +2873,10 @@
  },
  "voelde|feyenoord": {
   "checked": "2026-12-20T15:18:14+00:00",
+  "player": null
+ },
+ "voel|utrecht": {
+  "checked": "2026-12-25T10:48:07+00:00",
   "player": null
  },
  "voetbal van peter bosz": {

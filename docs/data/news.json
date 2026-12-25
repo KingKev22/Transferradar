@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T23:04:01Z",
+ "updated": "2026-12-25T10:47:59Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -108,6 +108,62 @@
  ],
  "items": [
   {
+   "id": "97a42de760ab",
+   "title": "'Cambuur krijgt 'flink miljoenenbod' binnen op Hamache': 'Bijna niet te weigeren'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2174014/villarreal-brengt-flink-miljoenenbod-uit-op-psv-target-hamache-van-cambuur.html",
+   "published": "2026-12-25T10:45:00Z",
+   "clubs": [
+    "cambuur"
+   ],
+   "player": null
+  },
+  {
+   "id": "353a96c5b5e6",
+   "title": "FC Utrecht geeft fans kerstcadeau met contractverlenging: 'Voel me hier lekker'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2173994/alonzo-engwanda-verlengt-contract-bij-fc-utrecht.html",
+   "published": "2026-12-25T09:12:00Z",
+   "clubs": [
+    "utrecht"
+   ],
+   "player": null
+  },
+  {
+   "id": "bec981752d9d",
+   "title": "To-do's voor PSV-td Stewart benoemd: 'Hij gaat sowieso, wie wordt de opvolger?'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/videos/2173973/to-do-s-voor-psv-td-stewart-benoemd-dest-gaat-sowieso-wie-wordt-de-opvolger.html",
+   "published": "2026-12-25T08:18:00Z",
+   "clubs": [
+    "psv"
+   ],
+   "player": null
+  },
+  {
+   "id": "32d8db35bb3d",
+   "title": "Groningen overwoog komst Twente-uitblinker: 'Het kwam er niet van'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2173953/fc-groningen-overwoog-komst-daouda-weidmann.html",
+   "published": "2026-12-25T06:26:39Z",
+   "clubs": [
+    "twente"
+   ],
+   "player": null
+  },
+  {
+   "id": "f1635ccc95c5",
+   "title": "'Veldman wijst Feyenoord na gesprek af en gaat contract bij Heerenveen verlengen'",
+   "source": "ESPN",
+   "link": "https://www.espn.nl/voetbal/artikel/_/id/17673752/robin-veldman-sprak-met-feyenoord-maar-blijft-bij-heerenveen",
+   "published": "2026-12-24T21:34:56Z",
+   "clubs": [
+    "feyenoord",
+    "heerenveen"
+   ],
+   "player": null
+  },
+  {
    "id": "e8d1db53308a",
    "title": "Zaakwaarnemer Danny Buijs deelt groot nieuws over interesse van Feyenoord",
    "source": "FCUpdate",
@@ -161,6 +217,39 @@
     },
     "qid": "Q654743"
    }
+  },
+  {
+   "id": "247e4e159254",
+   "title": "Pothuizen ziet Correia als ideale opvolger van Schreuder bij N.E.C.: \"Identiteit voortzetten\"",
+   "source": "ESPN",
+   "link": "https://www.espn.nl/voetbal/artikel/_/id/17673356/pothuizen-en-been-over-aanstaande-vacature-bij-nec",
+   "published": "2026-12-24T13:30:07Z",
+   "clubs": [
+    "nec"
+   ],
+   "player": {
+    "name": "Anthony Correia",
+    "photo": {
+     "artist": "Michael Tjon En Fa",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Anthony_Correia.jpg",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Anthony_Correia.jpg/960px-Anthony_Correia.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Anthony_Correia.jpg/500px-Anthony_Correia.jpg"
+    },
+    "qid": "Q2106776"
+   }
+  },
+  {
+   "id": "07150578c632",
+   "title": "N.E.C. op hoofdlijnen akkoord met Sporting Kansas City, Schreuder-exit aanstaande",
+   "source": "ESPN",
+   "link": "https://www.espn.nl/voetbal/artikel/_/id/17668021/dick-schreuder-gaat-nec-verruilen-voor-kansas-city",
+   "published": "2026-12-24T13:30:07Z",
+   "clubs": [
+    "nec"
+   ],
+   "player": null
   },
   {
    "id": "aa4a4f1cdd92",
@@ -8744,50 +8833,6 @@
    "published": "2026-11-25T11:00:00Z",
    "clubs": [
     "fortuna"
-   ],
-   "player": null
-  },
-  {
-   "id": "b336140fd946",
-   "title": "Bayern-icoon Hagreaves bewierookt 'PSV-target': 'Hij speelde als een chirurg'",
-   "source": "Voetbalprimeur",
-   "link": "https://www.voetbalprimeur.nl/nieuws/2162764/kevin-de-bruyne-krijgt-lof-na-manchester-city-napoli.html",
-   "published": "2026-11-25T10:16:06Z",
-   "clubs": [
-    "psv"
-   ],
-   "player": null
-  },
-  {
-   "id": "ad28190247d6",
-   "title": "Ajax bevestigt terugkeer ABN AMRO als hoofdsponsor: 'Grote successen gevierd'",
-   "source": "NU.nl",
-   "link": "https://www.nu.nl/voetbal/6417721/ajax-bevestigt-terugkeer-abn-amro-als-hoofdsponsor-grote-successen-gevierd.html",
-   "published": "2026-11-25T09:44:01Z",
-   "clubs": [
-    "ajax"
-   ],
-   "player": null
-  },
-  {
-   "id": "a14a87d4f474",
-   "title": "Ajax presenteert ABN AMRO als nieuwe hoofdsponsor",
-   "source": "VI",
-   "link": "https://www.vi.nl/nieuws/ajax-presenteert-abn-amro-als-nieuwe-hoofdsponsor",
-   "published": "2026-11-25T09:40:14Z",
-   "clubs": [
-    "ajax"
-   ],
-   "player": null
-  },
-  {
-   "id": "a5e4bccbc2f5",
-   "title": "Witte rook: Ajax bevestigt 'heel goed nieuws' en presenteert nieuwe hoofdsponsor",
-   "source": "Voetbalprimeur",
-   "link": "https://www.voetbalprimeur.nl/nieuws/2162770/witte-rook-ajax-presenteert-nieuwe-hoofdsponsor-abn-amro.html",
-   "published": "2026-11-25T09:33:55Z",
-   "clubs": [
-    "ajax"
    ],
    "player": null
   }
