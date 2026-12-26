@@ -594,6 +594,21 @@
   "checked": "2026-12-13T23:21:40+00:00",
   "player": null
  },
+ "dennis man": {
+  "checked": "2026-12-26T16:31:12+00:00",
+  "player": {
+   "name": "Dennis Man",
+   "photo": {
+    "artist": "@el_loko74",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Dennis_Man_-_23_November_2017.jpg",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Dennis_Man_-_23_November_2017.jpg",
+    "src_small": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Dennis_Man_-_23_November_2017.jpg"
+   },
+   "qid": "Q26821326"
+  }
+ },
  "derksen|ajax": {
   "checked": "2026-12-11T23:27:11+00:00",
   "player": null
@@ -710,6 +725,10 @@
  },
  "echt|ajax": {
   "checked": "2026-12-04T19:35:09+00:00",
+  "player": null
+ },
+ "eerste|nec": {
+  "checked": "2026-12-26T16:31:15+00:00",
   "player": null
  },
  "eindhovenaren|psv": {
@@ -1123,6 +1142,10 @@
   "checked": "2026-12-17T15:02:25+00:00",
   "player": null
  },
+ "hansen aaren|nec": {
+  "checked": "2026-12-26T16:31:20+00:00",
+  "player": null
+ },
  "hansma|heerenveen": {
   "checked": "2026-11-27T11:12:15+00:00",
   "player": null
@@ -1344,6 +1367,10 @@
    },
    "qid": "Q116992476"
   }
+ },
+ "johan cruijff arena": {
+  "checked": "2026-12-26T16:31:23+00:00",
+  "player": null
  },
  "john van t schip": {
   "checked": "2026-11-18T03:10:35+00:00",
@@ -2704,6 +2731,10 @@
   "checked": "2026-12-18T21:13:32+00:00",
   "player": null
  },
+ "transferupdates|cambuur": {
+  "checked": "2026-12-26T16:31:24+00:00",
+  "player": null
+ },
  "transferupdates|feyenoord": {
   "checked": "2026-12-26T03:07:35+00:00",
   "player": null
@@ -2929,6 +2960,10 @@
  },
  "vi live": {
   "checked": "2026-12-12T21:29:45+00:00",
+  "player": null
+ },
+ "villarreal|cambuur": {
+  "checked": "2026-12-26T16:31:26+00:00",
   "player": null
  },
  "villarreal|psv": {
@@ -3179,6 +3214,10 @@
  },
  "zuid korea|nec": {
   "checked": "2026-12-22T19:27:22+00:00",
+  "player": null
+ },
+ "zweden|nec": {
+  "checked": "2026-12-26T16:31:17+00:00",
   "player": null
  }
 }
