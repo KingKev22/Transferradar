@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T03:07:18Z",
+ "updated": "2026-12-26T10:16:49Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -107,6 +107,61 @@
   }
  ],
  "items": [
+  {
+   "id": "a75c74ec98ee",
+   "title": "NEC brengt bod uit op Bosnisch talent: vicevoorzitter bevestigt onderhandelingen",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2174156/nec-bood-800-duizend-euro-op-mladen-jurkas-van-borac-banja-luka.html",
+   "published": "2026-12-26T09:54:56Z",
+   "clubs": [
+    "nec"
+   ],
+   "player": null
+  },
+  {
+   "id": "2e2effdea137",
+   "title": "'Seedorf dient wensen in bij Corinthians-leiding en wil Ajax-target behouden'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2174148/seedorf-wil-vier-spelers-bij-corinthians-houden.html",
+   "published": "2026-12-26T09:17:11Z",
+   "clubs": [
+    "ajax"
+   ],
+   "player": null
+  },
+  {
+   "id": "5c935789a47f",
+   "title": "Ajax krijgt transfertip: 'Hij is een buitenkansje voor heel veel clubs'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/videos/2174141/donedeal-tipt-ajax-over-transfervrije-spits-yuri-alberto.html",
+   "published": "2026-12-26T08:25:00Z",
+   "clubs": [
+    "ajax"
+   ],
+   "player": null
+  },
+  {
+   "id": "f57c26d73283",
+   "title": "Sano verklaart waarom hij PSV boven transfer naar Europese topcompetitie verkoos",
+   "source": "VI",
+   "link": "https://www.vi.nl/nieuws/sano-verklaart-waarom-hij-psv-boven-transfer-naar-europese-topcompetitie-verkoos",
+   "published": "2026-12-26T07:53:00Z",
+   "clubs": [
+    "psv"
+   ],
+   "player": {
+    "name": "Kodai Sano",
+    "photo": {
+     "artist": "Hans Reefman",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Kodai_Sano.JPG",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Kodai_Sano.JPG/960px-Kodai_Sano.JPG",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Kodai_Sano.JPG/500px-Kodai_Sano.JPG"
+    },
+    "qid": "Q110969381"
+   }
+  },
   {
    "id": "371900f2fe5d",
    "title": "Van der Hoorn verklaart vertrek bij FC Utrecht: 'Ik was niet tevreden'",
@@ -8945,72 +9000,6 @@
    "clubs": [
     "feyenoord",
     "sparta"
-   ],
-   "player": null
-  },
-  {
-   "id": "dd264c9c90d1",
-   "title": "Transfers Feyenoord: 'Nieuw contract recordbreker Schaken (17) nabij'",
-   "source": "VI",
-   "link": "https://www.vi.nl/nieuws/transfers-feyenoord-volg-in-dit-liveblog-alle-transferperikelen-rondom-feyenoord",
-   "published": "2026-11-26T09:00:50Z",
-   "clubs": [
-    "feyenoord"
-   ],
-   "player": null
-  },
-  {
-   "id": "ebb4debea342",
-   "title": "'Nieuws uit Rotterdam: Feyenoord nadert akkoord over contractverlenging van parel'",
-   "source": "Voetbalprimeur",
-   "link": "https://www.voetbalprimeur.nl/nieuws/2163166/feyenoord-nadert-akkoord-met-jerayno-schaken-over-nieuw-contract.html",
-   "published": "2026-11-26T08:49:00Z",
-   "clubs": [
-    "feyenoord"
-   ],
-   "player": null
-  },
-  {
-   "id": "ef6fd1228451",
-   "title": "'Ajax heeft versterking binnen en verzekerd zich van komst 'doelpuntenmachine''",
-   "source": "Voetbalprimeur",
-   "link": "https://www.voetbalprimeur.nl/nieuws/2163148/ajax-neemt-semih-arslan-over-van-fc-den-bosch.html",
-   "published": "2026-11-26T08:22:00Z",
-   "clubs": [
-    "ajax"
-   ],
-   "player": null
-  },
-  {
-   "id": "fcbdb2198cf1",
-   "title": "'PSV heeft er mogelijk optie bij: Tillman denkt aan winters vertrek'",
-   "source": "VI",
-   "link": "https://www.vi.nl/nieuws/psv-heeft-er-mogelijk-optie-bij-tillman-denkt-aan-winters-vertrek",
-   "published": "2026-11-26T08:02:28Z",
-   "clubs": [
-    "psv"
-   ],
-   "player": null
-  },
-  {
-   "id": "46217ca64a5d",
-   "title": "PSV verlengt partnership tot medio 2031, 'Eindhovenaren ontvangen miljoenen'",
-   "source": "Voetbalprimeur",
-   "link": "https://www.voetbalprimeur.nl/nieuws/2163134/psv-presenteert-50-mobiel-als-nieuwe-rugpartner.html",
-   "published": "2026-11-26T07:25:00Z",
-   "clubs": [
-    "psv"
-   ],
-   "player": null
-  },
-  {
-   "id": "cd4fa3cb830a",
-   "title": "'Bologna en Auxerre informeren bij AZ, ook Engelse clubs tonen interesse'",
-   "source": "Voetbalprimeur",
-   "link": "https://www.voetbalprimeur.nl/nieuws/2163117/interesse-uit-italie-frankrijk-en-engeland-voor-az-doelman-owusu-oduro.html",
-   "published": "2026-11-26T06:51:51Z",
-   "clubs": [
-    "az"
    ],
    "player": null
   }
