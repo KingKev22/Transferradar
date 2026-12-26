@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T23:02:53Z",
+ "updated": "2026-12-26T03:07:18Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -115,7 +115,8 @@
    "published": "2026-12-25T21:12:00Z",
    "clubs": [
     "utrecht"
-   ]
+   ],
+   "player": null
   },
   {
    "id": "a9ad7e1937a9",
@@ -125,7 +126,19 @@
    "published": "2026-12-25T20:17:00Z",
    "clubs": [
     "ajax"
-   ]
+   ],
+   "player": {
+    "name": "Ronald de Boer",
+    "photo": {
+     "artist": "Паршин Дмитрий",
+     "license": "CC BY-SA 3.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Ronald_de_Boer.jpg",
+     "src": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Ronald_de_Boer.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Ronald_de_Boer.jpg"
+    },
+    "qid": "Q270075"
+   }
   },
   {
    "id": "c62bba4945df",
@@ -135,7 +148,8 @@
    "published": "2026-12-25T20:00:00Z",
    "clubs": [
     "utrecht"
-   ]
+   ],
+   "player": null
   },
   {
    "id": "aafc9fdeccc4",
@@ -145,7 +159,8 @@
    "published": "2026-12-25T18:29:00Z",
    "clubs": [
     "psv"
-   ]
+   ],
+   "player": null
   },
   {
    "id": "9df7716e719d",
@@ -155,7 +170,19 @@
    "published": "2026-12-25T18:00:00Z",
    "clubs": [
     "ajax"
-   ]
+   ],
+   "player": {
+    "name": "Kenneth Taylor",
+    "photo": {
+     "artist": "Carlo Bruil Fotografie",
+     "license": "CC BY 2.0",
+     "license_url": "https://creativecommons.org/licenses/by/2.0",
+     "page": "https://commons.wikimedia.org/wiki/File:GAE_-_Ajax_-_52788474930_(Kenneth_Taylor).jpg",
+     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/GAE_-_Ajax_-_52788474930_%28Kenneth_Taylor%29.jpg/500px-GAE_-_Ajax_-_52788474930_%28Kenneth_Taylor%29.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/GAE_-_Ajax_-_52788474930_%28Kenneth_Taylor%29.jpg/500px-GAE_-_Ajax_-_52788474930_%28Kenneth_Taylor%29.jpg"
+    },
+    "qid": "Q57457130"
+   }
   },
   {
    "id": "6fbd673297f1",
@@ -266,7 +293,19 @@
    "clubs": [
     "feyenoord",
     "az"
-   ]
+   ],
+   "player": {
+    "name": "Giovanni van Bronckhorst",
+    "photo": {
+     "artist": "Beşiktaş JK",
+     "license": "CC BY 2.0",
+     "license_url": "https://creativecommons.org/licenses/by/2.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Giovanni_van_Brocnkhorst_20240803.jpg",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Giovanni_van_Brocnkhorst_20240803.jpg/960px-Giovanni_van_Brocnkhorst_20240803.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Giovanni_van_Brocnkhorst_20240803.jpg/500px-Giovanni_van_Brocnkhorst_20240803.jpg"
+    },
+    "qid": "Q173360"
+   }
   },
   {
    "id": "d22d34f19cca",
@@ -2470,7 +2509,8 @@
    "published": "2026-12-18T18:01:46Z",
    "clubs": [
     "feyenoord"
-   ]
+   ],
+   "player": null
   },
   {
    "id": "cd77cfc309f2",
