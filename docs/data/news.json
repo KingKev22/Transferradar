@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T16:31:08Z",
+ "updated": "2026-12-26T20:57:56Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -107,6 +107,36 @@
   }
  ],
  "items": [
+  {
+   "id": "a6daa9765c12",
+   "title": "'Rente verlaat FC Groningen voor lucratief avontuur: megasalaris geboden'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2174291/rente-verlaat-fc-groningen-voor-chinees-avontuur.html",
+   "published": "2026-12-26T20:03:23Z",
+   "clubs": [
+    "groningen"
+   ]
+  },
+  {
+   "id": "124aef82f621",
+   "title": "Fortuna Sittard stelt duidelijke eis aan opvolger Danny Buijs: veel trainers vallen af",
+   "source": "FCUpdate",
+   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/fortuna-sittard-harde-taaleis-opvolger-danny-buijs-merks",
+   "published": "2026-12-26T17:52:00Z",
+   "clubs": [
+    "fortuna"
+   ]
+  },
+  {
+   "id": "8c785941e560",
+   "title": "'Roemenen willen toeslaan bij FC Utrecht: jonge aanvaller bovenaan op het lijstje'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2174271/roemeense-interesse-in-fc-utrecht-aanvaller-blake.html",
+   "published": "2026-12-26T17:14:13Z",
+   "clubs": [
+    "utrecht"
+   ]
+  },
   {
    "id": "9c1b668c3689",
    "title": "Dennis Man kan transfer maken naar Lazio: PSV neemt standpunt in",
@@ -8996,28 +9026,6 @@
    "published": "2026-11-27T06:52:59Z",
    "clubs": [
     "twente"
-   ],
-   "player": null
-  },
-  {
-   "id": "07b2f9d3636e",
-   "title": "Clubicoon haalt hard uit naar Feyenoord-doelman: 'Niet Feyenoord-waardig'",
-   "source": "Voetbalprimeur",
-   "link": "https://www.voetbalprimeur.nl/nieuws/2163446/zoetebier-zet-grote-vraagtekens-bij-keepersbeleid-feyenoord.html",
-   "published": "2026-11-26T20:49:00Z",
-   "clubs": [
-    "feyenoord"
-   ],
-   "player": null
-  },
-  {
-   "id": "a7b2059c4e96",
-   "title": "Blind keert terug in Ajax-basis: 'Heeft veel langer geduurd dan ik had gehoopt'",
-   "source": "Voetbalprimeur",
-   "link": "https://www.voetbalprimeur.nl/nieuws/2163387/daley-blind-wil-zich-laten-zien-bij-terugkeer-in-ajax-basis.html",
-   "published": "2026-11-26T17:21:25Z",
-   "clubs": [
-    "ajax"
    ],
    "player": null
   }
