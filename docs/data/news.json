@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T15:26:43Z",
+ "updated": "2026-12-27T20:45:18Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -108,6 +108,122 @@
  ],
  "items": [
   {
+   "id": "a6bc5a8d8a8c",
+   "title": "'Hij is nooit serieus in beeld geweest om Schreuder op te volgen bij NEC'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2174545/anthony-correia-is-nooit-serieus-in-beeld-geweest-bij-nec.html",
+   "published": "2026-12-27T20:42:00Z",
+   "clubs": [
+    "nec"
+   ],
+   "player": null
+  },
+  {
+   "id": "628feb810771",
+   "title": "NEC wil Duitser Christian Titz (55) aanstellen als opvolger van Dick Schreuder",
+   "source": "De Telegraaf",
+   "link": "https://www.telegraaf.nl/sport/voetbal/nec-wil-duitser-christian-titz-55-aanstellen-als-opvolger-van-dick-schreuder/166781513.html",
+   "published": "2026-12-27T19:01:15Z",
+   "clubs": [
+    "nec"
+   ],
+   "player": {
+    "name": "Dick Schreuder",
+    "photo": null,
+    "qid": "Q2212041"
+   }
+  },
+  {
+   "id": "0e5809fcc2e0",
+   "title": "'NEC heeft de opvolger van Dick Schreuder bijna binnen: akkoord nadert'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2174520/christian-titz-wordt-de-nieuwe-trainer-van-nec.html",
+   "published": "2026-12-27T18:40:44Z",
+   "clubs": [
+    "nec"
+   ],
+   "player": {
+    "name": "Dick Schreuder",
+    "photo": null,
+    "qid": "Q2212041"
+   }
+  },
+  {
+   "id": "24f942cdbda0",
+   "title": "Nieuwe trainer NEC bekend: Cruijff-adept volgt Dick Schreuder op",
+   "source": "FCUpdate",
+   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/nec-christian-titz-nieuwe-trainer-opvolger-dick-schreuder",
+   "published": "2026-12-27T18:37:24Z",
+   "clubs": [
+    "nec"
+   ],
+   "player": {
+    "name": "Dick Schreuder",
+    "photo": null,
+    "qid": "Q2212041"
+   }
+  },
+  {
+   "id": "a4174bf8fb31",
+   "title": "Van Dick naar Titz: NEC heeft opvolger Schreuder bijna binnen",
+   "source": "VI",
+   "link": "https://www.vi.nl/nieuws/van-dick-naar-titz-nec-heeft-opvolger-schreuder-bijna-binnen",
+   "published": "2026-12-27T18:36:51Z",
+   "clubs": [
+    "nec"
+   ],
+   "player": null
+  },
+  {
+   "id": "fd7340bbba29",
+   "title": "'Cambuur nadert akkoord over miljoenenbedrag met Villarreal: PSV grijpt mis'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2174516/cambuur-en-villarreal-naderen-akkoord-over-hamache.html",
+   "published": "2026-12-27T18:19:59Z",
+   "clubs": [
+    "psv",
+    "cambuur"
+   ],
+   "player": null
+  },
+  {
+   "id": "efe6288d2726",
+   "title": "NEC heeft opvolger van Dick Schreuder bijna binnen: Duitser (55) moet nieuwe trainer worden",
+   "source": "AD",
+   "link": "https://www.ad.nl/voetbal/nec-heeft-opvolger-van-dick-schreuder-bijna-binnen-duitser-55-moet-nieuwe-trainer-worden~a343b9b2/",
+   "published": "2026-12-27T18:15:00Z",
+   "clubs": [
+    "nec"
+   ],
+   "player": {
+    "name": "Dick Schreuder",
+    "photo": null,
+    "qid": "Q2212041"
+   }
+  },
+  {
+   "id": "ca34aa023436",
+   "title": "Ajax-huurling Konadu beslist duel met drie afgekeurde goals in Genk",
+   "source": "VI",
+   "link": "https://www.vi.nl/nieuws/ajax-huurling-konadu-sluit-kalenderjaar-af-als-matchwinnner-bij-lommel",
+   "published": "2026-12-27T17:23:25Z",
+   "clubs": [
+    "ajax"
+   ],
+   "player": null
+  },
+  {
+   "id": "96d3bcaa303d",
+   "title": "Ajax-huurling blijft indruk maken en bezorgt zijn ploeg stunt in uitduel",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2174500/ajax-huurling-konadu-maakt-weer-indruk-en-stunt-met-lommel.html",
+   "published": "2026-12-27T17:14:00Z",
+   "clubs": [
+    "ajax"
+   ],
+   "player": null
+  },
+  {
    "id": "15732a886c4c",
    "title": "'Ajax-buitenspeler genoemd als eventuele opvolger Nusa bij RB Leipzig'",
    "source": "Voetbalprimeur",
@@ -115,7 +231,8 @@
    "published": "2026-12-27T15:25:23Z",
    "clubs": [
     "ajax"
-   ]
+   ],
+   "player": null
   },
   {
    "id": "aa4088030ca5",
@@ -125,7 +242,19 @@
    "published": "2026-12-27T14:30:00Z",
    "clubs": [
     "feyenoord"
-   ]
+   ],
+   "player": {
+    "name": "Gernot Trauner",
+    "photo": {
+     "artist": "Steindy (talk) 23:20, 4 September 2018 (UTC)",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:FC_Admira_Wacker_M%C3%B6dling_vs._LASK_Linz_2018-08-12_(060).jpg",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/FC_Admira_Wacker_M%C3%B6dling_vs._LASK_Linz_2018-08-12_%28060%29.jpg/960px-FC_Admira_Wacker_M%C3%B6dling_vs._LASK_Linz_2018-08-12_%28060%29.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/FC_Admira_Wacker_M%C3%B6dling_vs._LASK_Linz_2018-08-12_%28060%29.jpg/500px-FC_Admira_Wacker_M%C3%B6dling_vs._LASK_Linz_2018-08-12_%28060%29.jpg"
+    },
+    "qid": "Q1514453"
+   }
   },
   {
    "id": "c35f35a8327c",
@@ -135,7 +264,8 @@
    "published": "2026-12-27T14:28:58Z",
    "clubs": [
     "psv"
-   ]
+   ],
+   "player": null
   },
   {
    "id": "79e729950876",
@@ -145,7 +275,19 @@
    "published": "2026-12-27T14:16:13Z",
    "clubs": [
     "psv"
-   ]
+   ],
+   "player": {
+    "name": "Kevin De Bruyne",
+    "photo": {
+     "artist": "Bryan Berlin",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_(cropped).jpg",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/960px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/500px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg"
+    },
+    "qid": "Q357984"
+   }
   },
   {
    "id": "120377908ccd",
@@ -155,7 +297,8 @@
    "published": "2026-12-27T13:35:56Z",
    "clubs": [
     "feyenoord"
-   ]
+   ],
+   "player": null
   },
   {
    "id": "32943e62aa01",
@@ -166,7 +309,8 @@
    "clubs": [
     "psv",
     "feyenoord"
-   ]
+   ],
+   "player": null
   },
   {
    "id": "1af71192d912",
@@ -176,7 +320,19 @@
    "published": "2026-12-27T11:30:48Z",
    "clubs": [
     "feyenoord"
-   ]
+   ],
+   "player": {
+    "name": "Pascal Jansen",
+    "photo": {
+     "artist": "Bryan Berlin",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Pascal_Jansen_NYCFC_v_Charlotte_20_Sep_2025-042_(cropped).jpg",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Pascal_Jansen_NYCFC_v_Charlotte_20_Sep_2025-042_%28cropped%29.jpg/960px-Pascal_Jansen_NYCFC_v_Charlotte_20_Sep_2025-042_%28cropped%29.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Pascal_Jansen_NYCFC_v_Charlotte_20_Sep_2025-042_%28cropped%29.jpg/500px-Pascal_Jansen_NYCFC_v_Charlotte_20_Sep_2025-042_%28cropped%29.jpg"
+    },
+    "qid": "Q20978395"
+   }
   },
   {
    "id": "892142e90b55",
@@ -187,7 +343,8 @@
    "clubs": [
     "psv",
     "cambuur"
-   ]
+   ],
+   "player": null
   },
   {
    "id": "ff8bf2e52a03",
@@ -197,7 +354,19 @@
    "published": "2026-12-27T11:01:44Z",
    "clubs": [
     "psv"
-   ]
+   ],
+   "player": {
+    "name": "Kevin De Bruyne",
+    "photo": {
+     "artist": "Bryan Berlin",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_(cropped).jpg",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/960px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/500px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg"
+    },
+    "qid": "Q357984"
+   }
   },
   {
    "id": "13cded11ed46",
@@ -208,7 +377,12 @@
    "clubs": [
     "psv",
     "cambuur"
-   ]
+   ],
+   "player": {
+    "name": "Ilyes Hamache",
+    "photo": null,
+    "qid": "Q108649631"
+   }
   },
   {
    "id": "b8d753ba3371",
@@ -218,7 +392,19 @@
    "published": "2026-12-27T09:15:59Z",
    "clubs": [
     "ajax"
-   ]
+   ],
+   "player": {
+    "name": "Noa Lang",
+    "photo": {
+     "artist": "Steindy (talk) 23:03, 30 March 2017 (UTC)",
+     "license": "CC BY 3.0",
+     "license_url": "https://creativecommons.org/licenses/by/3.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Austria_U-18_vs._Netherlands_U-18_2017-03-23_(094).jpg",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Austria_U-18_vs._Netherlands_U-18_2017-03-23_%28094%29.jpg/960px-Austria_U-18_vs._Netherlands_U-18_2017-03-23_%28094%29.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Austria_U-18_vs._Netherlands_U-18_2017-03-23_%28094%29.jpg/500px-Austria_U-18_vs._Netherlands_U-18_2017-03-23_%28094%29.jpg"
+    },
+    "qid": "Q29441778"
+   }
   },
   {
    "id": "93d886796a59",
@@ -2864,7 +3050,19 @@
    "published": "2026-12-18T18:01:46Z",
    "clubs": [
     "psv"
-   ]
+   ],
+   "player": null
+  },
+  {
+   "id": "2b897a197fb9",
+   "title": "Live | Transferupdates | NEC schijnt opvolger Schreuder bijna binnen te hebben",
+   "source": "NU.nl",
+   "link": "https://www.nu.nl/voetbal/6420386/transferupdates-nec-schijnt-opvolger-schreuder-bijna-binnen-te-hebben.html",
+   "published": "2026-12-18T18:01:46Z",
+   "clubs": [
+    "nec"
+   ],
+   "player": null
   },
   {
    "id": "cd77cfc309f2",
@@ -9049,28 +9247,6 @@
     "willem2"
    ],
    "player": null
-  },
-  {
-   "id": "22236fb61d47",
-   "title": "'Flinke domper voor Napoli: PSV-target Kevin De Bruyne langs de kant met blessure'",
-   "source": "Voetbalprimeur",
-   "link": "https://www.voetbalprimeur.nl/nieuws/2163864/de-bruyne-loopt-blessure-op-bij-napoli.html",
-   "published": "2026-11-27T20:06:23Z",
-   "clubs": [
-    "psv"
-   ],
-   "player": {
-    "name": "Kevin De Bruyne",
-    "photo": {
-     "artist": "Bryan Berlin",
-     "license": "CC BY-SA 4.0",
-     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-     "page": "https://commons.wikimedia.org/wiki/File:Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_(cropped).jpg",
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/960px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg",
-     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/500px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg"
-    },
-    "qid": "Q357984"
-   }
   }
  ]
 }

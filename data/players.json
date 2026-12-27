@@ -374,6 +374,10 @@
   "checked": "2026-12-22T11:45:34+00:00",
   "player": null
  },
+ "braziliaans|feyenoord,psv": {
+  "checked": "2026-12-27T20:45:51+00:00",
+  "player": null
+ },
  "brengen|ajax,feyenoord": {
   "checked": "2026-11-29T13:25:29+00:00",
   "player": null
@@ -483,6 +487,14 @@
  },
  "cruijff|ajax": {
   "checked": "2026-12-03T18:18:34+00:00",
+  "player": {
+   "name": "Jesjua Angoy i Cruijff",
+   "photo": null,
+   "qid": "Q16727324"
+  }
+ },
+ "cruijff|nec": {
+  "checked": "2026-12-27T20:45:27+00:00",
   "player": {
    "name": "Jesjua Angoy i Cruijff",
    "photo": null,
@@ -717,6 +729,14 @@
  },
  "drie|feyenoord": {
   "checked": "2026-12-01T19:08:42+00:00",
+  "player": null
+ },
+ "duitser christian titz": {
+  "checked": "2026-12-27T20:45:25+00:00",
+  "player": null
+ },
+ "duitser|nec": {
+  "checked": "2026-12-27T20:45:37+00:00",
   "player": null
  },
  "duitse|ajax": {
@@ -1138,6 +1158,10 @@
   "checked": "2026-12-21T05:52:46+00:00",
   "player": null
  },
+ "hamache|cambuur,psv": {
+  "checked": "2026-12-27T20:45:54+00:00",
+  "player": null
+ },
  "hamache|psv": {
   "checked": "2026-12-21T15:44:53+00:00",
   "player": null
@@ -1202,6 +1226,10 @@
   "checked": "2026-12-11T14:02:24+00:00",
   "player": null
  },
+ "hield|feyenoord": {
+  "checked": "2026-12-27T20:45:47+00:00",
+  "player": null
+ },
  "hij|ajax": {
   "checked": "2026-12-18T21:13:46+00:00",
   "player": null
@@ -1212,6 +1240,10 @@
  },
  "hij|feyenoord": {
   "checked": "2026-12-22T03:58:02+00:00",
+  "player": null
+ },
+ "hij|nec": {
+  "checked": "2026-12-27T20:45:24+00:00",
   "player": null
  },
  "hij|psv": {
@@ -2032,6 +2064,10 @@
   "checked": "2026-12-09T18:32:38+00:00",
   "player": null
  },
+ "nusa|ajax": {
+  "checked": "2026-12-27T20:45:42+00:00",
+  "player": null
+ },
  "obi|willem2": {
   "checked": "2026-12-05T17:10:31+00:00",
   "player": null
@@ -2267,6 +2303,10 @@
    },
    "qid": "Q111087062"
   }
+ },
+ "rb leipzig": {
+  "checked": "2026-12-27T20:45:40+00:00",
+  "player": null
  },
  "rene hake": {
   "checked": "2026-12-04T19:35:04+00:00",
@@ -2685,6 +2725,10 @@
    "qid": "Q18948080"
   }
  },
+ "titz|nec": {
+  "checked": "2026-12-27T20:45:33+00:00",
+  "player": null
+ },
  "toch|groningen": {
   "checked": "2026-12-04T00:03:15+00:00",
   "player": null
@@ -2731,6 +2775,10 @@
   "checked": "2026-12-04T22:12:18+00:00",
   "player": null
  },
+ "topscorer van de": {
+  "checked": "2026-12-27T20:45:48+00:00",
+  "player": null
+ },
  "transferblog|nec": {
   "checked": "2026-12-23T00:33:55+00:00",
   "player": null
@@ -2755,6 +2803,14 @@
   "checked": "2026-12-20T01:59:41+00:00",
   "player": null
  },
+ "transferupdates|nec": {
+  "checked": "2026-12-27T20:45:56+00:00",
+  "player": null
+ },
+ "transferupdates|psv": {
+  "checked": "2026-12-27T20:45:55+00:00",
+  "player": null
+ },
  "transfervrije paal": {
   "checked": "2026-12-07T19:50:27+00:00",
   "player": null
@@ -2764,7 +2820,7 @@
   "player": null
  },
  "trauner|feyenoord": {
-  "checked": "2026-12-01T02:19:51+00:00",
+  "checked": "2026-12-27T20:45:45+00:00",
   "player": null
  },
  "tunesie|feyenoord": {
@@ -2886,6 +2942,10 @@
    "qid": "Q163974"
   }
  },
+ "van dick|nec": {
+  "checked": "2026-12-27T20:45:30+00:00",
+  "player": null
+ },
  "van dijk|psv": {
   "checked": "2026-11-26T14:32:11+00:00",
   "player": null
@@ -2976,6 +3036,10 @@
  },
  "villarreal|cambuur": {
   "checked": "2026-12-26T16:31:26+00:00",
+  "player": null
+ },
+ "villarreal|cambuur,psv": {
+  "checked": "2026-12-27T20:45:35+00:00",
   "player": null
  },
  "villarreal|psv": {
