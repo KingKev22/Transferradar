@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T20:57:56Z",
+ "updated": "2026-12-27T07:22:54Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -108,6 +108,28 @@
  ],
  "items": [
   {
+   "id": "93d886796a59",
+   "title": "Kenneth Taylor merkt na vertrek bij Ajax groot verschil: ‘Ik vind dat we dat in Nederland te weinig doen’",
+   "source": "FCUpdate",
+   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/kenneth-taylor-lazio-interview-contrast-nederland-italie-voetbalbeleving",
+   "published": "2026-12-27T07:05:00Z",
+   "clubs": [
+    "ajax"
+   ],
+   "player": {
+    "name": "Kenneth Taylor",
+    "photo": {
+     "artist": "Carlo Bruil Fotografie",
+     "license": "CC BY 2.0",
+     "license_url": "https://creativecommons.org/licenses/by/2.0",
+     "page": "https://commons.wikimedia.org/wiki/File:GAE_-_Ajax_-_52788474930_(Kenneth_Taylor).jpg",
+     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/GAE_-_Ajax_-_52788474930_%28Kenneth_Taylor%29.jpg/500px-GAE_-_Ajax_-_52788474930_%28Kenneth_Taylor%29.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/GAE_-_Ajax_-_52788474930_%28Kenneth_Taylor%29.jpg/500px-GAE_-_Ajax_-_52788474930_%28Kenneth_Taylor%29.jpg"
+    },
+    "qid": "Q57457130"
+   }
+  },
+  {
    "id": "a6daa9765c12",
    "title": "'Rente verlaat FC Groningen voor lucratief avontuur: megasalaris geboden'",
    "source": "Voetbalprimeur",
@@ -115,7 +137,8 @@
    "published": "2026-12-26T20:03:23Z",
    "clubs": [
     "groningen"
-   ]
+   ],
+   "player": null
   },
   {
    "id": "124aef82f621",
@@ -125,7 +148,19 @@
    "published": "2026-12-26T17:52:00Z",
    "clubs": [
     "fortuna"
-   ]
+   ],
+   "player": {
+    "name": "Danny Buijs",
+    "photo": {
+     "artist": "Knurftendans",
+     "license": "Public domain",
+     "license_url": "",
+     "page": "https://commons.wikimedia.org/wiki/File:Danny_Buijs_008.jpg",
+     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Danny_Buijs_008.jpg/500px-Danny_Buijs_008.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Danny_Buijs_008.jpg/500px-Danny_Buijs_008.jpg"
+    },
+    "qid": "Q779338"
+   }
   },
   {
    "id": "8c785941e560",
@@ -135,7 +170,8 @@
    "published": "2026-12-26T17:14:13Z",
    "clubs": [
     "utrecht"
-   ]
+   ],
+   "player": null
   },
   {
    "id": "9c1b668c3689",
@@ -200,7 +236,8 @@
    "published": "2026-12-26T13:23:59Z",
    "clubs": [
     "ajax"
-   ]
+   ],
+   "player": null
   },
   {
    "id": "f356be6b52e2",
@@ -9003,29 +9040,6 @@
    "published": "2026-11-27T09:16:42Z",
    "clubs": [
     "heerenveen"
-   ],
-   "player": null
-  },
-  {
-   "id": "2d7a5916a572",
-   "title": "Slot onthult detail over Feyenoord-transfer: 'Ajax had destijds ook interesse'",
-   "source": "Voetbalprimeur",
-   "link": "https://www.voetbalprimeur.nl/nieuws/2163531/arne-slot-onthult-verhaal-achter-transfer-anis-hadj-moussa.html",
-   "published": "2026-11-27T07:19:00Z",
-   "clubs": [
-    "ajax",
-    "feyenoord"
-   ],
-   "player": null
-  },
-  {
-   "id": "978c25e3c1f6",
-   "title": "FC Twente trekt dubieuze penalty in twijfel: 'Hij tikt hem er net langs'",
-   "source": "VI",
-   "link": "https://www.vi.nl/nieuws/fc-twente-trekt-dubieuze-penalty-in-twijfel-hij-tikt-hem-er-net-langs",
-   "published": "2026-11-27T06:52:59Z",
-   "clubs": [
-    "twente"
    ],
    "player": null
   }
