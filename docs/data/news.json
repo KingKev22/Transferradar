@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T07:22:54Z",
+ "updated": "2026-12-27T15:26:43Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -107,6 +107,119 @@
   }
  ],
  "items": [
+  {
+   "id": "15732a886c4c",
+   "title": "'Ajax-buitenspeler genoemd als eventuele opvolger Nusa bij RB Leipzig'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2174464/rb-leipzig-ziet-in-gloukh-mogelijke-vervanger-nusa.html",
+   "published": "2026-12-27T15:25:23Z",
+   "clubs": [
+    "ajax"
+   ]
+  },
+  {
+   "id": "aa4088030ca5",
+   "title": "Trauner over Feyenoord-opvolgers Slot: 'Hield al wel beetje mijn hart vast'",
+   "source": "VI",
+   "link": "https://www.vi.nl/nieuws/trauner-over-feyenoord-opvolgers-slot-hield-al-wel-beetje-mijn-hart-vast",
+   "published": "2026-12-27T14:30:00Z",
+   "clubs": [
+    "feyenoord"
+   ]
+  },
+  {
+   "id": "c35f35a8327c",
+   "title": "Liverpool of PSV? Topscorer van de Eredivisie krijgt duidelijk transferadvies",
+   "source": "FCUpdate",
+   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/thom-van-bergen-transfer-fc-groningen-nijland-bod-10-miljoen",
+   "published": "2026-12-27T14:28:58Z",
+   "clubs": [
+    "psv"
+   ]
+  },
+  {
+   "id": "79e729950876",
+   "title": "'PSV dient nieuw verhoogd bod in bij Napoli voor De Bruyne'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2174448/psv-verhoogt-bod-op-de-bruyne-transfer-komt-dichterbij.html",
+   "published": "2026-12-27T14:16:13Z",
+   "clubs": [
+    "psv"
+   ]
+  },
+  {
+   "id": "120377908ccd",
+   "title": "Feyenoord moet vrezen voor lastige transferwinter: 'De mogelijkheden zijn beperkt'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2174435/feyenoord-werkt-deze-winter-met-beperkte-middelen.html",
+   "published": "2026-12-27T13:35:56Z",
+   "clubs": [
+    "feyenoord"
+   ]
+  },
+  {
+   "id": "32943e62aa01",
+   "title": "'Feyenoord legt bod op tafel voor Braziliaans 'PSV-target': vraagprijs bekend'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2174428/feyenoord-legt-bod-op-tafel-voor-psv-target-goncalves.html",
+   "published": "2026-12-27T13:08:01Z",
+   "clubs": [
+    "psv",
+    "feyenoord"
+   ]
+  },
+  {
+   "id": "1af71192d912",
+   "title": "Pascal Jansen geen eerste keus bij Feyenoord: club probeerde deal te kapen",
+   "source": "FCUpdate",
+   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/feyenoord-dick-schreuder-sporting-kansas-city-overstap-krabbendam-pascal",
+   "published": "2026-12-27T11:30:48Z",
+   "clubs": [
+    "feyenoord"
+   ]
+  },
+  {
+   "id": "892142e90b55",
+   "title": "PSV dreigt mis te grijpen, SC Cambuur kan transferrecord verpulveren met Hamache",
+   "source": "FCUpdate",
+   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/sc-cambuur-ilyes-hamache-villarreal-transfer-zes-miljoen-psv",
+   "published": "2026-12-27T11:08:36Z",
+   "clubs": [
+    "psv",
+    "cambuur"
+   ]
+  },
+  {
+   "id": "ff8bf2e52a03",
+   "title": "Napoli hervat training na kerst zonder beoogde PSV-aanwinst Kevin De Bruyne",
+   "source": "De Telegraaf",
+   "link": "https://www.telegraaf.nl/sport/voetbal/napoli-hervat-training-na-kerst-zonder-beoogde-psv-aanwinst-kevin-de-bruyne/166768226.html",
+   "published": "2026-12-27T11:01:44Z",
+   "clubs": [
+    "psv"
+   ]
+  },
+  {
+   "id": "13cded11ed46",
+   "title": "PSV dreigt naast Ilyes Hamache te grijpen: recordtransfer in de maak bij SC Cambuur",
+   "source": "De Telegraaf",
+   "link": "https://www.telegraaf.nl/sport/voetbal/psv-dreigt-naast-ilyes-hamache-te-grijpen-recordtransfer-in-de-maak-bij-sc-cambuur/166765182.html",
+   "published": "2026-12-27T09:31:00Z",
+   "clubs": [
+    "psv",
+    "cambuur"
+   ]
+  },
+  {
+   "id": "b8d753ba3371",
+   "title": "Kink in de kabel bij mogelijke terugkeer van Noa Lang naar Ajax",
+   "source": "FCUpdate",
+   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/ajax-noa-lang-huurdeal-napoli-transfer-winterse-terugkeer-eredivisie",
+   "published": "2026-12-27T09:15:59Z",
+   "clubs": [
+    "ajax"
+   ]
+  },
   {
    "id": "93d886796a59",
    "title": "Kenneth Taylor merkt na vertrek bij Ajax groot verschil: ‘Ik vind dat we dat in Nederland te weinig doen’",
@@ -2742,6 +2855,16 @@
     "cambuur"
    ],
    "player": null
+  },
+  {
+   "id": "96fb075163c3",
+   "title": "Live | Transferupdates | PSV dreigt strijd om Hamache te verliezen van Villarreal",
+   "source": "NU.nl",
+   "link": "https://www.nu.nl/voetbal/6420386/transferupdates-psv-dreigt-strijd-om-hamache-te-verliezen-van-villarreal.html",
+   "published": "2026-12-18T18:01:46Z",
+   "clubs": [
+    "psv"
+   ]
   },
   {
    "id": "cd77cfc309f2",
@@ -8948,100 +9071,6 @@
     },
     "qid": "Q357984"
    }
-  },
-  {
-   "id": "439c44ada37a",
-   "title": "Nieuws uit Rotterdam-Zuid: Feyenoord presenteert nieuwe voorzitter van RvC",
-   "source": "Voetbalprimeur",
-   "link": "https://www.voetbalprimeur.nl/nieuws/2163699/nieuws-uit-rotterdam-zuid-eelco-blok-volgt-toon-van-bodegom-als-voorzitter-rvc.html",
-   "published": "2026-11-27T13:14:02Z",
-   "clubs": [
-    "feyenoord"
-   ],
-   "player": null
-  },
-  {
-   "id": "23f82f832cff",
-   "title": "TransferTalk | Feyenoord en Schaken bereiken akkoord over verlenging, IJsselmeervogels haalt oud-trainer Sparta",
-   "source": "AD",
-   "link": "https://www.ad.nl/voetbal/transfertalk-feyenoord-en-schaken-bereiken-akkoord-over-verlenging-ijsselmeervogels-haalt-oud-trainer-sparta~abfbf81f/",
-   "published": "2026-11-27T11:40:00Z",
-   "clubs": [
-    "feyenoord",
-    "sparta"
-   ],
-   "player": null
-  },
-  {
-   "id": "93d0aba984de",
-   "title": "Feyenoord en Jerayno Schaken (17) hebben principeakkoord over contractverlenging: ’Ik ben enorm dankbaar’",
-   "source": "De Telegraaf",
-   "link": "https://www.telegraaf.nl/sport/voetbal/feyenoord-en-jerayno-schaken-17-hebben-principeakkoord-over-contractverlenging-ik-ben-enorm-dankbaar/165197919.html",
-   "published": "2026-11-27T10:51:18Z",
-   "clubs": [
-    "feyenoord"
-   ],
-   "player": {
-    "name": "Jerayno Schaken",
-    "qid": "Q141315971",
-    "photo": null
-   }
-  },
-  {
-   "id": "1807231c5d33",
-   "title": "Feyenoord en Schaken akkoord over contractverlenging",
-   "source": "VI",
-   "link": "https://www.vi.nl/nieuws/feyenoord-en-schaken-akkoord-over-contractverlenging",
-   "published": "2026-11-27T10:28:38Z",
-   "clubs": [
-    "feyenoord"
-   ],
-   "player": null
-  },
-  {
-   "id": "81e6809343a2",
-   "title": "Heerenveen verlengt met technische man: 'Gezamenlijke koers richting Europa'",
-   "source": "Voetbalprimeur",
-   "link": "https://www.voetbalprimeur.nl/nieuws/2163605/johan-hansma-verlengt-tot-medio-2029-als-technisch-directeur-van-sc-heerenveen.html",
-   "published": "2026-11-27T10:19:00Z",
-   "clubs": [
-    "heerenveen"
-   ],
-   "player": null
-  },
-  {
-   "id": "dcff6c9507e6",
-   "title": "Feyenoord slaat slag met nieuwe deal voor toptalent: 'Heel blij en trots'",
-   "source": "Voetbalprimeur",
-   "link": "https://www.voetbalprimeur.nl/nieuws/2163624/jerayno-schaken-gaat-contract-bij-feyenoord-verlengen.html",
-   "published": "2026-11-27T10:08:00Z",
-   "clubs": [
-    "feyenoord"
-   ],
-   "player": null
-  },
-  {
-   "id": "91351f927ac6",
-   "title": "Kans dat geschorste Thomas tegen Twente terugkeert bij NEC is 'moeilijk verhaal'",
-   "source": "VI",
-   "link": "https://www.vi.nl/video/kans-dat-geschorste-thomas-zondag-terugkeert-bij-nec-is-klein-moeilijk-verhaal",
-   "published": "2026-11-27T09:27:19Z",
-   "clubs": [
-    "twente",
-    "nec"
-   ],
-   "player": null
-  },
-  {
-   "id": "db042373c42d",
-   "title": "Technisch directeur Hansma verlengt bij Heerenveen: 'Europees voetbal bereiken'",
-   "source": "VI",
-   "link": "https://www.vi.nl/nieuws/technisch-directeur-hansma-verlengt-bij-heerenveen-europees-voetbal-bereiken",
-   "published": "2026-11-27T09:16:42Z",
-   "clubs": [
-    "heerenveen"
-   ],
-   "player": null
   }
  ]
 }
