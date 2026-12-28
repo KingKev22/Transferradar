@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T09:56:35Z",
+ "updated": "2026-12-28T20:53:30Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -107,6 +107,138 @@
   }
  ],
  "items": [
+  {
+   "id": "e697b4eb83d8",
+   "title": "'Cambuur ontvangt nóg meer miljoenen voor Hamache: transfersom valt hoger uit'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2174879/transfersom-hamache-valt-nog-hoger-uit-voor-cambuur.html",
+   "published": "2026-12-28T19:12:33Z",
+   "clubs": [
+    "cambuur"
+   ],
+   "player": null
+  },
+  {
+   "id": "e856f7402ed3",
+   "title": "Ajax mogelijk geholpen door transfer van 100 miljoen: 'Dat zou heel logisch zijn'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2174912/ajax-kan-gloukh-mogelijk-verkopen-door-transfer-van-100-miljoen.html",
+   "published": "2026-12-28T19:11:21Z",
+   "clubs": [
+    "ajax"
+   ],
+   "player": null
+  },
+  {
+   "id": "2153db657397",
+   "title": "‘Ajax kan miljoenen verdienen aan vertrek Oscar Gloukh’",
+   "source": "De Telegraaf",
+   "link": "https://www.telegraaf.nl/video/ajax-kan-miljoenen-verdienen-aan-vertrek-oscar-gloukh/166821103.html",
+   "published": "2026-12-28T18:20:00Z",
+   "clubs": [
+    "ajax"
+   ]
+  },
+  {
+   "id": "84638d7f729f",
+   "title": "Aardig oog voor linksbuitens: Cambuur breekt wéér record met de opvolger van",
+   "source": "VI",
+   "link": "https://www.vi.nl/nieuws/aardig-oog-voor-linksbuitens-cambuur-breekt-weer-record-met-de-opvolger-van",
+   "published": "2026-12-28T17:26:39Z",
+   "clubs": [
+    "cambuur"
+   ]
+  },
+  {
+   "id": "c4637afb0afb",
+   "title": "Verweij drukt transfergerucht de kop in: 'Daar is Ajax niet naar op zoek'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2174869/verweij-zet-streep-door-transfer-abdelkarim-naar-ajax.html",
+   "published": "2026-12-28T17:12:29Z",
+   "clubs": [
+    "ajax"
+   ]
+  },
+  {
+   "id": "e8eb6c4f9c09",
+   "title": "Van 200.000 naar 8,5 miljoen euro: Cambuur bevestigt recordtransfer Hamache",
+   "source": "FCUpdate",
+   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/sc-cambuur-bevestigt-recordtransfer-ilyes-hamache-naar-villarreal",
+   "published": "2026-12-28T16:12:23Z",
+   "clubs": [
+    "cambuur"
+   ]
+  },
+  {
+   "id": "ba1b6182350d",
+   "title": "Cambuur bevestigt recordtransfer: 'Een compliment voor iedereen binnen de club'",
+   "source": "VI",
+   "link": "https://www.vi.nl/nieuws/cambuur-bevestigt-recordtransfer-een-compliment-voor-iedereen-binnen-de-club",
+   "published": "2026-12-28T16:08:06Z",
+   "clubs": [
+    "cambuur"
+   ]
+  },
+  {
+   "id": "2cddebf16e02",
+   "title": "Cambuur verpulvert transferrecord: Eredivisie-parel Hamache officieel naar Spanje",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2174696/cambuur-verpulvert-transferrecord-hamache-naar-villarreal.html",
+   "published": "2026-12-28T16:08:04Z",
+   "clubs": [
+    "cambuur"
+   ]
+  },
+  {
+   "id": "d330eb2558e8",
+   "title": "Transferrecord SC Cambuur verpulverd met toptransfer van Ilyes Hamache",
+   "source": "De Telegraaf",
+   "link": "https://www.telegraaf.nl/sport/voetbal/transferrecord-sc-cambuur-verpulverd-met-toptransfer-van-ilyes-hamache/166816269.html",
+   "published": "2026-12-28T16:01:02Z",
+   "clubs": [
+    "cambuur"
+   ]
+  },
+  {
+   "id": "bb05ce056271",
+   "title": "Ajax-transfer uit 2023 duikt op in groot witwasonderzoek: agent aangeklaagd",
+   "source": "FCUpdate",
+   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/ajax-transfer-tahirovic-zaakwaarnemer-bojang-aangeklaagd-witwassen",
+   "published": "2026-12-28T14:57:47Z",
+   "clubs": [
+    "ajax"
+   ]
+  },
+  {
+   "id": "fbf34d47ab24",
+   "title": "Telegraaf doet onthulling over winterse transfer Noa Lang naar Ajax: 'Hij is...'",
+   "source": "FCUpdate",
+   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/noa-lang-winterse-terugkeer-ajax-napoli-eisen-te-hoog",
+   "published": "2026-12-28T14:23:02Z",
+   "clubs": [
+    "ajax"
+   ]
+  },
+  {
+   "id": "d5b7efa4207d",
+   "title": "Uitgaande Ajax-transfer 'heel logisch' door mogelijke megadeal van 100 miljoen euro",
+   "source": "FCUpdate",
+   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/ajax-oscar-gloukh-vertrek-mogelijk-bij-antonio-nusa-transfer-arsenal",
+   "published": "2026-12-28T13:23:30Z",
+   "clubs": [
+    "ajax"
+   ]
+  },
+  {
+   "id": "4c8f6ca70b98",
+   "title": "Ajax-speler duikt tijdens winterstop in Dubai op met Jutta Leerdam en Jake Paul",
+   "source": "FCUpdate",
+   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/sofyan-amrabat-winterstop-dubai-jutta-leerdam-jake-paul",
+   "published": "2026-12-28T12:59:05Z",
+   "clubs": [
+    "ajax"
+   ]
+  },
   {
    "id": "88eb784cc6d1",
    "title": "'Contractduur De Bruyne bij PSV bekend, 'countdown' voor done deal van start'",
@@ -9122,129 +9254,6 @@
     "ajax"
    ],
    "player": null
-  },
-  {
-   "id": "f5b6df22c7a1",
-   "title": "Uitblinker Cambuur over winterse terugkeer naar FC Utrecht: 'Nog niets gehoord'",
-   "source": "Voetbalprimeur",
-   "link": "https://www.voetbalprimeur.nl/nieuws/2164083/rafik-el-arguioui-over-mogelijke-winterse-terugkeer-naar-fc-utrecht.html",
-   "published": "2026-11-28T16:05:00Z",
-   "clubs": [
-    "utrecht",
-    "cambuur"
-   ],
-   "player": null
-  },
-  {
-   "id": "0cea23ceea0c",
-   "title": "Cambuur slaat bod op smaakmaker af: 'Zijn management wordt platgebeld'",
-   "source": "Voetbalprimeur",
-   "link": "https://www.voetbalprimeur.nl/nieuws/2164041/sc-cambuur-wijst-bod-op-ilyes-hamache-af-ondanks-buitenlandse-interesse.html",
-   "published": "2026-11-28T13:22:56Z",
-   "clubs": [
-    "cambuur"
-   ],
-   "player": null
-  },
-  {
-   "id": "52b79aa7aaeb",
-   "title": "Engelse media lyrisch over 'Ajax-flop': 'Geen wonder dat Man Utd interesse heeft'",
-   "source": "Voetbalprimeur",
-   "link": "https://www.voetbalprimeur.nl/nieuws/2164028/calvin-bassey-maakt-indruk-in-engeland-en-wekt-interesse-manchester-united.html",
-   "published": "2026-11-28T12:25:03Z",
-   "clubs": [
-    "ajax"
-   ],
-   "player": null
-  },
-  {
-   "id": "1149521f4d7e",
-   "title": "Gertjan Verbeek haalt keihard uit naar GTA 6-spelende Go Ahead-speler Thibo Baeten: ’Wat een lul-de-behanger is dat’",
-   "source": "De Telegraaf",
-   "link": "https://www.telegraaf.nl/sport/voetbal/gertjan-verbeek-haalt-keihard-uit-naar-gta-6-spelende-go-ahead-speler-thibo-baeten-wat-een-lul-de-behanger-is-dat/165247588.html",
-   "published": "2026-11-28T12:07:54Z",
-   "clubs": [
-    "gae"
-   ],
-   "player": {
-    "name": "Gertjan Verbeek",
-    "qid": "Q1094306",
-    "photo": {
-     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Gertjan_Verbeek_2012.jpg/500px-Gertjan_Verbeek_2012.jpg",
-     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Gertjan_Verbeek_2012.jpg/500px-Gertjan_Verbeek_2012.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Gertjan_Verbeek_2012.jpg",
-     "artist": "Садовников Дмитрий",
-     "license": "CC BY-SA 3.0",
-     "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
-    }
-   }
-  },
-  {
-   "id": "c145b926139b",
-   "title": "Gertjan Verbeek haalt keihard uit naar Go Ahead-speler Thibo Baeten na GTA 6-bekentenis: ’Wat een lul-de-behanger is dat’",
-   "source": "De Telegraaf",
-   "link": "https://www.telegraaf.nl/sport/voetbal/gertjan-verbeek-haalt-keihard-uit-naar-go-ahead-speler-thibo-baeten-na-gta-6-bekentenis-wat-een-lul-de-behanger-is-dat/165247588.html",
-   "published": "2026-11-28T12:07:54Z",
-   "clubs": [
-    "gae"
-   ],
-   "player": {
-    "name": "Gertjan Verbeek",
-    "photo": {
-     "artist": "Садовников Дмитрий",
-     "license": "CC BY-SA 3.0",
-     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-     "page": "https://commons.wikimedia.org/wiki/File:Gertjan_Verbeek_2012.jpg",
-     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Gertjan_Verbeek_2012.jpg/500px-Gertjan_Verbeek_2012.jpg",
-     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Gertjan_Verbeek_2012.jpg/500px-Gertjan_Verbeek_2012.jpg"
-    },
-    "qid": "Q1094306"
-   }
-  },
-  {
-   "id": "0ddbc1a0b7e9",
-   "title": "In beeld | Ajax traint dag voor Klassieker voor afgeladen 'rode' tribunes",
-   "source": "NU.nl",
-   "link": "https://www.nu.nl/voetbal/6418099/ajax-traint-dag-voor-klassieker-voor-afgeladen-rode-tribunes.html",
-   "published": "2026-11-28T12:07:02Z",
-   "clubs": [
-    "ajax"
-   ],
-   "player": null
-  },
-  {
-   "id": "9fc9b940dec1",
-   "title": "In beeld | Volle tribunes bij Ajax, Feyenoord laat zich kort zien voor Klassieker",
-   "source": "NU.nl",
-   "link": "https://www.nu.nl/voetbal/6418099/volle-tribunes-bij-ajax-feyenoord-laat-zich-kort-zien-voor-klassieker.html",
-   "published": "2026-11-28T12:07:02Z",
-   "clubs": [
-    "ajax",
-    "feyenoord"
-   ],
-   "player": null
-  },
-  {
-   "id": "c2f84a68b0bb",
-   "title": "Nieuwe ontwikkelingen rond 'PSV-target': De Bruyne nog in beeld in Eindhoven",
-   "source": "Voetbalprimeur",
-   "link": "https://www.voetbalprimeur.nl/nieuws/2163992/eindhovens-dagblad-ontkracht-interesse-jashari-de-bruyne-nog-wel-in-beeld.html",
-   "published": "2026-11-28T10:53:55Z",
-   "clubs": [
-    "psv"
-   ],
-   "player": {
-    "name": "Kevin De Bruyne",
-    "photo": {
-     "artist": "Bryan Berlin",
-     "license": "CC BY-SA 4.0",
-     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-     "page": "https://commons.wikimedia.org/wiki/File:Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_(cropped).jpg",
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/960px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg",
-     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/500px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg"
-    },
-    "qid": "Q357984"
-   }
   }
  ]
 }
