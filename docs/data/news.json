@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T01:20:17Z",
+ "updated": "2026-12-28T09:56:35Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -107,6 +107,61 @@
   }
  ],
  "items": [
+  {
+   "id": "88eb784cc6d1",
+   "title": "'Contractduur De Bruyne bij PSV bekend, 'countdown' voor done deal van start'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2174615/de-bruyne-tekent-bij-psv-tot-medio-2028.html",
+   "published": "2026-12-28T09:53:55Z",
+   "clubs": [
+    "psv"
+   ],
+   "player": null
+  },
+  {
+   "id": "95e7f294ff98",
+   "title": "'Ajax zet vol in op komst van nieuwe linksback en wil shoppen bij Serie A-koploper Lazio'",
+   "source": "FCUpdate",
+   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/ajax-wil-luca-pellegrini-lazio-linksback-winter",
+   "published": "2026-12-28T09:33:02Z",
+   "clubs": [
+    "ajax"
+   ],
+   "player": null
+  },
+  {
+   "id": "44a2721c18f1",
+   "title": "'Al Ahli activeert clausule in contract PSV-target, verhuuroptie op tafel'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2174628/goncalves-tot-medio-2028-bij-al-ahli.html",
+   "published": "2026-12-28T07:56:14Z",
+   "clubs": [
+    "psv"
+   ],
+   "player": null
+  },
+  {
+   "id": "03a5c6f18eee",
+   "title": "De Bruyne hard op weg naar PSV: contractdetails over deal bekend",
+   "source": "FCUpdate",
+   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/psv-kevin-de-bruyne-transfer-napoli-akkoord-contract-2028",
+   "published": "2026-12-28T06:41:29Z",
+   "clubs": [
+    "psv"
+   ],
+   "player": {
+    "name": "Kevin De Bruyne",
+    "photo": {
+     "artist": "Bryan Berlin",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_(cropped).jpg",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/960px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/500px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg"
+    },
+    "qid": "Q357984"
+   }
+  },
   {
    "id": "a6bc5a8d8a8c",
    "title": "'Hij is nooit serieus in beeld geweest om Schreuder op te volgen bij NEC'",
@@ -9189,36 +9244,6 @@
      "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/500px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg"
     },
     "qid": "Q357984"
-   }
-  },
-  {
-   "id": "bb704bd94c8c",
-   "title": "Terugkeer Paul Wanner komt als geroepen voor PSV-trainer Peter Bosz: middenvelder spot met fysieke wetten",
-   "source": "De Telegraaf",
-   "link": "https://www.telegraaf.nl/sport/voetbal/terugkeer-paul-wanner-komt-als-geroepen-voor-psv-trainer-peter-bosz-middenvelder-spot-met-fysieke-wetten/165241853.html",
-   "published": "2026-11-28T08:01:00Z",
-   "clubs": [
-    "psv"
-   ],
-   "player": {
-    "name": "Peter Bosz",
-    "qid": "Q1029982",
-    "photo": null
-   }
-  },
-  {
-   "id": "4e3c1516c7e8",
-   "title": "Owen Wijndal nam afscheid van Ajax in groepsapp: 'Maar was hier nog niet klaar'",
-   "source": "NU.nl",
-   "link": "https://www.nu.nl/voetbal/6417950/owen-wijndal-nam-afscheid-van-ajax-in-groepsapp-maar-was-hier-nog-niet-klaar.html",
-   "published": "2026-11-28T05:02:49Z",
-   "clubs": [
-    "ajax"
-   ],
-   "player": {
-    "name": "Owen Wijndal",
-    "qid": "Q28753836",
-    "photo": null
    }
   }
  ]
