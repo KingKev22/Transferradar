@@ -11,6 +11,10 @@
   "checked": "2026-12-03T18:18:37+00:00",
   "player": null
  },
+ "aardig|cambuur": {
+  "checked": "2026-12-29T03:46:24+00:00",
+  "player": null
+ },
  "abn amro": {
   "checked": "2026-11-24T04:22:01+00:00",
   "player": null
@@ -739,6 +743,10 @@
   "checked": "2026-12-01T19:08:42+00:00",
   "player": null
  },
+ "dubai|ajax": {
+  "checked": "2026-12-29T03:46:36+00:00",
+  "player": null
+ },
  "duitser christian titz": {
   "checked": "2026-12-27T20:45:25+00:00",
   "player": null
@@ -761,6 +769,10 @@
  },
  "eerste|nec": {
   "checked": "2026-12-26T16:31:15+00:00",
+  "player": null
+ },
+ "egypte|telstar": {
+  "checked": "2026-12-29T03:46:18+00:00",
   "player": null
  },
  "eindhovenaren|psv": {
@@ -1198,6 +1210,10 @@
   "checked": "2026-12-13T16:26:22+00:00",
   "player": null
  },
+ "hebben|utrecht": {
+  "checked": "2026-12-29T03:46:14+00:00",
+  "player": null
+ },
  "heb|feyenoord": {
   "checked": "2026-12-24T02:44:09+00:00",
   "player": null
@@ -1373,6 +1389,10 @@
   "checked": "2026-12-15T23:39:21+00:00",
   "player": null
  },
+ "jake paul": {
+  "checked": "2026-12-29T03:46:33+00:00",
+  "player": null
+ },
  "jan joost van gangelen": {
   "checked": "2026-12-13T23:21:35+00:00",
   "player": null
@@ -1460,6 +1480,10 @@
  },
  "juste|feyenoord": {
   "checked": "2026-12-01T00:09:01+00:00",
+  "player": null
+ },
+ "jutta leerdam": {
+  "checked": "2026-12-29T03:46:30+00:00",
   "player": null
  },
  "kaio cesar": {
@@ -2124,6 +2148,21 @@
   "checked": "2026-12-09T15:08:26+00:00",
   "player": null
  },
+ "oscar gloukh": {
+  "checked": "2026-12-29T03:46:22+00:00",
+  "player": {
+   "name": "Oscar Gloukh",
+   "photo": {
+    "artist": "Werner100359",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:FC_Salzburg_vs._Dynamo_Kyiv_(2024-08-27_CL-Qualifikation)_111_(cropped_v1).jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/FC_Salzburg_vs._Dynamo_Kyiv_%282024-08-27_CL-Qualifikation%29_111_%28cropped_v1%29.jpg/960px-FC_Salzburg_vs._Dynamo_Kyiv_%282024-08-27_CL-Qualifikation%29_111_%28cropped_v1%29.jpg",
+    "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/FC_Salzburg_vs._Dynamo_Kyiv_%282024-08-27_CL-Qualifikation%29_111_%28cropped_v1%29.jpg/500px-FC_Salzburg_vs._Dynamo_Kyiv_%282024-08-27_CL-Qualifikation%29_111_%28cropped_v1%29.jpg"
+   },
+   "qid": "Q111588237"
+  }
+ },
  "ouazane|ajax": {
   "checked": "2026-12-04T19:35:11+00:00",
   "player": null
@@ -2291,6 +2330,10 @@
  },
  "programma|feyenoord,psv": {
   "checked": "2026-12-21T05:52:50+00:00",
+  "player": null
+ },
+ "promotieheld|telstar": {
+  "checked": "2026-12-29T03:46:15+00:00",
   "player": null
  },
  "psv telstar|ajax,psv": {
@@ -2799,6 +2842,10 @@
   "checked": "2026-11-19T01:36:46+00:00",
   "player": null
  },
+ "transferrecord sc": {
+  "checked": "2026-12-29T03:46:26+00:00",
+  "player": null
+ },
  "transferupdates|ajax": {
   "checked": "2026-12-18T21:13:32+00:00",
   "player": null
@@ -2857,6 +2904,10 @@
  },
  "uitblinker|cambuur,utrecht": {
   "checked": "2026-11-28T23:00:38+00:00",
+  "player": null
+ },
+ "uitgaande|ajax": {
+  "checked": "2026-12-29T03:46:28+00:00",
   "player": null
  },
  "uitgedund|fortuna": {
@@ -3000,6 +3051,10 @@
  },
  "verbeek|twente": {
   "checked": "2026-12-08T11:20:24+00:00",
+  "player": null
+ },
+ "verbeek|utrecht": {
+  "checked": "2026-12-29T03:46:11+00:00",
   "player": null
  },
  "vermoedelijke|feyenoord": {

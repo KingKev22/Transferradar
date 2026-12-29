@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T20:53:30Z",
+ "updated": "2026-12-29T03:46:06Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -108,6 +108,39 @@
  ],
  "items": [
   {
+   "id": "3c68a5839466",
+   "title": "Verbeek kraakt transferbeleid FC Utrecht: 'Hebben zich daar echt op verkeken'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2174934/verbeek-kritisch-op-de-eerste-seizoenshelft-van-fc-utrecht.html",
+   "published": "2026-12-28T21:55:15Z",
+   "clubs": [
+    "utrecht"
+   ],
+   "player": {
+    "name": "Gertjan Verbeek",
+    "photo": {
+     "artist": "Садовников Дмитрий",
+     "license": "CC BY-SA 3.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Gertjan_Verbeek_2012.jpg",
+     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Gertjan_Verbeek_2012.jpg/500px-Gertjan_Verbeek_2012.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Gertjan_Verbeek_2012.jpg/500px-Gertjan_Verbeek_2012.jpg"
+    },
+    "qid": "Q1094306"
+   }
+  },
+  {
+   "id": "6bd3364b286f",
+   "title": "'Promotieheld Telstar verscheurt contract in Egypte en wil terug naar Nederland'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2174861/kaandorp-vertrekt-uit-egypte-en-kan-terugkeren-naar-nederland.html",
+   "published": "2026-12-28T21:35:05Z",
+   "clubs": [
+    "telstar"
+   ],
+   "player": null
+  },
+  {
    "id": "e697b4eb83d8",
    "title": "'Cambuur ontvangt nóg meer miljoenen voor Hamache: transfersom valt hoger uit'",
    "source": "Voetbalprimeur",
@@ -137,7 +170,19 @@
    "published": "2026-12-28T18:20:00Z",
    "clubs": [
     "ajax"
-   ]
+   ],
+   "player": {
+    "name": "Oscar Gloukh",
+    "qid": "Q111588237",
+    "photo": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/FC_Salzburg_vs._Dynamo_Kyiv_%282024-08-27_CL-Qualifikation%29_111_%28cropped_v1%29.jpg/960px-FC_Salzburg_vs._Dynamo_Kyiv_%282024-08-27_CL-Qualifikation%29_111_%28cropped_v1%29.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/FC_Salzburg_vs._Dynamo_Kyiv_%282024-08-27_CL-Qualifikation%29_111_%28cropped_v1%29.jpg/500px-FC_Salzburg_vs._Dynamo_Kyiv_%282024-08-27_CL-Qualifikation%29_111_%28cropped_v1%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:FC_Salzburg_vs._Dynamo_Kyiv_(2024-08-27_CL-Qualifikation)_111_(cropped_v1).jpg",
+     "artist": "Werner100359",
+     "license": "CC BY 4.0",
+     "license_url": "https://creativecommons.org/licenses/by/4.0"
+    }
+   }
   },
   {
    "id": "84638d7f729f",
@@ -147,7 +192,8 @@
    "published": "2026-12-28T17:26:39Z",
    "clubs": [
     "cambuur"
-   ]
+   ],
+   "player": null
   },
   {
    "id": "c4637afb0afb",
@@ -157,7 +203,8 @@
    "published": "2026-12-28T17:12:29Z",
    "clubs": [
     "ajax"
-   ]
+   ],
+   "player": null
   },
   {
    "id": "e8eb6c4f9c09",
@@ -167,7 +214,8 @@
    "published": "2026-12-28T16:12:23Z",
    "clubs": [
     "cambuur"
-   ]
+   ],
+   "player": null
   },
   {
    "id": "ba1b6182350d",
@@ -177,7 +225,8 @@
    "published": "2026-12-28T16:08:06Z",
    "clubs": [
     "cambuur"
-   ]
+   ],
+   "player": null
   },
   {
    "id": "2cddebf16e02",
@@ -187,7 +236,8 @@
    "published": "2026-12-28T16:08:04Z",
    "clubs": [
     "cambuur"
-   ]
+   ],
+   "player": null
   },
   {
    "id": "d330eb2558e8",
@@ -197,7 +247,12 @@
    "published": "2026-12-28T16:01:02Z",
    "clubs": [
     "cambuur"
-   ]
+   ],
+   "player": {
+    "name": "Ilyes Hamache",
+    "photo": null,
+    "qid": "Q108649631"
+   }
   },
   {
    "id": "bb05ce056271",
@@ -207,7 +262,8 @@
    "published": "2026-12-28T14:57:47Z",
    "clubs": [
     "ajax"
-   ]
+   ],
+   "player": null
   },
   {
    "id": "fbf34d47ab24",
@@ -217,7 +273,19 @@
    "published": "2026-12-28T14:23:02Z",
    "clubs": [
     "ajax"
-   ]
+   ],
+   "player": {
+    "name": "Noa Lang",
+    "photo": {
+     "artist": "Steindy (talk) 23:03, 30 March 2017 (UTC)",
+     "license": "CC BY 3.0",
+     "license_url": "https://creativecommons.org/licenses/by/3.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Austria_U-18_vs._Netherlands_U-18_2017-03-23_(094).jpg",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Austria_U-18_vs._Netherlands_U-18_2017-03-23_%28094%29.jpg/960px-Austria_U-18_vs._Netherlands_U-18_2017-03-23_%28094%29.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Austria_U-18_vs._Netherlands_U-18_2017-03-23_%28094%29.jpg/500px-Austria_U-18_vs._Netherlands_U-18_2017-03-23_%28094%29.jpg"
+    },
+    "qid": "Q29441778"
+   }
   },
   {
    "id": "d5b7efa4207d",
@@ -227,7 +295,8 @@
    "published": "2026-12-28T13:23:30Z",
    "clubs": [
     "ajax"
-   ]
+   ],
+   "player": null
   },
   {
    "id": "4c8f6ca70b98",
@@ -237,7 +306,8 @@
    "published": "2026-12-28T12:59:05Z",
    "clubs": [
     "ajax"
-   ]
+   ],
+   "player": null
   },
   {
    "id": "88eb784cc6d1",
@@ -9239,17 +9309,6 @@
    "source": "Voetbalprimeur",
    "link": "https://www.voetbalprimeur.nl/videos/2164002/feyenoord-fans-niet-eensgezind-over-ajacied-julian-brandt-die-man-is-oud.html",
    "published": "2026-11-29T09:45:00Z",
-   "clubs": [
-    "ajax"
-   ],
-   "player": null
-  },
-  {
-   "id": "c8b35eb6f13f",
-   "title": "Ajacieden moeten niks weten van Feyenoroders in een Ajax-shirt: 'Geen versterking'",
-   "source": "Voetbalprimeur",
-   "link": "https://www.voetbalprimeur.nl/videos/2163993/de-ajax-fans-zouden-alleen-anis-hadj-moussa-van-feyenoord-willen-overnemen.html",
-   "published": "2026-11-29T07:10:00Z",
    "clubs": [
     "ajax"
    ],
