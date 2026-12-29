@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T03:46:06Z",
+ "updated": "2026-12-29T12:46:02Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -107,6 +107,157 @@
   }
  ],
  "items": [
+  {
+   "id": "bd8788f16279",
+   "title": "'Transfernieuws uit Friesland: Heerenveen mikt op versterking voor één positie'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2175078/ado-den-haag-toont-interesse-in-sc-heerenveen-verdediger-darling-bladi.html",
+   "published": "2026-12-29T12:23:00Z",
+   "clubs": [
+    "heerenveen"
+   ]
+  },
+  {
+   "id": "c4a70e3c1a6f",
+   "title": "'Witte rook aanstaande: Heerenveen en Veldman naderen akkoord, details bekend'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2175046/sc-heerenveen-en-robin-veldman-naderen-akkoord-over-nieuw-contract.html",
+   "published": "2026-12-29T11:56:13Z",
+   "clubs": [
+    "heerenveen"
+   ]
+  },
+  {
+   "id": "403d84794adc",
+   "title": "'Eigenlijk heeft Feyenoord met Jansen een kloon van Van Bronckhorst aangetrokken'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2175035/borst-noemt-kersvers-feyenoord-trainer-pascal-jansen-kloon-van-van-bronckhorst.html",
+   "published": "2026-12-29T11:52:25Z",
+   "clubs": [
+    "feyenoord"
+   ]
+  },
+  {
+   "id": "7b6f6dbb3d1a",
+   "title": "Eusebio juicht Ajax-transfer toe bij Barcelona: \"Het is een goed idee\"",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2175062/eusebio-juicht-ajax-transfer-toe-voor-abdelkarim.html",
+   "published": "2026-12-29T11:32:40Z",
+   "clubs": [
+    "ajax"
+   ]
+  },
+  {
+   "id": "752d4bce5043",
+   "title": "Ajax-transfer Tahirovic onderdeel Zweeds fraudeonderzoek naar zaakwaarnemers",
+   "source": "NU.nl",
+   "link": "https://www.nu.nl/voetbal/6421242/ajax-transfer-tahirovic-onderdeel-zweeds-fraudeonderzoek-naar-zaakwaarnemers.html",
+   "published": "2026-12-29T11:08:31Z",
+   "clubs": [
+    "ajax"
+   ]
+  },
+  {
+   "id": "5e618ef0e318",
+   "title": "'Dit was beste transfer van kalenderjaar 2026, PSV zat ook achter hem aan'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/videos/2175043/donedeal-van-voetbalprimeur-bespreekt-beste-transfers-van-2026.html",
+   "published": "2026-12-29T10:40:00Z",
+   "clubs": [
+    "psv"
+   ]
+  },
+  {
+   "id": "88e5d024be51",
+   "title": "Zweden in de ban van grootschalig fraudeonderzoek: ook Ajax-transfer ligt onder de loep",
+   "source": "De Telegraaf",
+   "link": "https://www.telegraaf.nl/sport/voetbal/zweden-in-de-ban-van-grootschalig-fraudeonderzoek-ook-ajax-transfer-ligt-onder-de-loep/166837139.html",
+   "published": "2026-12-29T10:37:20Z",
+   "clubs": [
+    "ajax"
+   ]
+  },
+  {
+   "id": "617d287ba023",
+   "title": "Ouaissa had PSV-transfer al uit zijn hoofd gezet: 'Bij mijn familie brak ik'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2175041/ouaissa-openhartig-over-emotionele-psv-transfer.html",
+   "published": "2026-12-29T10:33:11Z",
+   "clubs": [
+    "psv"
+   ]
+  },
+  {
+   "id": "bbac77330266",
+   "title": "'Feyenoord en FC Twente maken interesse kenbaar in oude Eredivisie-assistkoning'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2175033/feyenoord-en-fc-twente-hebben-interesse-in-antman.html",
+   "published": "2026-12-29T10:10:57Z",
+   "clubs": [
+    "feyenoord",
+    "twente"
+   ]
+  },
+  {
+   "id": "a3373cd31109",
+   "title": "'Ajax-aanwinst Viktor Tsygankov hakt knoop door over vertrek in winterstop'",
+   "source": "FCUpdate",
+   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/viktor-tsygankov-blijft-deze-winter-bij-ajax",
+   "published": "2026-12-29T09:42:02Z",
+   "clubs": [
+    "ajax"
+   ]
+  },
+  {
+   "id": "a0d898890f19",
+   "title": "Tsygankov neemt duidelijk besluit over toekomst bij Ajax na transfergeruchten",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2175017/viktor-tsygankov-gaat-deze-winter-niet-weg-bij-ajax.html",
+   "published": "2026-12-29T09:35:00Z",
+   "clubs": [
+    "ajax"
+   ]
+  },
+  {
+   "id": "07abc8d2a140",
+   "title": "Ajax-transfer onder de loep genomen in grootschalig Zweeds fraudeonderzoek",
+   "source": "VI",
+   "link": "https://www.vi.nl/nieuws/ajax-transfer-onder-de-loep-genomen-in-grootschalig-zweeds-fraudeonderzoek",
+   "published": "2026-12-29T07:50:58Z",
+   "clubs": [
+    "ajax"
+   ]
+  },
+  {
+   "id": "14a120ed46bd",
+   "title": "Pascal Jansen nieuwe trainer Feyenoord: de pro's en contra's op een rij",
+   "source": "VI",
+   "link": "https://www.vi.nl/pro/pascal-jansen-nieuwe-trainer-feyenoord-de-pro-s-en-contra-s-op-een-rij",
+   "published": "2026-12-29T07:08:57Z",
+   "clubs": [
+    "feyenoord"
+   ]
+  },
+  {
+   "id": "793f71540170",
+   "title": "Ajax twijfelt over winterse linksback na blessureproblemen: wel of geen versterking?",
+   "source": "FCUpdate",
+   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/ajax-winterse-linksback-pellegrini-blessures-owen-wijndal-caio-henrique",
+   "published": "2026-12-29T06:55:02Z",
+   "clubs": [
+    "ajax"
+   ]
+  },
+  {
+   "id": "20c7fd5ef8bf",
+   "title": "Feyenoord komt met duidelijke reactie na openingsbod op Hadj Moussa",
+   "source": "FCUpdate",
+   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/feyenoord-hadj-moussa-besiktas-bod-25-miljoen-afgewezen",
+   "published": "2026-12-29T06:39:46Z",
+   "clubs": [
+    "feyenoord"
+   ]
+  },
   {
    "id": "3c68a5839466",
    "title": "Verbeek kraakt transferbeleid FC Utrecht: 'Hebben zich daar echt op verkeken'",
@@ -9066,251 +9217,6 @@
    "published": "2026-11-30T14:24:19Z",
    "clubs": [
     "psv"
-   ],
-   "player": null
-  },
-  {
-   "id": "daab458b006f",
-   "title": "'Ajax denkt aan viervoudig Argentijns international als opvolger Ter Stegen'",
-   "source": "Voetbalprimeur",
-   "link": "https://www.voetbalprimeur.nl/nieuws/2164830/ajax-denkt-aan-argentijn-juan-musso-als-opvolger-van-ter-stegen.html",
-   "published": "2026-11-30T13:53:08Z",
-   "clubs": [
-    "ajax"
-   ],
-   "player": {
-    "name": "Marc-André ter Stegen",
-    "photo": {
-     "artist": "Government of Catalonia",
-     "license": "CC0",
-     "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-     "page": "https://commons.wikimedia.org/wiki/File:Marc-Andre_Ter_Stegen_ACCI_FCBARCELONA_Turisme_Catalunya_gira_pretemporada_CATPRESS.jpg",
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Marc-Andre_Ter_Stegen_ACCI_FCBARCELONA_Turisme_Catalunya_gira_pretemporada_CATPRESS.jpg/960px-Marc-Andre_Ter_Stegen_ACCI_FCBARCELONA_Turisme_Catalunya_gira_pretemporada_CATPRESS.jpg",
-     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Marc-Andre_Ter_Stegen_ACCI_FCBARCELONA_Turisme_Catalunya_gira_pretemporada_CATPRESS.jpg/500px-Marc-Andre_Ter_Stegen_ACCI_FCBARCELONA_Turisme_Catalunya_gira_pretemporada_CATPRESS.jpg"
-    },
-    "qid": "Q160472"
-   }
-  },
-  {
-   "id": "6f3c55fabc4f",
-   "title": "Kwakman dringt aan op AZ-transfer: 'Ik begrijp volledig waarom ze hem willen'",
-   "source": "Voetbalprimeur",
-   "link": "https://www.voetbalprimeur.nl/nieuws/2164655/ik-snap-volledig-dat-az-thom-van-bergen-wil.html",
-   "published": "2026-11-30T08:59:12Z",
-   "clubs": [
-    "az"
-   ],
-   "player": {
-    "name": "Kees Kwakman",
-    "photo": {
-     "artist": "Rickazio",
-     "license": "CC BY-SA 3.0",
-     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-     "page": "https://commons.wikimedia.org/wiki/File:Keeskwakman11.jpg",
-     "src": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Keeskwakman11.jpg",
-     "src_small": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Keeskwakman11.jpg"
-    },
-    "qid": "Q218048"
-   }
-  },
-  {
-   "id": "d6406981ff45",
-   "title": "Schreuder dringt aan op winterse versterkingen bij NEC: 'Niet goed genoeg'",
-   "source": "Voetbalprimeur",
-   "link": "https://www.voetbalprimeur.nl/nieuws/2164616/schreuder-dringt-aan-op-versterkingen-bij-nec.html",
-   "published": "2026-11-30T08:09:22Z",
-   "clubs": [
-    "nec"
-   ],
-   "player": null
-  },
-  {
-   "id": "c1c3de663cfe",
-   "title": "PSV wacht drukke transferwinter: 'Club denkt na over verkoop Pepi bij goed bod'",
-   "source": "Voetbalprimeur",
-   "link": "https://www.voetbalprimeur.nl/nieuws/2164631/pepi-is-niet-opgegeven-maar-psv-zal-nadenken-over-verkoop.html",
-   "published": "2026-11-30T07:54:32Z",
-   "clubs": [
-    "psv"
-   ],
-   "player": {
-    "name": "Ricardo Pepi",
-    "qid": "Q62597239",
-    "photo": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Ricardo_Pepi_Australia_v_USA_19_June_2026-51_%28cropped%29.jpg/960px-Ricardo_Pepi_Australia_v_USA_19_June_2026-51_%28cropped%29.jpg",
-     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Ricardo_Pepi_Australia_v_USA_19_June_2026-51_%28cropped%29.jpg/500px-Ricardo_Pepi_Australia_v_USA_19_June_2026-51_%28cropped%29.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Ricardo_Pepi_Australia_v_USA_19_June_2026-51_(cropped).jpg",
-     "artist": "Bryan Berlin",
-     "license": "CC BY-SA 4.0",
-     "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
-    }
-   }
-  },
-  {
-   "id": "906087dd55d7",
-   "title": "Kwakman ziet dé perfecte aanwinst voor AZ: 'Precies wat ze nodig hebben'",
-   "source": "VI",
-   "link": "https://www.vi.nl/nieuws/kwakman-ziet-de-perfecte-aanwinst-voor-az-precies-wat-ze-nodig-hebben",
-   "published": "2026-11-29T22:35:15Z",
-   "clubs": [
-    "az"
-   ],
-   "player": {
-    "name": "Kees Kwakman",
-    "qid": "Q218048",
-    "photo": {
-     "src": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Keeskwakman11.jpg",
-     "src_small": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Keeskwakman11.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Keeskwakman11.jpg",
-     "artist": "Rickazio",
-     "license": "CC BY-SA 3.0",
-     "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
-    }
-   }
-  },
-  {
-   "id": "3476a963143e",
-   "title": "Perez haalt hard uit naar Feyenoord-schlemiel: 'Algehele niveau was rampzalig'",
-   "source": "Voetbalprimeur",
-   "link": "https://www.voetbalprimeur.nl/nieuws/2164574/perez-haalt-uit-naar-feyenoorder-ferri-als-een-amateur.html",
-   "published": "2026-11-29T22:06:00Z",
-   "clubs": [
-    "feyenoord"
-   ],
-   "player": {
-    "name": "Kenneth Pérez",
-    "qid": "Q525400",
-    "photo": {
-     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Kenneth_Perez.jpg/500px-Kenneth_Perez.jpg",
-     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Kenneth_Perez.jpg/500px-Kenneth_Perez.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Kenneth_Perez.jpg",
-     "artist": "Paul Blank",
-     "license": "CC BY 2.5",
-     "license_url": "https://creativecommons.org/licenses/by/2.5"
-    }
-   }
-  },
-  {
-   "id": "5071eda015c7",
-   "title": "Kieft haalt uit na Feyenoord - Ajax: 'Die twee speelden ver onder niveau'",
-   "source": "Voetbalprimeur",
-   "link": "https://www.voetbalprimeur.nl/nieuws/2164504/kieft-haalt-hard-uit-na-feyenoord-ajax.html",
-   "published": "2026-11-29T19:07:03Z",
-   "clubs": [
-    "ajax",
-    "feyenoord"
-   ],
-   "player": null
-  },
-  {
-   "id": "7460b0680323",
-   "title": "Samenvatting: FC Utrecht trekt in doelpuntenfestijn tegen ADO aan langste eind",
-   "source": "VI",
-   "link": "https://www.vi.nl/video/samenvatting-fc-utrecht-trekt-in-doelpuntenfestijn-tegen-ado-aan-langste-eind",
-   "published": "2026-11-29T19:00:00Z",
-   "clubs": [
-    "utrecht",
-    "ado"
-   ],
-   "player": null
-  },
-  {
-   "id": "97e74a38f964",
-   "title": "Ajax-sterkhouder trekt boetekleed aan na De Klassieker: 'Ik was verrast dat...'",
-   "source": "Voetbalprimeur",
-   "link": "https://www.voetbalprimeur.nl/nieuws/2164446/brandt-baalt-van-cruciale-fout-tegen-feyenoord.html",
-   "published": "2026-11-29T16:54:53Z",
-   "clubs": [
-    "ajax"
-   ],
-   "player": null
-  },
-  {
-   "id": "7bf992df10c5",
-   "title": "Ajax-sterkhouder trekt harde conclusie na De Klassieker: 'We zakten door het ijs'",
-   "source": "Voetbalprimeur",
-   "link": "https://www.voetbalprimeur.nl/nieuws/2164422/klaassen-trekt-harde-conclusie-na-de-klassieker.html",
-   "published": "2026-11-29T15:55:00Z",
-   "clubs": [
-    "ajax"
-   ],
-   "player": null
-  },
-  {
-   "id": "446a8626fb92",
-   "title": "Feyenoord-legioen neemt voor Klassieker afscheid van Gernot Trauner en Ayase Ueda",
-   "source": "AD",
-   "link": "https://www.ad.nl/voetbal/feyenoord-legioen-neemt-voor-klassieker-afscheid-van-gernot-trauner-en-ayase-ueda~a7c90f69/",
-   "published": "2026-11-29T13:57:23Z",
-   "clubs": [
-    "feyenoord"
-   ],
-   "player": {
-    "name": "Gernot Trauner",
-    "qid": "Q1514453",
-    "photo": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/FC_Admira_Wacker_M%C3%B6dling_vs._LASK_Linz_2018-08-12_%28060%29.jpg/960px-FC_Admira_Wacker_M%C3%B6dling_vs._LASK_Linz_2018-08-12_%28060%29.jpg",
-     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/FC_Admira_Wacker_M%C3%B6dling_vs._LASK_Linz_2018-08-12_%28060%29.jpg/500px-FC_Admira_Wacker_M%C3%B6dling_vs._LASK_Linz_2018-08-12_%28060%29.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:FC_Admira_Wacker_M%C3%B6dling_vs._LASK_Linz_2018-08-12_(060).jpg",
-     "artist": "Steindy (talk) 23:20, 4 September 2018 (UTC)",
-     "license": "CC BY-SA 4.0",
-     "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
-    }
-   }
-  },
-  {
-   "id": "9b9e3734cebb",
-   "title": "Perez haalt verschil tussen Feyenoord en Ajax aan: 'Brengen gelijk een dvd uit'",
-   "source": "Voetbalprimeur",
-   "link": "https://www.voetbalprimeur.nl/nieuws/2164338/perez-als-feyenoord-van-ajax-wint-brengen-ze-gelijk-een-dvd-uit.html",
-   "published": "2026-11-29T12:49:16Z",
-   "clubs": [
-    "ajax",
-    "feyenoord"
-   ],
-   "player": {
-    "name": "Kenneth Pérez",
-    "qid": "Q525400",
-    "photo": {
-     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Kenneth_Perez.jpg/500px-Kenneth_Perez.jpg",
-     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Kenneth_Perez.jpg/500px-Kenneth_Perez.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Kenneth_Perez.jpg",
-     "artist": "Paul Blank",
-     "license": "CC BY 2.5",
-     "license_url": "https://creativecommons.org/licenses/by/2.5"
-    }
-   }
-  },
-  {
-   "id": "f7c9e7f1e79b",
-   "title": "Ajax-aanvaller bevestigt gesprekken over transfer: 'Er is contact geweest'",
-   "source": "Voetbalprimeur",
-   "link": "https://www.voetbalprimeur.nl/nieuws/2164323/dolberg-bevestigt-gesprekken-over-ajax-exit-en-midtjylland.html",
-   "published": "2026-11-29T12:27:51Z",
-   "clubs": [
-    "ajax"
-   ],
-   "player": null
-  },
-  {
-   "id": "a15521b127d4",
-   "title": "Kraay snapt niets van Feyenoord-transfer: 'Heeft niemand dat tegen Rigaux gezegd?'",
-   "source": "Voetbalprimeur",
-   "link": "https://www.voetbalprimeur.nl/nieuws/2164309/kraay-tipt-rigaux-en-feyenoord-zul-je-niet-naar-drommel-kijken.html",
-   "published": "2026-11-29T12:00:06Z",
-   "clubs": [
-    "feyenoord"
-   ],
-   "player": null
-  },
-  {
-   "id": "328ce0db8413",
-   "title": "Feyenoorders zijn niet jaloers op de aanwinsten van Ajax: 'Die man is oud'",
-   "source": "Voetbalprimeur",
-   "link": "https://www.voetbalprimeur.nl/videos/2164002/feyenoord-fans-niet-eensgezind-over-ajacied-julian-brandt-die-man-is-oud.html",
-   "published": "2026-11-29T09:45:00Z",
-   "clubs": [
-    "ajax"
    ],
    "player": null
   }
