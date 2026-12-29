@@ -236,6 +236,10 @@
   "checked": "2026-12-16T03:59:44+00:00",
   "player": null
  },
+ "belgische|ajax": {
+  "checked": "2026-12-29T20:51:03+00:00",
+  "player": null
+ },
  "belgische|willem2": {
   "checked": "2026-12-03T18:18:20+00:00",
   "player": null
@@ -246,6 +250,10 @@
  },
  "besiktas|ajax": {
   "checked": "2026-12-18T09:49:57+00:00",
+  "player": null
+ },
+ "besiktas|feyenoord": {
+  "checked": "2026-12-29T20:51:14+00:00",
   "player": null
  },
  "beslissing|ajax": {
@@ -751,6 +759,10 @@
   "checked": "2026-12-27T20:45:25+00:00",
   "player": null
  },
+ "duitser titz": {
+  "checked": "2026-12-29T20:51:24+00:00",
+  "player": null
+ },
  "duitser|nec": {
   "checked": "2026-12-27T20:45:37+00:00",
   "player": null
@@ -773,6 +785,10 @@
  },
  "egypte|telstar": {
   "checked": "2026-12-29T03:46:18+00:00",
+  "player": null
+ },
+ "eigenlijk|feyenoord": {
+  "checked": "2026-12-29T20:51:41+00:00",
   "player": null
  },
  "eindhovenaren|psv": {
@@ -876,6 +892,21 @@
   "checked": "2026-12-26T10:17:05+00:00",
   "player": null
  },
+ "eusebio|ajax": {
+  "checked": "2026-12-29T20:51:32+00:00",
+  "player": {
+   "name": "Eusébio",
+   "photo": {
+    "artist": "Panini",
+    "license": "Public domain",
+    "license_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Eusebio_en_1973.jpg",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Eusebio_en_1973.jpg/500px-Eusebio_en_1973.jpg",
+    "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Eusebio_en_1973.jpg/500px-Eusebio_en_1973.jpg"
+   },
+   "qid": "Q162043"
+  }
+ },
  "fabrizio romano": {
   "checked": "2026-12-22T11:45:41+00:00",
   "player": null
@@ -958,6 +989,10 @@
  },
  "friese|cambuur,heerenveen": {
   "checked": "2026-12-04T19:35:23+00:00",
+  "player": null
+ },
+ "friesland|heerenveen": {
+  "checked": "2026-12-29T20:51:34+00:00",
   "player": null
  },
  "gaat|ajax": {
@@ -1155,7 +1190,7 @@
   "player": null
  },
  "hadj moussa": {
-  "checked": "2026-12-07T19:50:24+00:00",
+  "checked": "2026-12-29T20:51:06+00:00",
   "player": null
  },
  "had|cambuur,utrecht": {
@@ -1654,8 +1689,16 @@
   "checked": "2026-12-03T03:55:12+00:00",
   "player": null
  },
+ "kritiek|nec,psv": {
+  "checked": "2026-12-29T20:51:21+00:00",
+  "player": null
+ },
  "kuip|feyenoord": {
   "checked": "2026-11-22T11:58:39+00:00",
+  "player": null
+ },
+ "kunnen|feyenoord": {
+  "checked": "2026-12-29T20:51:18+00:00",
   "player": null
  },
  "kwakman|az": {
@@ -1675,6 +1718,10 @@
  },
  "la liga|twente": {
   "checked": "2026-11-26T22:16:27+00:00",
+  "player": null
+ },
+ "laat|feyenoord": {
+  "checked": "2026-12-29T20:51:11+00:00",
   "player": null
  },
  "lang|ajax": {
@@ -1954,6 +2001,10 @@
   "checked": "2026-12-07T19:50:21+00:00",
   "player": null
  },
+ "mislukt fc groningen": {
+  "checked": "2026-12-29T20:51:07+00:00",
+  "player": null
+ },
  "moet var": {
   "checked": "2026-11-22T11:58:42+00:00",
   "player": null
@@ -2020,6 +2071,10 @@
  },
  "nederlandse|twente": {
   "checked": "2026-12-18T21:13:30+00:00",
+  "player": null
+ },
+ "neem|nec,psv": {
+  "checked": "2026-12-29T20:51:23+00:00",
   "player": null
  },
  "nemanja gudelj": {
@@ -2163,6 +2218,10 @@
    "qid": "Q111588237"
   }
  },
+ "ouaissa|psv": {
+  "checked": "2026-12-29T20:51:51+00:00",
+  "player": null
+ },
  "ouazane|ajax": {
   "checked": "2026-12-04T19:35:11+00:00",
   "player": null
@@ -2181,6 +2240,10 @@
  },
  "palmeiras|ajax": {
   "checked": "2026-12-14T16:58:10+00:00",
+  "player": null
+ },
+ "paris fc": {
+  "checked": "2026-12-29T20:51:57+00:00",
   "player": null
  },
  "parool|ajax": {
@@ -2402,7 +2465,7 @@
   }
  },
  "rigaux|feyenoord": {
-  "checked": "2026-12-14T16:58:15+00:00",
+  "checked": "2026-12-29T20:51:16+00:00",
   "player": null
  },
  "robin peter": {
@@ -2411,6 +2474,14 @@
    "name": "Robin Peter",
    "photo": null,
    "qid": "Q130693618"
+  }
+ },
+ "robin veldman": {
+  "checked": "2026-12-29T20:51:26+00:00",
+  "player": {
+   "name": "Robin Veldman",
+   "photo": null,
+   "qid": "Q113733533"
   }
  },
  "roemenen|utrecht": {
@@ -2683,6 +2754,14 @@
   "checked": "2026-12-10T11:58:49+00:00",
   "player": null
  },
+ "tahirovic|ajax": {
+  "checked": "2026-12-29T20:51:43+00:00",
+  "player": {
+   "name": "Emra Tahirović",
+   "photo": null,
+   "qid": "Q1339516"
+  }
+ },
  "taylor|ajax": {
   "checked": "2026-12-13T06:25:51+00:00",
   "player": null
@@ -2882,6 +2961,10 @@
   "checked": "2026-12-27T20:45:45+00:00",
   "player": null
  },
+ "tsygankov|ajax": {
+  "checked": "2026-12-29T20:51:55+00:00",
+  "player": null
+ },
  "tunesie|feyenoord": {
   "checked": "2026-11-18T03:10:16+00:00",
   "player": null
@@ -3046,7 +3129,7 @@
   "player": null
  },
  "veldman|heerenveen": {
-  "checked": "2026-12-13T06:25:53+00:00",
+  "checked": "2026-12-29T20:51:39+00:00",
   "player": null
  },
  "verbeek|twente": {
@@ -3055,6 +3138,10 @@
  },
  "verbeek|utrecht": {
   "checked": "2026-12-29T03:46:11+00:00",
+  "player": null
+ },
+ "verenigde staten": {
+  "checked": "2026-12-29T20:51:29+00:00",
   "player": null
  },
  "vermoedelijke|feyenoord": {
@@ -3099,6 +3186,10 @@
  },
  "vi live": {
   "checked": "2026-12-12T21:29:45+00:00",
+  "player": null
+ },
+ "viktor tsygankov": {
+  "checked": "2026-12-29T20:51:53+00:00",
   "player": null
  },
  "villarreal|cambuur": {
@@ -3233,6 +3324,10 @@
   "checked": "2026-11-25T09:36:09+00:00",
   "player": null
  },
+ "witte|heerenveen": {
+  "checked": "2026-12-29T20:51:37+00:00",
+  "player": null
+ },
  "word|az": {
   "checked": "2026-12-05T23:59:44+00:00",
   "player": null
@@ -3359,8 +3454,20 @@
   "checked": "2026-12-22T19:27:22+00:00",
   "player": null
  },
+ "zweden|ajax": {
+  "checked": "2026-12-29T20:51:49+00:00",
+  "player": null
+ },
+ "zweden|groningen": {
+  "checked": "2026-12-29T20:51:09+00:00",
+  "player": null
+ },
  "zweden|nec": {
   "checked": "2026-12-26T16:31:17+00:00",
+  "player": null
+ },
+ "zweeds|ajax": {
+  "checked": "2026-12-29T20:51:46+00:00",
   "player": null
  }
 }
