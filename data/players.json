@@ -2530,6 +2530,10 @@
    "qid": "Q113733533"
   }
  },
+ "roemeens|ajax": {
+  "checked": "2026-12-30T17:45:37+00:00",
+  "player": null
+ },
  "roemenen|utrecht": {
   "checked": "2026-12-27T07:23:01+00:00",
   "player": null
@@ -2541,6 +2545,10 @@
    "photo": null,
    "qid": "Q965974"
   }
+ },
+ "romano|twente": {
+  "checked": "2026-12-30T17:45:34+00:00",
+  "player": null
  },
  "romantische|feyenoord": {
   "checked": "2026-11-24T11:12:49+00:00",

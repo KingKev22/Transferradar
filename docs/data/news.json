@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T09:31:24Z",
+ "updated": "2026-12-30T17:45:30Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -107,6 +107,172 @@
   }
  ],
  "items": [
+  {
+   "id": "9ec9891ae7be",
+   "title": "Na goede voorbereiding contractontbinding bij Feyenoord: 'Een gek moment'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2175583/stengs-blikt-terug-op-contractontbinding-bij-feyenoord.html",
+   "published": "2026-12-30T17:36:47Z",
+   "clubs": [
+    "feyenoord"
+   ],
+   "player": null
+  },
+  {
+   "id": "5a6d857eaf5a",
+   "title": "Twente verwelkomt door vele blessure transfervrije oude bekende op training",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2175578/tyronne-ebuehi-traint-mee-bij-fc-twente.html",
+   "published": "2026-12-30T17:18:33Z",
+   "clubs": [
+    "twente"
+   ],
+   "player": null
+  },
+  {
+   "id": "a3d64d40607c",
+   "title": "'FC Twente beslist over winters vertrek en transfer van Ruud Nijstad'",
+   "source": "FCUpdate",
+   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/fc-twente-ruud-nijstad-blijft-winterse-transfer-barcelona",
+   "published": "2026-12-30T17:02:03Z",
+   "clubs": [
+    "twente"
+   ],
+   "player": {
+    "name": "Ruud Nijstad",
+    "photo": {
+     "artist": "BasFCT",
+     "license": "CC0",
+     "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+     "page": "https://commons.wikimedia.org/wiki/File:Ruud_Nijstad_2025.jpg",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Ruud_Nijstad_2025.jpg/960px-Ruud_Nijstad_2025.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Ruud_Nijstad_2025.jpg/500px-Ruud_Nijstad_2025.jpg"
+    },
+    "qid": "Q136294994"
+   }
+  },
+  {
+   "id": "10fd21cf75c3",
+   "title": "Ajax-fans pessimistisch over Noa Lang-gerucht: 'Hij moet een beetje respect tonen'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/videos/2175442/ajax-fans-reageren-wisselend-op-gerucht-rond-terugkeer-noa-lang.html",
+   "published": "2026-12-30T15:55:20Z",
+   "clubs": [
+    "ajax"
+   ],
+   "player": {
+    "name": "Noa Lang",
+    "photo": {
+     "artist": "Steindy (talk) 23:03, 30 March 2017 (UTC)",
+     "license": "CC BY 3.0",
+     "license_url": "https://creativecommons.org/licenses/by/3.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Austria_U-18_vs._Netherlands_U-18_2017-03-23_(094).jpg",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Austria_U-18_vs._Netherlands_U-18_2017-03-23_%28094%29.jpg/960px-Austria_U-18_vs._Netherlands_U-18_2017-03-23_%28094%29.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Austria_U-18_vs._Netherlands_U-18_2017-03-23_%28094%29.jpg/500px-Austria_U-18_vs._Netherlands_U-18_2017-03-23_%28094%29.jpg"
+    },
+    "qid": "Q29441778"
+   }
+  },
+  {
+   "id": "066f15174b5d",
+   "title": "'Romano komt met transferupdate: FC Twente wil niets weten van winters vertrek'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2175507/romano-fc-twente-wil-nijstad-niet-verkopen-in-januari.html",
+   "published": "2026-12-30T14:38:46Z",
+   "clubs": [
+    "twente"
+   ],
+   "player": null
+  },
+  {
+   "id": "d03c7d778bdf",
+   "title": "'Ajax kan dankzij opvallende transferclausule flink cashen met Konadu'",
+   "source": "FCUpdate",
+   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/ajax-konadu-transferclausule-lommel-sk-aankoopoptie-2028",
+   "published": "2026-12-30T14:20:00Z",
+   "clubs": [
+    "ajax"
+   ],
+   "player": null
+  },
+  {
+   "id": "ea7067f00f7a",
+   "title": "Ajax informeert naar onbekend Roemeens talent, aanvaller reageert op geruchten",
+   "source": "FCUpdate",
+   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/ajax-belangstelling-roemeens-talent-capraru-reageert-geruchten",
+   "published": "2026-12-30T13:21:02Z",
+   "clubs": [
+    "ajax"
+   ],
+   "player": null
+  },
+  {
+   "id": "34f410bcb08a",
+   "title": "TransferTalk | Paris FC wil PSV aftroeven in strijd om krabbel De Bruyne, Real Madrid gaat contract van sterspeler verlengen",
+   "source": "AD",
+   "link": "https://www.ad.nl/voetbal/transfertalk-paris-fc-wil-psv-aftroeven-in-strijd-om-krabbel-de-bruyne-real-madrid-gaat-contract-van-sterspeler-verlengen~abfbf81f/",
+   "published": "2026-12-30T11:26:00Z",
+   "clubs": [
+    "psv"
+   ],
+   "player": {
+    "name": "Kevin De Bruyne",
+    "photo": {
+     "artist": "Bryan Berlin",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_(cropped).jpg",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/960px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/500px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg"
+    },
+    "qid": "Q357984"
+   }
+  },
+  {
+   "id": "26614860f136",
+   "title": "Sportmakelaar onthult transferstrijd Ajax en PSV om Noa Lang: 'Altijd een raadsel...'",
+   "source": "FCUpdate",
+   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/noa-lang-transferstrijd-ajax-psv-napoli-sportmakelaar-monfrecola",
+   "published": "2026-12-30T09:45:00Z",
+   "clubs": [
+    "ajax",
+    "psv"
+   ],
+   "player": {
+    "name": "Noa Lang",
+    "photo": {
+     "artist": "Steindy (talk) 23:03, 30 March 2017 (UTC)",
+     "license": "CC BY 3.0",
+     "license_url": "https://creativecommons.org/licenses/by/3.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Austria_U-18_vs._Netherlands_U-18_2017-03-23_(094).jpg",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Austria_U-18_vs._Netherlands_U-18_2017-03-23_%28094%29.jpg/960px-Austria_U-18_vs._Netherlands_U-18_2017-03-23_%28094%29.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Austria_U-18_vs._Netherlands_U-18_2017-03-23_%28094%29.jpg/500px-Austria_U-18_vs._Netherlands_U-18_2017-03-23_%28094%29.jpg"
+    },
+    "qid": "Q29441778"
+   }
+  },
+  {
+   "id": "420a968f118a",
+   "title": "‘Je hebt niets begrepen van Napels’: PSV-target Kevin De Bruyne met vernietigend spandoek uitgespuwd bij Napoli",
+   "source": "AD",
+   "link": "https://www.ad.nl/voetbal/je-hebt-niets-begrepen-van-napels-psv-target-kevin-de-bruyne-met-vernietigend-spandoek-uitgespuwd-bij-napoli~abca6520/",
+   "published": "2026-12-30T09:36:00Z",
+   "clubs": [
+    "psv"
+   ],
+   "player": {
+    "name": "Kevin De Bruyne",
+    "photo": {
+     "artist": "Bryan Berlin",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_(cropped).jpg",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/960px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/500px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg"
+    },
+    "qid": "Q357984"
+   }
+  },
   {
    "id": "cd2d3ed7197d",
    "title": "Nieuwe NEC-trainer Titz haalt inspiratie uit Cruijff: 'Het begint met Johan'",
@@ -9165,131 +9331,6 @@
     },
     "qid": "Q2106776"
    }
-  },
-  {
-   "id": "12e4503ff5dd",
-   "title": "TransferTalk | Excelsior heeft nieuwe rechtsback binnen, Litouwen heeft nieuwe bondscoach",
-   "source": "AD",
-   "link": "https://www.ad.nl/voetbal/transfertalk-excelsior-heeft-nieuwe-rechtsback-binnen-litouwen-heeft-nieuwe-bondscoach~abfbf81f/",
-   "published": "2026-12-03T17:34:00Z",
-   "clubs": [
-    "excelsior"
-   ],
-   "player": null
-  },
-  {
-   "id": "5aea8f947580",
-   "title": "'Miljoenenaankoop NEC huurt Bentley zonder rijbewijs en maakt zich onmogelijk'",
-   "source": "Voetbalprimeur",
-   "link": "https://www.voetbalprimeur.nl/nieuws/2165920/gelderlander-onthult-waarom-nec-klaar-is-met-thomas-19.html",
-   "published": "2026-12-03T15:48:12Z",
-   "clubs": [
-    "nec"
-   ],
-   "player": null
-  },
-  {
-   "id": "2683e31d1594",
-   "title": "Feyenoord heeft gok gewaagd met vertrek Ueda: twijfels over Ferri en Van Persie",
-   "source": "Voetbalprimeur",
-   "link": "https://www.voetbalprimeur.nl/nieuws/2165933/zorgen-over-spitspositie-feyenoord-na-vertrek-ayase-ueda.html",
-   "published": "2026-12-03T15:46:06Z",
-   "clubs": [
-    "feyenoord"
-   ],
-   "player": {
-    "name": "Ayase Ueda",
-    "photo": {
-     "artist": "Carlo Bruil Fotografie",
-     "license": "CC BY 2.0",
-     "license_url": "https://creativecommons.org/licenses/by/2.0",
-     "page": "https://commons.wikimedia.org/wiki/File:Go_Ahead_Eagles_-_Feyenoord_-_53679351240_(Ayase_Ueda).jpg",
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Go_Ahead_Eagles_-_Feyenoord_-_53679351240_%28Ayase_Ueda%29.jpg/960px-Go_Ahead_Eagles_-_Feyenoord_-_53679351240_%28Ayase_Ueda%29.jpg",
-     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Go_Ahead_Eagles_-_Feyenoord_-_53679351240_%28Ayase_Ueda%29.jpg/500px-Go_Ahead_Eagles_-_Feyenoord_-_53679351240_%28Ayase_Ueda%29.jpg"
-    },
-    "qid": "Q62085431"
-   }
-  },
-  {
-   "id": "0f5a6b8d5552",
-   "title": "Voormalig Willem II-trainer Maes keert terug bij oude Belgische liefde",
-   "source": "VI",
-   "link": "https://www.vi.nl/nieuws/voormalig-willem-ii-trainer-maes-keert-terug-bij-oude-belgische-liefde",
-   "published": "2026-12-03T15:35:00Z",
-   "clubs": [
-    "willem2"
-   ],
-   "player": null
-  },
-  {
-   "id": "5d3f7397f7d1",
-   "title": "Italiaanse media spreken elkaar tegen: Ajax kijkt met interesse naar situatie Neres",
-   "source": "FCUpdate",
-   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/david-neres-transfer-napoli-ajax",
-   "published": "2026-12-03T15:17:49Z",
-   "clubs": [
-    "ajax"
-   ],
-   "player": null
-  },
-  {
-   "id": "1524f2a4eaf6",
-   "title": "Zelfs transferwaarde van B-keus Ajax is bijna 14 keer die van FC Den Bosch: ‘Maar stel dat Ajax twee rode kaarten krijgt...’",
-   "source": "AD",
-   "link": "https://www.ad.nl/voetbal/zelfs-transferwaarde-van-b-keus-ajax-is-bijna-14-keer-die-van-fc-den-bosch-maar-stel-dat-ajax-twee-rode-kaarten-krijgt~a2d2e021/",
-   "published": "2026-12-03T14:30:00Z",
-   "clubs": [
-    "ajax"
-   ],
-   "player": null
-  },
-  {
-   "id": "238b40d176ab",
-   "title": "Ajax-huurling krijgt harde boodschap: 'Hij moet wel ontzettend slecht trainen'",
-   "source": "FCUpdate",
-   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/maher-carrizo-ajax-fc-kopenhagen",
-   "published": "2026-12-03T12:50:26Z",
-   "clubs": [
-    "ajax"
-   ],
-   "player": null
-  },
-  {
-   "id": "a4baa96344e5",
-   "title": "Tengstedt kent na vertrek bij Feyenoord historische start in Frankrijk",
-   "source": "VI",
-   "link": "https://www.vi.nl/nieuws/tengstedt-bloeit-na-feyenoord-vertrek-op-aan-de-zijde-van-jorgensen",
-   "published": "2026-12-03T10:58:47Z",
-   "clubs": [
-    "feyenoord"
-   ],
-   "player": null
-  },
-  {
-   "id": "5eb74b7f9eb3",
-   "title": "'Cruijff wil contracten van nog drie talenten uit Ajax-jeugd verlengen'",
-   "source": "Voetbalprimeur",
-   "link": "https://www.voetbalprimeur.nl/nieuws/2165791/cruijff-wil-contracten-van-abdalla-nash-en-acheampong-verlengen-bij-ajax.html",
-   "published": "2026-12-03T09:46:30Z",
-   "clubs": [
-    "ajax"
-   ],
-   "player": {
-    "name": "Jesjua Angoy i Cruijff",
-    "qid": "Q16727324",
-    "photo": null
-   }
-  },
-  {
-   "id": "f6c1ab245230",
-   "title": "'Aan PSV gelinkte Vaz heeft concrete aanbieding uit Nederland na snel vertrek'",
-   "source": "Voetbalprimeur",
-   "link": "https://www.voetbalprimeur.nl/nieuws/2165691/aan-psv-gelinkte-vaz-heeft-concrete-aanbieding-uit-nederland.html",
-   "published": "2026-12-03T09:04:08Z",
-   "clubs": [
-    "psv"
-   ],
-   "player": null
   }
  ]
 }
