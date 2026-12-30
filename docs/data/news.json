@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T20:50:59Z",
+ "updated": "2026-12-30T01:55:32Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -107,6 +107,124 @@
   }
  ],
  "items": [
+  {
+   "id": "cce8e204b2cc",
+   "title": "NEC-td Aalbers over vertrek van Schreuder: 'Werd drie weken geleden gebeld...'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/videos/2175302/nec-directeur-doet-boekje-open-over-vertrek-van-dick-schreuder-naar-kansas-city.html",
+   "published": "2026-12-29T22:44:00Z",
+   "clubs": [
+    "nec"
+   ],
+   "player": {
+    "name": "Theo Aalbers",
+    "qid": "Q1809830",
+    "photo": null
+   }
+  },
+  {
+   "id": "424e1e30478d",
+   "title": "Paris FC toont interesse in De Bruyne, nog geen reden voor paniek bij PSV",
+   "source": "VI",
+   "link": "https://www.vi.nl/nieuws/paris-fc-toont-interesse-in-de-bruyne-nog-geen-reden-voor-paniek-bij-psv",
+   "published": "2026-12-29T22:27:52Z",
+   "clubs": [
+    "psv"
+   ],
+   "player": {
+    "name": "Kevin De Bruyne",
+    "photo": {
+     "artist": "Bryan Berlin",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_(cropped).jpg",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/960px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/500px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg"
+    },
+    "qid": "Q357984"
+   }
+  },
+  {
+   "id": "673fc7266b47",
+   "title": "Feyenoord-fans over nieuwe trainer Pascal Jansen: 'Weinig keus, niemand wil'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/videos/2175288/feyenoord-fans-verdeeld-over-pascal-jansen.html",
+   "published": "2026-12-29T21:51:00Z",
+   "clubs": [
+    "feyenoord"
+   ],
+   "player": {
+    "name": "Pascal Jansen",
+    "photo": {
+     "artist": "Bryan Berlin",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Pascal_Jansen_NYCFC_v_Charlotte_20_Sep_2025-042_(cropped).jpg",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Pascal_Jansen_NYCFC_v_Charlotte_20_Sep_2025-042_%28cropped%29.jpg/960px-Pascal_Jansen_NYCFC_v_Charlotte_20_Sep_2025-042_%28cropped%29.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Pascal_Jansen_NYCFC_v_Charlotte_20_Sep_2025-042_%28cropped%29.jpg/500px-Pascal_Jansen_NYCFC_v_Charlotte_20_Sep_2025-042_%28cropped%29.jpg"
+    },
+    "qid": "Q20978395"
+   }
+  },
+  {
+   "id": "86e5647e126a",
+   "title": "VI: Paris FC wil PSV-transfer van De Bruyne kapen, Belg heeft duidelijke voorkeur",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2175289/kevin-de-bruyne-wil-naar-psv-ondanks-concrete-interesse-van-paris-fc.html",
+   "published": "2026-12-29T21:45:00Z",
+   "clubs": [
+    "psv"
+   ],
+   "player": {
+    "name": "Kevin De Bruyne",
+    "photo": {
+     "artist": "Bryan Berlin",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_(cropped).jpg",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/960px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/500px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg"
+    },
+    "qid": "Q357984"
+   }
+  },
+  {
+   "id": "1522fc063adf",
+   "title": "Ajax-huurling imponeert in het buitenland: 'Ik denk dat hij Oranje kan halen'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2175287/ralf-seuntjens-lovend-over-ajax-huurling-don-angelo-konadu-bij-lommel-sk.html",
+   "published": "2026-12-29T21:35:00Z",
+   "clubs": [
+    "ajax"
+   ],
+   "player": null
+  },
+  {
+   "id": "eb1944920c0c",
+   "title": "Ajax-talent (18) trekt de aandacht: Fenerbahçe en Besiktas tonen belangstelling",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2175280/volop-belangstelling-in-emre-unuvar.html",
+   "published": "2026-12-29T21:23:27Z",
+   "clubs": [
+    "ajax"
+   ],
+   "player": null
+  },
+  {
+   "id": "bc67885b5756",
+   "title": "Nieuwe details over Ajax-deal uitgelekt: Cruijff heeft straks slechts enkele dagen de tijd",
+   "source": "FCUpdate",
+   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/ajax-don-angelo-konadu-terugkoopclausule-tien-miljoen-lommel",
+   "published": "2026-12-29T21:21:47Z",
+   "clubs": [
+    "ajax"
+   ],
+   "player": {
+    "name": "Jesjua Angoy i Cruijff",
+    "photo": null,
+    "qid": "Q16727324"
+   }
+  },
   {
    "id": "9010c63c9cb9",
    "title": "VI: Ajax raakt uitblinkende huurling zo goed als zeker kwijt, Cruijff heeft troef",
@@ -9137,116 +9255,6 @@
    "published": "2026-12-02T19:26:14Z",
    "clubs": [
     "feyenoord"
-   ],
-   "player": null
-  },
-  {
-   "id": "3b11ab87c099",
-   "title": "'Voor deze Ajax-spelers lonkt een basisplaats tegen FC Den Bosch'",
-   "source": "FCUpdate",
-   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/ajax-fc-den-bosch-opstelling-rotatie",
-   "published": "2026-12-02T19:00:00Z",
-   "clubs": [
-    "ajax"
-   ],
-   "player": null
-  },
-  {
-   "id": "74b5e84b5164",
-   "title": "Oud-Cambuur-spits heeft geen spijt van Heerenveen-transfer: 'Het is mijn werk'",
-   "source": "Voetbalprimeur",
-   "link": "https://www.voetbalprimeur.nl/nieuws/2165560/oud-cambuur-spits-uldrikis-kijkt-uit-naar-de-friese-derby.html",
-   "published": "2026-12-02T15:45:00Z",
-   "clubs": [
-    "heerenveen"
-   ],
-   "player": null
-  },
-  {
-   "id": "90ce9ceb02e9",
-   "title": "Belgische teamgenoot van PSV-target De Bruyne: 'Ik zie hem doorgaan tot EK 2028'",
-   "source": "Voetbalprimeur",
-   "link": "https://www.voetbalprimeur.nl/nieuws/2165589/witsel-lovend-over-psv-target-de-bruyne.html",
-   "published": "2026-12-02T14:59:12Z",
-   "clubs": [
-    "psv"
-   ],
-   "player": {
-    "name": "Kevin De Bruyne",
-    "photo": {
-     "artist": "Bryan Berlin",
-     "license": "CC BY-SA 4.0",
-     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-     "page": "https://commons.wikimedia.org/wiki/File:Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_(cropped).jpg",
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/960px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg",
-     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/500px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg"
-    },
-    "qid": "Q357984"
-   }
-  },
-  {
-   "id": "c990dbf28b43",
-   "title": "'Probleem voor Barcelona biedt mogelijkheden voor Ajax in zaak Ter Stegen'",
-   "source": "Voetbalprimeur",
-   "link": "https://www.voetbalprimeur.nl/nieuws/2165574/barcelona-wil-peperdure-ter-stegen-in-zomer-slijten.html",
-   "published": "2026-12-02T14:27:33Z",
-   "clubs": [
-    "ajax"
-   ],
-   "player": {
-    "name": "Marc-André ter Stegen",
-    "photo": {
-     "artist": "Government of Catalonia",
-     "license": "CC0",
-     "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-     "page": "https://commons.wikimedia.org/wiki/File:Marc-Andre_Ter_Stegen_ACCI_FCBARCELONA_Turisme_Catalunya_gira_pretemporada_CATPRESS.jpg",
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Marc-Andre_Ter_Stegen_ACCI_FCBARCELONA_Turisme_Catalunya_gira_pretemporada_CATPRESS.jpg/960px-Marc-Andre_Ter_Stegen_ACCI_FCBARCELONA_Turisme_Catalunya_gira_pretemporada_CATPRESS.jpg",
-     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Marc-Andre_Ter_Stegen_ACCI_FCBARCELONA_Turisme_Catalunya_gira_pretemporada_CATPRESS.jpg/500px-Marc-Andre_Ter_Stegen_ACCI_FCBARCELONA_Turisme_Catalunya_gira_pretemporada_CATPRESS.jpg"
-    },
-    "qid": "Q160472"
-   }
-  },
-  {
-   "id": "cdbe89947dc8",
-   "title": "Kodai Sano doet eerlijke onthulling over transfer en overstap naar PSV: 'Dacht dat...'",
-   "source": "FCUpdate",
-   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/kodai-sano-terugblik-transfer-psv",
-   "published": "2026-12-02T10:59:02Z",
-   "clubs": [
-    "psv"
-   ],
-   "player": {
-    "name": "Kodai Sano",
-    "qid": "Q110969381",
-    "photo": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Kodai_Sano.JPG/960px-Kodai_Sano.JPG",
-     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Kodai_Sano.JPG/500px-Kodai_Sano.JPG",
-     "page": "https://commons.wikimedia.org/wiki/File:Kodai_Sano.JPG",
-     "artist": "Hans Reefman",
-     "license": "CC BY-SA 4.0",
-     "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
-    }
-   }
-  },
-  {
-   "id": "c153b7451f55",
-   "title": "PSV-aanwinst verrast: 'Ik dacht dat het moeilijker zou zijn om me aan te passen'",
-   "source": "Voetbalprimeur",
-   "link": "https://www.voetbalprimeur.nl/nieuws/2165455/psv-middenvelder-sano-heeft-bernardo-silva-als-voorbeeld.html",
-   "published": "2026-12-02T09:46:16Z",
-   "clubs": [
-    "psv"
-   ],
-   "player": null
-  },
-  {
-   "id": "d08ed1d89b3e",
-   "title": "'Nieuwe transfer lonkt voor Van Brederode, die eerder nog in beeld was bij Ajax'",
-   "source": "Voetbalprimeur",
-   "link": "https://www.voetbalprimeur.nl/nieuws/2165373/panathinaikos-aast-op-myron-van-brederode-van-kv-mechelen.html",
-   "published": "2026-12-02T07:57:00Z",
-   "clubs": [
-    "ajax"
    ],
    "player": null
   }
