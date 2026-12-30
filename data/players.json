@@ -280,6 +280,10 @@
   "checked": "2026-12-25T10:48:05+00:00",
   "player": null
  },
+ "bijzonder|cambuur": {
+  "checked": "2026-12-30T09:31:33+00:00",
+  "player": null
+ },
  "bijzonder|psv": {
   "checked": "2026-12-17T17:52:20+00:00",
   "player": null
@@ -983,6 +987,21 @@
   "checked": "2026-12-09T15:08:33+00:00",
   "player": null
  },
+ "francesco farioli": {
+  "checked": "2026-12-30T09:31:41+00:00",
+  "player": {
+   "name": "Francesco Farioli",
+   "photo": {
+    "artist": "Lusa News Agency",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Francesco_Farioli_2025.jpg",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Francesco_Farioli_2025.jpg/500px-Francesco_Farioli_2025.jpg",
+    "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Francesco_Farioli_2025.jpg/500px-Francesco_Farioli_2025.jpg"
+   },
+   "qid": "Q106247695"
+  }
+ },
  "frenkie de jong": {
   "checked": "2026-11-18T16:23:23+00:00",
   "player": {
@@ -1475,8 +1494,27 @@
    "qid": "Q116992476"
   }
  },
+ "johan cruijff": {
+  "checked": "2026-12-30T09:31:37+00:00",
+  "player": {
+   "name": "Johan Cruijff",
+   "photo": {
+    "artist": "Rob Mieremet / Anefo",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Johan_Cruijff_(1974).jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Johan_Cruijff_%281974%29.jpg/960px-Johan_Cruijff_%281974%29.jpg",
+    "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Johan_Cruijff_%281974%29.jpg/500px-Johan_Cruijff_%281974%29.jpg"
+   },
+   "qid": "Q17163"
+  }
+ },
  "johan cruijff arena": {
   "checked": "2026-12-26T16:31:23+00:00",
+  "player": null
+ },
+ "johan|nec": {
+  "checked": "2026-12-30T09:31:30+00:00",
   "player": null
  },
  "john van t schip": {

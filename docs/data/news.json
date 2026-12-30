@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T01:55:32Z",
+ "updated": "2026-12-30T09:31:24Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -107,6 +107,109 @@
   }
  ],
  "items": [
+  {
+   "id": "cd2d3ed7197d",
+   "title": "Nieuwe NEC-trainer Titz haalt inspiratie uit Cruijff: 'Het begint met Johan'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/videos/2175335/nec-trainer-titz-haalt-inspiratie-uit-johan-cruijff.html",
+   "published": "2026-12-30T08:15:00Z",
+   "clubs": [
+    "nec"
+   ],
+   "player": {
+    "name": "Jesjua Angoy i Cruijff",
+    "photo": null,
+    "qid": "Q16727324"
+   }
+  },
+  {
+   "id": "cb358ebba870",
+   "title": "Ajax laat een topspeler vertrekken: 'Hij is bizar snel en kan Oranje kan halen'",
+   "source": "FCUpdate",
+   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/don-angelo-konadu-lommel-sk-seuntjens-oranje-kan-halen",
+   "published": "2026-12-30T07:54:00Z",
+   "clubs": [
+    "ajax"
+   ],
+   "player": null
+  },
+  {
+   "id": "2dc8f4cc4a19",
+   "title": "Cambuur geniet van Hamache-deal: 'Bijzonder om met zo'n club te onderhandelen'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2175330/sc-cambuur-haalde-ilyes-hamache-op-basis-van-data.html",
+   "published": "2026-12-30T07:46:00Z",
+   "clubs": [
+    "cambuur"
+   ],
+   "player": null
+  },
+  {
+   "id": "cca601496aac",
+   "title": "Geïnspireerd door Johan Cruijff, fan van de goaltune en een misverstand over Marcel Boekhoorn: nieuwe trainer raakt meteen verbluft van NEC",
+   "source": "AD",
+   "link": "https://www.ad.nl/voetbal/geinspireerd-door-johan-cruijff-fan-van-de-goaltune-en-een-misverstand-over-marcel-boekhoorn-nieuwe-trainer-raakt-meteen-verbluft-van-nec~af8a6b57/",
+   "published": "2026-12-30T07:45:00Z",
+   "clubs": [
+    "nec"
+   ],
+   "player": {
+    "name": "Johan Cruijff",
+    "qid": "Q17163",
+    "photo": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Johan_Cruijff_%281974%29.jpg/960px-Johan_Cruijff_%281974%29.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Johan_Cruijff_%281974%29.jpg/500px-Johan_Cruijff_%281974%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Johan_Cruijff_(1974).jpg",
+     "artist": "Rob Mieremet / Anefo",
+     "license": "CC0",
+     "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    }
+   }
+  },
+  {
+   "id": "8129231944a8",
+   "title": "TransferTalk | Paris FC wil PSV aftroeven in strijd om krabbel De Bruyne, Italiaanse topclub heeft interesse in Donnarumma",
+   "source": "AD",
+   "link": "https://www.ad.nl/voetbal/transfertalk-paris-fc-wil-psv-aftroeven-in-strijd-om-krabbel-de-bruyne-italiaanse-topclub-heeft-interesse-in-donnarumma~abfbf81f/",
+   "published": "2026-12-30T07:04:00Z",
+   "clubs": [
+    "psv"
+   ],
+   "player": {
+    "name": "Kevin De Bruyne",
+    "photo": {
+     "artist": "Bryan Berlin",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_(cropped).jpg",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/960px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/500px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg"
+    },
+    "qid": "Q357984"
+   }
+  },
+  {
+   "id": "bf701ee6eda6",
+   "title": "Ajax ziet Francesco Farioli na vertrek heersen in Portugal",
+   "source": "FCUpdate",
+   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/ajax-francesco-farioli-fc-porto-portugal-primeira-liga-koploper",
+   "published": "2026-12-30T05:55:13Z",
+   "clubs": [
+    "ajax"
+   ],
+   "player": {
+    "name": "Francesco Farioli",
+    "qid": "Q106247695",
+    "photo": {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Francesco_Farioli_2025.jpg/500px-Francesco_Farioli_2025.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Francesco_Farioli_2025.jpg/500px-Francesco_Farioli_2025.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Francesco_Farioli_2025.jpg",
+     "artist": "Lusa News Agency",
+     "license": "CC BY 3.0",
+     "license_url": "https://creativecommons.org/licenses/by/3.0"
+    }
+   }
+  },
   {
    "id": "cce8e204b2cc",
    "title": "NEC-td Aalbers over vertrek van Schreuder: 'Werd drie weken geleden gebeld...'",
@@ -6707,7 +6810,18 @@
    "clubs": [
     "ajax"
    ],
-   "player": null
+   "player": {
+    "name": "Francesco Farioli",
+    "qid": "Q106247695",
+    "photo": {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Francesco_Farioli_2025.jpg/500px-Francesco_Farioli_2025.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Francesco_Farioli_2025.jpg/500px-Francesco_Farioli_2025.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Francesco_Farioli_2025.jpg",
+     "artist": "Lusa News Agency",
+     "license": "CC BY 3.0",
+     "license_url": "https://creativecommons.org/licenses/by/3.0"
+    }
+   }
   },
   {
    "id": "f995f2570196",
@@ -9174,87 +9288,6 @@
    "published": "2026-12-03T09:04:08Z",
    "clubs": [
     "psv"
-   ],
-   "player": null
-  },
-  {
-   "id": "0b7215bc4d64",
-   "title": "Ajax zet deze winter in op komst van nieuwe linksbuiten en spits",
-   "source": "FCUpdate",
-   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/ajax-transferplannen-winter-linksbuiten-spits",
-   "published": "2026-12-03T08:33:33Z",
-   "clubs": [
-    "ajax"
-   ],
-   "player": null
-  },
-  {
-   "id": "28ccb27c093a",
-   "title": "9 spelers van Ajax dreigen te vertrekken",
-   "source": "FCUpdate",
-   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/ajax-spelers-aflopend-contract-vertrek",
-   "published": "2026-12-03T06:55:00Z",
-   "clubs": [
-    "ajax"
-   ],
-   "player": null
-  },
-  {
-   "id": "565b0ab44bcd",
-   "title": "Cruijff tussen United en Ajax: droomklus lonkt, maar missie wacht",
-   "source": "FCUpdate",
-   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/jordi-cruijff-kandidaat-manchester-united-ajax",
-   "published": "2026-12-03T06:25:09Z",
-   "clubs": [
-    "ajax"
-   ],
-   "player": {
-    "name": "Jesjua Angoy i Cruijff",
-    "qid": "Q16727324",
-    "photo": null
-   }
-  },
-  {
-   "id": "8f8d462ecae7",
-   "title": "Hard oordeel van trainer over 'negeerde' Ajax-huurling: 'Zijn kansen niet gepakt'",
-   "source": "Voetbalprimeur",
-   "link": "https://www.voetbalprimeur.nl/nieuws/2165748/kopenhagen-trainer-kritisch-op-ajax-huurling-carrizo.html",
-   "published": "2026-12-02T23:05:00Z",
-   "clubs": [
-    "ajax"
-   ],
-   "player": null
-  },
-  {
-   "id": "1c301a8a2e4f",
-   "title": "PSV-target De Bruyne krijgt steun: 'Zij hebben geen manieren, sorry hoor'",
-   "source": "Voetbalprimeur",
-   "link": "https://www.voetbalprimeur.nl/nieuws/2165595/silvio-proto-verdedigt-kevin-de-bruyne-en-hekelt-napoli-fans.html",
-   "published": "2026-12-02T22:00:00Z",
-   "clubs": [
-    "psv"
-   ],
-   "player": {
-    "name": "Kevin De Bruyne",
-    "photo": {
-     "artist": "Bryan Berlin",
-     "license": "CC BY-SA 4.0",
-     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-     "page": "https://commons.wikimedia.org/wiki/File:Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_(cropped).jpg",
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/960px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg",
-     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/500px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg"
-    },
-    "qid": "Q357984"
-   }
-  },
-  {
-   "id": "f56e6f4a1638",
-   "title": "Kritiek op Feyenoord-transfers: 'Die 15 miljoen hadden ze anders kunnen besteden'",
-   "source": "Voetbalprimeur",
-   "link": "https://www.voetbalprimeur.nl/nieuws/2165669/kritiek-op-transferbeleid-feyenoord-ernst-eigenlijk-al-mislukt.html",
-   "published": "2026-12-02T19:26:14Z",
-   "clubs": [
-    "feyenoord"
    ],
    "player": null
   }
