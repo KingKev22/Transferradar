@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T06:46:41Z",
+ "updated": "2026-12-31T15:26:48Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -108,6 +108,126 @@
  ],
  "items": [
   {
+   "id": "111470c14383",
+   "title": "Turks gerucht: 'Hadj Moussa-deal zet deur open voor Ajax, dat bod voorbereidt'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2175886/turks-gerucht-ajax-wil-ernest-poku-huren.html",
+   "published": "2026-12-31T14:12:39Z",
+   "clubs": [
+    "ajax"
+   ],
+   "player": null
+  },
+  {
+   "id": "8748c410af92",
+   "title": "'Ajax wil Poku, maar bijzondere clausule bemoeilijkt transfer'",
+   "source": "FCUpdate",
+   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/ajax-transfer-ernest-poku-besiktas-bayer-leverkusen",
+   "published": "2026-12-31T14:12:35Z",
+   "clubs": [
+    "ajax"
+   ],
+   "player": null
+  },
+  {
+   "id": "9d5bca647ac1",
+   "title": "Eredivisie-uitblinker bevestigt interesse Ajax én Feyenoord: ‘Bij Ajax iets serieuzer’",
+   "source": "FCUpdate",
+   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/bart-van-rooij-bevestigt-transferinteresse-ajax-en-feyenoord",
+   "published": "2026-12-31T13:47:00Z",
+   "clubs": [
+    "ajax",
+    "feyenoord"
+   ],
+   "player": null
+  },
+  {
+   "id": "1c89614fe639",
+   "title": "Ajax haalt nachtdier in huis: 'Het is fijn om 's nachts een wandeling te maken'",
+   "source": "FCUpdate",
+   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/julian-brandt-ajax-nachtdier-interview-ajax-nl-zon-maan",
+   "published": "2026-12-31T13:15:00Z",
+   "clubs": [
+    "ajax"
+   ],
+   "player": null
+  },
+  {
+   "id": "3c574599027d",
+   "title": "VP-Voetbalkantine: ‘AZ moet Meerdink verkopen bij een bod van 20 miljoen’",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2175779/vp-voetbalkantine-jordi-cruijff-moet-vertrekken-als-ajax-geen-kampioen-wordt.html",
+   "published": "2026-12-31T13:00:00Z",
+   "clubs": [
+    "az"
+   ],
+   "player": null
+  },
+  {
+   "id": "7b55d1e933ea",
+   "title": "Ajax-fans realistisch ondanks komst Cruijff: 'PSV gaat nu met die Belg in zee'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/videos/2175715/ajax-fans-spreken-wensen-uit-voor-2027-en-willen-feyenoord-verslaan-in-beker.html",
+   "published": "2026-12-31T12:15:00Z",
+   "clubs": [
+    "ajax",
+    "psv"
+   ],
+   "player": {
+    "name": "Jesjua Angoy i Cruijff",
+    "qid": "Q16727324",
+    "photo": null
+   }
+  },
+  {
+   "id": "b6bea5e87028",
+   "title": "Jordi Cruijff spreekt zich heel duidelijk uit over mogelijk vertrek bij Ajax",
+   "source": "FCUpdate",
+   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/jordi-cruijff-ajax-technisch-directeur-vertrek-keuzes",
+   "published": "2026-12-31T10:45:00Z",
+   "clubs": [
+    "ajax"
+   ],
+   "player": {
+    "name": "Jordi Cruijff",
+    "photo": null,
+    "qid": "Q294593"
+   }
+  },
+  {
+   "id": "537112874091",
+   "title": "'AZ voert gesprekken over volgende miljoenenklapper op transfermarkt'",
+   "source": "FCUpdate",
+   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/az-fenerbahce-gesprekken-miljoenentransfer-mexx-meerdink",
+   "published": "2026-12-31T07:18:29Z",
+   "clubs": [
+    "az"
+   ],
+   "player": null
+  },
+  {
+   "id": "bf93fae05a14",
+   "title": "Ajax mist specifieke 'acht' en staat voor transferdilemma door Mokio",
+   "source": "FCUpdate",
+   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/ajax-jorthy-mokio-blessure-acht-transferdilemma-michel-sanchez",
+   "published": "2026-12-31T06:55:01Z",
+   "clubs": [
+    "ajax"
+   ],
+   "player": {
+    "name": "Jorthy Mokio",
+    "photo": {
+     "artist": "Hans Reefman",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Jorthy_Mokio.JPG",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Jorthy_Mokio.JPG/960px-Jorthy_Mokio.JPG",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Jorthy_Mokio.JPG/500px-Jorthy_Mokio.JPG"
+    },
+    "qid": "Q125130980"
+   }
+  },
+  {
    "id": "949c188169cb",
    "title": "VI: Paris FC 'blijft pushen' voor PSV-target De Bruyne, Belg heeft één prioriteit",
    "source": "Voetbalprimeur",
@@ -128,6 +248,17 @@
     },
     "qid": "Q357984"
    }
+  },
+  {
+   "id": "df3d5a9e1e82",
+   "title": "Willem II-routinier Vilhena (31) haalt kracht uit groot verdriet: ‘Ik draag mijn moeder altijd met me mee’",
+   "source": "AD",
+   "link": "https://www.ad.nl/voetbal/willem-ii-routinier-vilhena-31-haalt-kracht-uit-groot-verdriet-ik-draag-mijn-moeder-altijd-met-me-mee~ab7d448d/",
+   "published": "2026-12-31T05:36:38Z",
+   "clubs": [
+    "willem2"
+   ],
+   "player": null
   },
   {
    "id": "915dddb15f51",
@@ -9191,146 +9322,6 @@
    "source": "Voetbalprimeur",
    "link": "https://www.voetbalprimeur.nl/nieuws/2166416/driessen-kritisch-op-ajax-back-gaaei.html",
    "published": "2026-12-04T18:47:11Z",
-   "clubs": [
-    "ajax"
-   ],
-   "player": null
-  },
-  {
-   "id": "feef66ce703a",
-   "title": "Klassieker lonkt in achtste finales KNVB Beker: Ajax treft mogelijk Feyenoord",
-   "source": "FCUpdate",
-   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/loting-knvb-beker-ajax-feyenoord-psv",
-   "published": "2026-12-04T16:50:45Z",
-   "clubs": [
-    "ajax",
-    "feyenoord"
-   ],
-   "player": null
-  },
-  {
-   "id": "341d48d3f88f",
-   "title": "Bosz haalt niks uit vorig duel met AZ: \"Was maar vijf minuten een wedstrijd\"",
-   "source": "ESPN",
-   "link": "https://www.espn.nl/voetbal/artikel/_/id/17599543/psv-trainer-peter-bosz-blikt-vooruit-op-duel-met-az",
-   "published": "2026-12-04T15:39:10Z",
-   "clubs": [
-    "az"
-   ],
-   "player": null
-  },
-  {
-   "id": "3e8ccf3d0f82",
-   "title": "Friese derby keert terug: 'Vrouw Cambuur-fan mag niet bevallen in Heerenveen'",
-   "source": "NU.nl",
-   "link": "https://www.nu.nl/voetbal/6418735/friese-derby-keert-terug-vrouw-cambuur-fan-mag-niet-bevallen-in-heerenveen.html",
-   "published": "2026-12-04T15:09:28Z",
-   "clubs": [
-    "heerenveen",
-    "cambuur"
-   ],
-   "player": null
-  },
-  {
-   "id": "4523a06ae541",
-   "title": "'AZ houdt Eredivisie-uitblinker in de gaten, Bologna toont eveneens interesse'",
-   "source": "Voetbalprimeur",
-   "link": "https://www.voetbalprimeur.nl/nieuws/2166334/sparta-rotterdam-spits-zonneveld-gelinkt-aan-az-en-bologna.html",
-   "published": "2026-12-04T14:55:00Z",
-   "clubs": [
-    "az"
-   ],
-   "player": null
-  },
-  {
-   "id": "88a7863cf6e8",
-   "title": "Van Bronckhorst over mogelijke vertrekwens bij Feyenoord: 'Naar mijn weten niet'",
-   "source": "Voetbalprimeur",
-   "link": "https://www.voetbalprimeur.nl/videos/2166320/sem-steijn-heeft-nog-geen-vertrekwens-neergelegd-bij-feyenoord.html",
-   "published": "2026-12-04T14:05:00Z",
-   "clubs": [
-    "feyenoord"
-   ],
-   "player": {
-    "name": "Giovanni van Bronckhorst",
-    "qid": "Q173360",
-    "photo": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Giovanni_van_Brocnkhorst_20240803.jpg/960px-Giovanni_van_Brocnkhorst_20240803.jpg",
-     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Giovanni_van_Brocnkhorst_20240803.jpg/500px-Giovanni_van_Brocnkhorst_20240803.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Giovanni_van_Brocnkhorst_20240803.jpg",
-     "artist": "Beşiktaş JK",
-     "license": "CC BY 2.0",
-     "license_url": "https://creativecommons.org/licenses/by/2.0"
-    }
-   }
-  },
-  {
-   "id": "5e468ec18816",
-   "title": "Ajax haalt zoon van Feyenoord-kampioen Eljero Elia binnen",
-   "source": "FCUpdate",
-   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/ajax-zoon-eljero-elia-dream-elia-jeugdopleiding",
-   "published": "2026-12-04T13:21:00Z",
-   "clubs": [
-    "ajax",
-    "feyenoord"
-   ],
-   "player": {
-    "name": "Eljero Elia",
-    "qid": "Q201896",
-    "photo": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/HSV_ELJERO_ELIA.jpg/960px-HSV_ELJERO_ELIA.jpg",
-     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/HSV_ELJERO_ELIA.jpg/500px-HSV_ELJERO_ELIA.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:HSV_ELJERO_ELIA.jpg",
-     "artist": "Sorodorin",
-     "license": "CC BY-SA 3.0",
-     "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
-    }
-   }
-  },
-  {
-   "id": "3943db7b7dc4",
-   "title": "Peter Bosz bevestigt: ervaren speler keert terug bij PSV voor topper tegen AZ",
-   "source": "Voetbalprimeur",
-   "link": "https://www.voetbalprimeur.nl/videos/2166276/ivan-perisic-keert-terug-bij-wedstrijdselectie-van-psv-tegen-az.html",
-   "published": "2026-12-04T12:59:27Z",
-   "clubs": [
-    "psv",
-    "az"
-   ],
-   "player": {
-    "name": "Peter Bosz",
-    "photo": null,
-    "qid": "Q1029982"
-   }
-  },
-  {
-   "id": "0d265fdd0308",
-   "title": "Schorsing Linssen biedt Sierhuis kans bij NEC: 'Kijken of het verstandig is'",
-   "source": "VI",
-   "link": "https://www.vi.nl/nieuws/schorsing-linssen-biedt-sierhuis-kans-bij-nec-kijken-of-het-verstandig-is",
-   "published": "2026-12-04T12:37:54Z",
-   "clubs": [
-    "nec"
-   ],
-   "player": null
-  },
-  {
-   "id": "d47fbd4bec5c",
-   "title": "'Voor Ajax-target Bisiwu lonkt kans bij Barcelona na blessure van Yamal'",
-   "source": "Voetbalprimeur",
-   "link": "https://www.voetbalprimeur.nl/nieuws/2166260/ajax-target-bisiwu-traint-plots-mee-bij-barca-flick-volgt-hem.html",
-   "published": "2026-12-04T12:23:21Z",
-   "clubs": [
-    "ajax"
-   ],
-   "player": null
-  },
-  {
-   "id": "f4cedae0daf0",
-   "title": "Maduro voorspelt transfer Ajax-back: 'Hele interessante speler voor Europa'",
-   "source": "Voetbalprimeur",
-   "link": "https://www.voetbalprimeur.nl/nieuws/2166246/ajax-back-anton-gaaei-is-heel-interessant-in-europa.html",
-   "published": "2026-12-04T11:43:26Z",
    "clubs": [
     "ajax"
    ],

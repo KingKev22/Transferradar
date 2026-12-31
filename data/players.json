@@ -252,6 +252,10 @@
   "checked": "2026-12-03T18:18:20+00:00",
   "player": null
  },
+ "belg|ajax,psv": {
+  "checked": "2026-12-31T15:27:00+00:00",
+  "player": null
+ },
  "bentley|nec": {
   "checked": "2026-12-03T18:18:10+00:00",
   "player": null
@@ -519,6 +523,14 @@
  },
  "cruijff|ajax": {
   "checked": "2026-12-03T18:18:34+00:00",
+  "player": {
+   "name": "Jesjua Angoy i Cruijff",
+   "photo": null,
+   "qid": "Q16727324"
+  }
+ },
+ "cruijff|ajax,psv": {
+  "checked": "2026-12-31T15:26:58+00:00",
   "player": {
    "name": "Jesjua Angoy i Cruijff",
    "photo": null,
@@ -1969,6 +1981,10 @@
   "checked": "2026-12-21T05:53:12+00:00",
   "player": null
  },
+ "meerdink|az": {
+  "checked": "2026-12-31T15:26:55+00:00",
+  "player": null
+ },
  "meijer|sparta": {
   "checked": "2026-12-17T07:23:40+00:00",
   "player": null
@@ -2088,7 +2104,7 @@
   "player": null
  },
  "mokio|ajax": {
-  "checked": "2026-11-21T04:12:37+00:00",
+  "checked": "2026-12-31T15:27:03+00:00",
   "player": null
  },
  "monza|ajax,psv": {
@@ -2411,6 +2427,10 @@
  },
  "plug|feyenoord": {
   "checked": "2026-11-22T11:58:36+00:00",
+  "player": null
+ },
+ "poku|ajax": {
+  "checked": "2026-12-31T15:26:52+00:00",
   "player": null
  },
  "polak|ado": {
@@ -3258,6 +3278,10 @@
   "checked": "2026-12-29T20:51:53+00:00",
   "player": null
  },
+ "vilhena|willem2": {
+  "checked": "2026-12-31T15:27:05+00:00",
+  "player": null
+ },
  "villarreal|cambuur": {
   "checked": "2026-12-26T16:31:26+00:00",
   "player": null
@@ -3316,6 +3340,10 @@
  },
  "voormalig|psv": {
   "checked": "2026-12-26T03:07:31+00:00",
+  "player": null
+ },
+ "vp voetbalkantine|az": {
+  "checked": "2026-12-31T15:26:53+00:00",
   "player": null
  },
  "vraagtekens|ajax": {
