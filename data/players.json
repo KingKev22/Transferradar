@@ -478,7 +478,7 @@
   "player": null
  },
  "carrizo|ajax": {
-  "checked": "2026-12-11T14:02:22+00:00",
+  "checked": "2026-12-31T21:56:57+00:00",
   "player": null
  },
  "cillessen|gae": {
@@ -2270,7 +2270,7 @@
   "player": null
  },
  "opvallend|ajax": {
-  "checked": "2026-12-14T20:41:58+00:00",
+  "checked": "2026-12-31T21:56:59+00:00",
   "player": null
  },
  "opvallend|psv": {
@@ -2467,6 +2467,10 @@
  },
  "priske|feyenoord": {
   "checked": "2026-12-15T09:24:20+00:00",
+  "player": null
+ },
+ "programma vriendenloterij": {
+  "checked": "2026-12-31T21:56:58+00:00",
   "player": null
  },
  "programma|feyenoord,psv": {

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T15:26:48Z",
+ "updated": "2026-12-31T21:56:51Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -107,6 +107,84 @@
   }
  ],
  "items": [
+  {
+   "id": "374055adfc97",
+   "title": "ADO-vertrekker baalt van ontslag: 'Ik snap die keuze van ADO nog steeds niet'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2175411/van-der-sloot-ziet-ado-afglijden-gaat-uit-als-een-nachtkaars.html",
+   "published": "2026-12-31T20:05:00Z",
+   "clubs": [
+    "ado"
+   ],
+   "player": null
+  },
+  {
+   "id": "6e1180c4fce0",
+   "title": "'Ajax-huurling Carrizo kan rekenen op interesse van derde club'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2175966/maher-carrizo-krijgt-interesse-van-derde-argentijnse-club-racing.html",
+   "published": "2026-12-31T19:37:07Z",
+   "clubs": [
+    "ajax"
+   ],
+   "player": null
+  },
+  {
+   "id": "a6fbbfcfb00b",
+   "title": "Programma VriendenLoterij Eredivisie: Feyenoord - PSV in eerste speelronde na winterstop",
+   "source": "ESPN",
+   "link": "https://www.espn.nl/voetbal/artikel/_/id/17687213/programma-eredivisie-speelschema-na-winterstop-feyenoord-psv",
+   "published": "2026-12-31T19:28:15Z",
+   "clubs": [
+    "psv",
+    "feyenoord"
+   ],
+   "player": null
+  },
+  {
+   "id": "081e4989e562",
+   "title": "Opvallend geluid uit Argentinië: Ajax-huurling Carrizo bereid om terug te keren",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2175961/argentijnse-club-wil-ajax-huurling-carrizo-terughalen.html",
+   "published": "2026-12-31T19:18:00Z",
+   "clubs": [
+    "ajax"
+   ],
+   "player": null
+  },
+  {
+   "id": "550e26adeb33",
+   "title": "Transfers Ajax: verhuurde Carrizo zou terug naar Argentinië willen",
+   "source": "VI",
+   "link": "https://www.vi.nl/nieuws/volg-in-dit-liveblog-alle-transferperikelen-rondom-ajax",
+   "published": "2026-12-31T19:14:26Z",
+   "clubs": [
+    "ajax"
+   ],
+   "player": null
+  },
+  {
+   "id": "219b09f2818c",
+   "title": "'Telstar aast op winterse stunt en hoopt transfersvrije spits binnen te halen'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2175957/telstar-wil-talent-kalipha-jawla-transfervrij-overnemen.html",
+   "published": "2026-12-31T18:18:00Z",
+   "clubs": [
+    "telstar"
+   ],
+   "player": null
+  },
+  {
+   "id": "5c194c59089b",
+   "title": "‘Ik zat ernaast over de Eredivisie!’, klinkt het in Frankrijk na Feyenoord-transfer",
+   "source": "FCUpdate",
+   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/ayase-ueda-feyenoord-franse-analisten-lille-eredivisie",
+   "published": "2026-12-31T17:30:00Z",
+   "clubs": [
+    "feyenoord"
+   ],
+   "player": null
+  },
   {
    "id": "111470c14383",
    "title": "Turks gerucht: 'Hadj Moussa-deal zet deur open voor Ajax, dat bod voorbereidt'",
@@ -748,6 +826,17 @@
    }
   },
   {
+   "id": "52654b1b63b9",
+   "title": "N.E.C. presenteert Titz: \"Na een paar minuten was het duidelijk dat we een goede match zijn\"",
+   "source": "ESPN",
+   "link": "https://www.espn.nl/voetbal/artikel/_/id/17684753/nec-presenteert-titz-duitser-tekent-tot-2029",
+   "published": "2026-12-29T20:35:38Z",
+   "clubs": [
+    "nec"
+   ],
+   "player": null
+  },
+  {
    "id": "1ae147ed380a",
    "title": "Ajax lijkt na Belgische explosie regie kwijt te zijn met verhuurde Konadu",
    "source": "VI",
@@ -855,6 +944,17 @@
    "published": "2026-12-29T16:16:44Z",
    "clubs": [
     "nec"
+   ],
+   "player": null
+  },
+  {
+   "id": "030c448321c9",
+   "title": "Cambuur en Villarreal zijn akkoord over recordtransfer Hamache",
+   "source": "ESPN",
+   "link": "https://www.espn.nl/voetbal/artikel/_/id/17682480/cambuur-verkoopt-hamache-voor-miljoenen-aan-villarreal",
+   "published": "2026-12-29T15:50:01Z",
+   "clubs": [
+    "cambuur"
    ],
    "player": null
   },
@@ -1586,6 +1686,28 @@
     "ajax"
    ],
    "player": null
+  },
+  {
+   "id": "491b076e3728",
+   "title": "Pascal Jansen nieuwe trainer Feyenoord",
+   "source": "ESPN",
+   "link": "https://www.espn.nl/voetbal/artikel/_/id/17675608/pascal-jansen-nieuwe-trainer-feyenoord",
+   "published": "2026-12-27T14:43:39Z",
+   "clubs": [
+    "feyenoord"
+   ],
+   "player": {
+    "name": "Pascal Jansen",
+    "photo": {
+     "artist": "Bryan Berlin",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Pascal_Jansen_NYCFC_v_Charlotte_20_Sep_2025-042_(cropped).jpg",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Pascal_Jansen_NYCFC_v_Charlotte_20_Sep_2025-042_%28cropped%29.jpg/960px-Pascal_Jansen_NYCFC_v_Charlotte_20_Sep_2025-042_%28cropped%29.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Pascal_Jansen_NYCFC_v_Charlotte_20_Sep_2025-042_%28cropped%29.jpg/500px-Pascal_Jansen_NYCFC_v_Charlotte_20_Sep_2025-042_%28cropped%29.jpg"
+    },
+    "qid": "Q20978395"
+   }
   },
   {
    "id": "aa4088030ca5",
@@ -9170,160 +9292,6 @@
    "published": "2026-12-05T09:46:42Z",
    "clubs": [
     "fortuna"
-   ],
-   "player": null
-  },
-  {
-   "id": "6b50d11195cf",
-   "title": "Flick richt zich tot 'Ajax-target': 'Gezegd dat hij tweede kans moet grijpen'",
-   "source": "Voetbalprimeur",
-   "link": "https://www.voetbalprimeur.nl/nieuws/2166473/hansi-flick-richt-zich-tot-ajax-target-bisiwu-tweede-kans.html",
-   "published": "2026-12-05T06:43:00Z",
-   "clubs": [
-    "ajax"
-   ],
-   "player": null
-  },
-  {
-   "id": "2594d709e3d6",
-   "title": "Van Hanegem hoopt op versterkingen bij Feyenoord: 'Maar dan moet er geld zijn'",
-   "source": "Voetbalprimeur",
-   "link": "https://www.voetbalprimeur.nl/videos/2165976/van-hanegem-hoopt-op-winterse-versterkingen-bij-feyenoord.html",
-   "published": "2026-12-04T22:10:00Z",
-   "clubs": [
-    "feyenoord"
-   ],
-   "player": null
-  },
-  {
-   "id": "61ee0eea9e35",
-   "title": "Groningen treurt, Telstar haalt opgelucht adem: \"Groningen-thuis een punt, daar teken ik voor\"",
-   "source": "ESPN",
-   "link": "https://www.espn.nl/voetbal/artikel/_/id/17601766/koeman-tevreden-met-punt-telstar-groningen-treurt",
-   "published": "2026-12-04T21:29:56Z",
-   "clubs": [
-    "telstar"
-   ],
-   "player": null
-  },
-  {
-   "id": "426f48ca7124",
-   "title": "Flick geeft Ajax-transferdoelwit duidelijke waarschuwing: 'Je hebt een tweede kans'",
-   "source": "FCUpdate",
-   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/jesse-bisiwu-hansi-flick-waarschuwing-barcelona-ajax",
-   "published": "2026-12-04T21:02:09Z",
-   "clubs": [
-    "ajax"
-   ],
-   "player": null
-  },
-  {
-   "id": "936b808493ac",
-   "title": "'Topclubs uit grote competities willen Van Bommel, PSV zet in op recordtransfer'",
-   "source": "Voetbalprimeur",
-   "link": "https://www.voetbalprimeur.nl/nieuws/2166433/ac-milan-en-bayern-munchen-volgen-psv-er-ruben-van-bommel.html",
-   "published": "2026-12-04T20:05:34Z",
-   "clubs": [
-    "psv"
-   ],
-   "player": {
-    "name": "Ruben van Bommel",
-    "photo": {
-     "artist": "Carlo Bruil Fotografie",
-     "license": "CC BY 2.0",
-     "license_url": "https://creativecommons.org/licenses/by/2.0",
-     "page": "https://commons.wikimedia.org/wiki/File:Ruben_van_Bommel_-_Go_Ahead_Eagles_-_AZ_-_53716563287_(2024).jpg",
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Ruben_van_Bommel_-_Go_Ahead_Eagles_-_AZ_-_53716563287_%282024%29.jpg/960px-Ruben_van_Bommel_-_Go_Ahead_Eagles_-_AZ_-_53716563287_%282024%29.jpg",
-     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Ruben_van_Bommel_-_Go_Ahead_Eagles_-_AZ_-_53716563287_%282024%29.jpg/500px-Ruben_van_Bommel_-_Go_Ahead_Eagles_-_AZ_-_53716563287_%282024%29.jpg"
-    },
-    "qid": "Q113472436"
-   }
-  },
-  {
-   "id": "4717075256cd",
-   "title": "PSV zet in op recordtransfer: 'Minimaal zestig miljoen euro voor Van Bommel'",
-   "source": "FCUpdate",
-   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/ruben-van-bommel-psv-vraagprijs-recordtransfer-zestig-miljoen",
-   "published": "2026-12-04T19:50:29Z",
-   "clubs": [
-    "psv"
-   ],
-   "player": {
-    "name": "Ruben van Bommel",
-    "photo": {
-     "artist": "Carlo Bruil Fotografie",
-     "license": "CC BY 2.0",
-     "license_url": "https://creativecommons.org/licenses/by/2.0",
-     "page": "https://commons.wikimedia.org/wiki/File:Ruben_van_Bommel_-_Go_Ahead_Eagles_-_AZ_-_53716563287_(2024).jpg",
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Ruben_van_Bommel_-_Go_Ahead_Eagles_-_AZ_-_53716563287_%282024%29.jpg/960px-Ruben_van_Bommel_-_Go_Ahead_Eagles_-_AZ_-_53716563287_%282024%29.jpg",
-     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Ruben_van_Bommel_-_Go_Ahead_Eagles_-_AZ_-_53716563287_%282024%29.jpg/500px-Ruben_van_Bommel_-_Go_Ahead_Eagles_-_AZ_-_53716563287_%282024%29.jpg"
-    },
-    "qid": "Q113472436"
-   }
-  },
-  {
-   "id": "451f911a18df",
-   "title": "René Hake heeft na Feyenoord-vertrek nieuwe club en gaat bijzonder avontuur aan",
-   "source": "Voetbalprimeur",
-   "link": "https://www.voetbalprimeur.nl/nieuws/2166426/rene-hake-nieuwe-trainer-pafos.html",
-   "published": "2026-12-04T19:29:47Z",
-   "clubs": [
-    "feyenoord"
-   ],
-   "player": {
-    "name": "René Hake",
-    "qid": "Q2791432",
-    "photo": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Rene_hake-1573418484.jpg/960px-Rene_hake-1573418484.jpg",
-     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Rene_hake-1573418484.jpg/500px-Rene_hake-1573418484.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Rene_hake-1573418484.jpg",
-     "artist": "Martijn Kleingeerts",
-     "license": "CC BY-SA 4.0",
-     "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
-    }
-   }
-  },
-  {
-   "id": "7bd27a347355",
-   "title": "René Hake tekent voor 2,5 jaar en maakt verrassende stap na Feyenoord-vertrek",
-   "source": "FCUpdate",
-   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/rene-hake-nieuwe-trainer-pafos-fc-cyprus",
-   "published": "2026-12-04T19:11:00Z",
-   "clubs": [
-    "feyenoord"
-   ],
-   "player": {
-    "name": "René Hake",
-    "qid": "Q2791432",
-    "photo": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Rene_hake-1573418484.jpg/960px-Rene_hake-1573418484.jpg",
-     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Rene_hake-1573418484.jpg/500px-Rene_hake-1573418484.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Rene_hake-1573418484.jpg",
-     "artist": "Martijn Kleingeerts",
-     "license": "CC BY-SA 4.0",
-     "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
-    }
-   }
-  },
-  {
-   "id": "fe4217a5182a",
-   "title": "Driessen wijst opvolger Wijndal aan bij Ajax: 'Echt doodzonde...'",
-   "source": "FCUpdate",
-   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/ajax-valentijn-driessen-oleksandr-zinchenko-opvolger-owen-wijndal",
-   "published": "2026-12-04T18:55:00Z",
-   "clubs": [
-    "ajax"
-   ],
-   "player": null
-  },
-  {
-   "id": "2c9d8f2a90e4",
-   "title": "'Hij loopt Ouazane en Brandt in de weg bij Ajax. Hij heeft zo weinig kwaliteit'",
-   "source": "Voetbalprimeur",
-   "link": "https://www.voetbalprimeur.nl/nieuws/2166416/driessen-kritisch-op-ajax-back-gaaei.html",
-   "published": "2026-12-04T18:47:11Z",
-   "clubs": [
-    "ajax"
    ],
    "player": null
   }
