@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T23:45:32Z",
+ "updated": "2026-12-31T06:46:41Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -107,6 +107,28 @@
   }
  ],
  "items": [
+  {
+   "id": "949c188169cb",
+   "title": "VI: Paris FC 'blijft pushen' voor PSV-target De Bruyne, Belg heeft één prioriteit",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2175684/paris-fc-blijft-pushen-voor-kevin-de-bruyne-die-naar-psv-wil.html",
+   "published": "2026-12-31T05:52:00Z",
+   "clubs": [
+    "psv"
+   ],
+   "player": {
+    "name": "Kevin De Bruyne",
+    "photo": {
+     "artist": "Bryan Berlin",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_(cropped).jpg",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/960px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/500px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg"
+    },
+    "qid": "Q357984"
+   }
+  },
   {
    "id": "915dddb15f51",
    "title": "Boulahrouz heeft transfertip voor Feyenoord: 'Dynamische speler met bravoure'",
@@ -9311,17 +9333,6 @@
    "published": "2026-12-04T11:43:26Z",
    "clubs": [
     "ajax"
-   ],
-   "player": null
-  },
-  {
-   "id": "3c8ba4489f5c",
-   "title": "Excelsior haalt Bijl terug naar de Eredivisie",
-   "source": "VI",
-   "link": "https://www.vi.nl/nieuws/excelsior-haalt-bijl-terug-naar-de-eredivisie",
-   "published": "2026-12-04T08:08:14Z",
-   "clubs": [
-    "excelsior"
    ],
    "player": null
   }
