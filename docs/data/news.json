@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T21:56:51Z",
+ "updated": "2027-01-01T11:24:09Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -107,6 +107,197 @@
   }
  ],
  "items": [
+  {
+   "id": "573a4d1687e6",
+   "title": "TransferTalk | Verdediger verlaat FC Groningen voor Chinees avontuur, Alexis Sánchez alweer op weg naar uitgang in MLS",
+   "source": "AD",
+   "link": "https://www.ad.nl/voetbal/transfertalk-verdediger-verlaat-fc-groningen-voor-chinees-avontuur-alexis-sanchez-alweer-op-weg-naar-uitgang-in-mls~abfbf81f/",
+   "published": "2027-01-01T10:48:00Z",
+   "clubs": [
+    "groningen"
+   ],
+   "player": {
+    "name": "Alexis Sánchez",
+    "qid": "Q180553",
+    "photo": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Alexis_Sanchez_Arsenal_Vs_Burnley_%2824736448805%29_%28cropped%29_%28cropped%29.jpg/960px-Alexis_Sanchez_Arsenal_Vs_Burnley_%2824736448805%29_%28cropped%29_%28cropped%29.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Alexis_Sanchez_Arsenal_Vs_Burnley_%2824736448805%29_%28cropped%29_%28cropped%29.jpg/500px-Alexis_Sanchez_Arsenal_Vs_Burnley_%2824736448805%29_%28cropped%29_%28cropped%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Alexis_Sanchez_Arsenal_Vs_Burnley_(24736448805)_(cropped)_(cropped).jpg",
+     "artist": "joshjdss",
+     "license": "CC BY 2.0",
+     "license_url": "https://creativecommons.org/licenses/by/2.0"
+    }
+   }
+  },
+  {
+   "id": "144dbff9c1b1",
+   "title": "'Hij wordt de duurste Eredivisie-transfer van 2027, PSV geeft meeste geld uit'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/videos/2176021/ruben-van-bommel-wordt-duurste-eredivisie-transfer-van-2027.html",
+   "published": "2027-01-01T10:33:48Z",
+   "clubs": [
+    "psv"
+   ],
+   "player": null
+  },
+  {
+   "id": "3145be8373c2",
+   "title": "LIVE Transfermarkt | Marco Rente verlaat FC Groningen voor Shanghai Shenhua FC",
+   "source": "De Telegraaf",
+   "link": "https://www.telegraaf.nl/sport/voetbal/live-transfermarkt-marco-rente-verlaat-fc-groningen-voor-shanghai-shenhua-fc/166943151.html",
+   "published": "2027-01-01T10:13:19Z",
+   "clubs": [
+    "groningen"
+   ],
+   "player": {
+    "name": "Marco Rente",
+    "qid": "Q96678403",
+    "photo": null
+   }
+  },
+  {
+   "id": "1fd9a73a7627",
+   "title": "Voormalig PSV-target en Premier League-spits is spoorloos: 'Geen idee waar hij is'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2176008/voormalig-psv-target-vaz-spoorloos-bij-hull-city-geen-idee-waar-hij-is.html",
+   "published": "2027-01-01T09:58:00Z",
+   "clubs": [
+    "psv"
+   ],
+   "player": null
+  },
+  {
+   "id": "32d9b316de33",
+   "title": "'Toevalstreffer kan Feyenoord veel geld opleveren, ook Steijn open voor transfer'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2175993/toevalstreffer-targhalline-kan-feyenoord-veel-geld-opleveren.html",
+   "published": "2027-01-01T08:56:00Z",
+   "clubs": [
+    "feyenoord"
+   ],
+   "player": null
+  },
+  {
+   "id": "ec2c5fddc25f",
+   "title": "FC Groningen kondigt transfer naar China aan: 'Deze kans belangrijk voor me'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2175988/rente-verruilt-fc-groningen-voor-opvallend-avontuur-bij-shanghai-shenhua.html",
+   "published": "2027-01-01T08:37:07Z",
+   "clubs": [
+    "groningen"
+   ],
+   "player": null
+  },
+  {
+   "id": "5995b9f25e99",
+   "title": "'Míchel wil daar ook wel versterking bij Ajax, maar dat ligt minder voor de hand'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2175989/vi-ziet-belangrijkste-uitdaging-cruijff-bij-ajax-clubs-azen-op-ouazane.html",
+   "published": "2027-01-01T08:24:00Z",
+   "clubs": [
+    "ajax"
+   ],
+   "player": {
+    "name": "Míchel",
+    "photo": {
+     "artist": "HulkMadridista",
+     "license": "CC BY-SA 3.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Michel09.jpg",
+     "src": "https://upload.wikimedia.org/wikipedia/commons/9/90/Michel09.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/9/90/Michel09.jpg"
+    },
+    "qid": "Q558689"
+   }
+  },
+  {
+   "id": "d662b68b37ed",
+   "title": "Dit is FC Utrecht van plan op de winterse transfermarkt",
+   "source": "VI",
+   "link": "https://www.vi.nl/pro/dit-is-fc-utrecht-van-plan-op-de-winterse-transfermarkt",
+   "published": "2027-01-01T07:23:38Z",
+   "clubs": [
+    "utrecht"
+   ],
+   "player": null
+  },
+  {
+   "id": "724278fe5c12",
+   "title": "Dit is Sparta van plan op de winterse transfermarkt",
+   "source": "VI",
+   "link": "https://www.vi.nl/pro/dit-is-sparta-van-plan-op-de-winterse-transfermarkt",
+   "published": "2027-01-01T07:23:33Z",
+   "clubs": [
+    "sparta"
+   ],
+   "player": null
+  },
+  {
+   "id": "a3a786aca5ea",
+   "title": "Dit is Telstar van plan op de winterse transfermarkt",
+   "source": "VI",
+   "link": "https://www.vi.nl/pro/dit-is-telstar-van-plan-op-de-winterse-transfermarkt",
+   "published": "2027-01-01T07:23:22Z",
+   "clubs": [
+    "telstar"
+   ],
+   "player": null
+  },
+  {
+   "id": "a13f34db9d2d",
+   "title": "Dit is ADO Den Haag van plan op de winterse transfermarkt",
+   "source": "VI",
+   "link": "https://www.vi.nl/pro/dit-is-ado-den-haag-van-plan-op-de-winterse-transfermarkt",
+   "published": "2027-01-01T07:22:57Z",
+   "clubs": [
+    "ado"
+   ],
+   "player": null
+  },
+  {
+   "id": "01830da69b84",
+   "title": "Dit is Willem II van plan op de winterse transfermarkt",
+   "source": "VI",
+   "link": "https://www.vi.nl/pro/dit-is-willem-ii-van-plan-op-de-winterse-transfermarkt",
+   "published": "2027-01-01T07:18:00Z",
+   "clubs": [
+    "willem2"
+   ],
+   "player": null
+  },
+  {
+   "id": "ffac54f1ac8c",
+   "title": "Dit is PEC Zwolle van plan op de winterse transfermarkt",
+   "source": "VI",
+   "link": "https://www.vi.nl/pro/dit-is-pec-zwolle-van-plan-op-de-winterse-transfermarkt",
+   "published": "2027-01-01T07:14:00Z",
+   "clubs": [
+    "pec"
+   ],
+   "player": null
+  },
+  {
+   "id": "3581893c8537",
+   "title": "Dit is SC Cambuur van plan op de winterse transfermarkt",
+   "source": "VI",
+   "link": "https://www.vi.nl/pro/dit-is-sc-cambuur-van-plan-op-de-winterse-transfermarkt",
+   "published": "2027-01-01T07:12:00Z",
+   "clubs": [
+    "cambuur"
+   ],
+   "player": null
+  },
+  {
+   "id": "eeae118e0cd2",
+   "title": "Bosz zag PSV-smaakmaker vertrekken: 'Was zó goed dat gemakzucht op de loer lag'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2175770/bosz-blikt-terug-op-de-periode-van-veerman-bij-psv.html",
+   "published": "2027-01-01T07:11:00Z",
+   "clubs": [
+    "psv"
+   ],
+   "player": null
+  },
   {
    "id": "374055adfc97",
    "title": "ADO-vertrekker baalt van ontslag: 'Ik snap die keuze van ADO nog steeds niet'",
@@ -9082,218 +9273,6 @@
      "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
     }
    }
-  },
-  {
-   "id": "c010de097d6d",
-   "title": "Koopmeiners haalt uit naar Gözübüyük na AZ-nederlaag: 'Word daar schijtziek van'",
-   "source": "Voetbalprimeur",
-   "link": "https://www.voetbalprimeur.nl/nieuws/2166799/koopmeiners-haalt-uit-naar-gozubuyuk-na-az-nederlaag.html",
-   "published": "2026-12-05T22:32:09Z",
-   "clubs": [
-    "az"
-   ],
-   "player": null
-  },
-  {
-   "id": "5074c3bbc098",
-   "title": "PEC trekt knappe serie door in duel zonder veel hoogtepunten",
-   "source": "VI",
-   "link": "https://www.vi.nl/nieuws/pec-trekt-knappe-serie-door-in-duel-zonder-veel-hoogtepunten",
-   "published": "2026-12-05T21:51:00Z",
-   "clubs": [
-    "pec"
-   ],
-   "player": null
-  },
-  {
-   "id": "6ebf9d56ce03",
-   "title": "PSV slaat in chaotische slotfase toe tegen AZ en trekt overwinning over de streep",
-   "source": "Voetbalprimeur",
-   "link": "https://www.voetbalprimeur.nl/nieuws/2166773/psv-slaat-toe-in-chaotische-slotfase-tegen-az-en-dankt-matchwinner-obispo.html",
-   "published": "2026-12-05T21:39:14Z",
-   "clubs": [
-    "psv",
-    "az"
-   ],
-   "player": null
-  },
-  {
-   "id": "a58949691406",
-   "title": "Steijn geeft duidelijk signaal af na vraag over mogelijk vertrek bij Feyenoord",
-   "source": "Voetbalprimeur",
-   "link": "https://www.voetbalprimeur.nl/videos/2166725/steijn-houdt-kaken-op-elkaar-over-eventuele-transfer-bij-feyenoord.html",
-   "published": "2026-12-05T18:50:00Z",
-   "clubs": [
-    "feyenoord"
-   ],
-   "player": null
-  },
-  {
-   "id": "64556812a073",
-   "title": "LIVE eredivisie | Bosz kiest voor koppel Til en Mijnans in kraker tegen AZ, Perisic keert terug in de basis",
-   "source": "AD",
-   "link": "https://www.ad.nl/voetbal/live-eredivisie-bosz-kiest-voor-koppel-til-en-mijnans-in-kraker-tegen-az-perisic-keert-terug-in-de-basis~afed7bfc/",
-   "published": "2026-12-05T17:50:00Z",
-   "clubs": [
-    "az"
-   ],
-   "player": {
-    "name": "Ivan Perišić",
-    "qid": "Q161054",
-    "photo": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Ivan_Perisic_Croatia_v_Portugal_2_July_2026-033.jpg/960px-Ivan_Perisic_Croatia_v_Portugal_2_July_2026-033.jpg",
-     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Ivan_Perisic_Croatia_v_Portugal_2_July_2026-033.jpg/500px-Ivan_Perisic_Croatia_v_Portugal_2_July_2026-033.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Ivan_Perisic_Croatia_v_Portugal_2_July_2026-033.jpg",
-     "artist": "Bryan Berlin",
-     "license": "CC BY-SA 4.0",
-     "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
-    }
-   }
-  },
-  {
-   "id": "1bbfa48428ec",
-   "title": "Praat mee op VP: Perisic keert terug in opstelling van PSV voor uitduel met AZ",
-   "source": "Voetbalprimeur",
-   "link": "https://www.voetbalprimeur.nl/nieuws/2166517/praat-mee-op-vp-az-psv.html",
-   "published": "2026-12-05T17:50:00Z",
-   "clubs": [
-    "psv",
-    "az"
-   ],
-   "player": {
-    "name": "Ivan Perišić",
-    "qid": "Q161054",
-    "photo": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Ivan_Perisic_Croatia_v_Portugal_2_July_2026-033.jpg/960px-Ivan_Perisic_Croatia_v_Portugal_2_July_2026-033.jpg",
-     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Ivan_Perisic_Croatia_v_Portugal_2_July_2026-033.jpg/500px-Ivan_Perisic_Croatia_v_Portugal_2_July_2026-033.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Ivan_Perisic_Croatia_v_Portugal_2_July_2026-033.jpg",
-     "artist": "Bryan Berlin",
-     "license": "CC BY-SA 4.0",
-     "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
-    }
-   }
-  },
-  {
-   "id": "fd7d2feed50f",
-   "title": "Perisic keert terug bij PSV in kraker tegen AZ",
-   "source": "VI",
-   "link": "https://www.vi.nl/nieuws/perisic-keert-terug-bij-psv-in-kraker-tegen-az",
-   "published": "2026-12-05T17:49:25Z",
-   "clubs": [
-    "psv",
-    "az"
-   ],
-   "player": {
-    "name": "Ivan Perišić",
-    "qid": "Q161054",
-    "photo": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Ivan_Perisic_Croatia_v_Portugal_2_July_2026-033.jpg/960px-Ivan_Perisic_Croatia_v_Portugal_2_July_2026-033.jpg",
-     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Ivan_Perisic_Croatia_v_Portugal_2_July_2026-033.jpg/500px-Ivan_Perisic_Croatia_v_Portugal_2_July_2026-033.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Ivan_Perisic_Croatia_v_Portugal_2_July_2026-033.jpg",
-     "artist": "Bryan Berlin",
-     "license": "CC BY-SA 4.0",
-     "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
-    }
-   }
-  },
-  {
-   "id": "3f81473fddc7",
-   "title": "PSV houdt oren gespitst: Tillman mist ex-club en staat open voor terugkeer",
-   "source": "FCUpdate",
-   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/psv-malik-tillman-terugkeer-bayer-leverkusen-winterse-transfer",
-   "published": "2026-12-05T14:16:28Z",
-   "clubs": [
-    "psv"
-   ],
-   "player": null
-  },
-  {
-   "id": "dd72c88e06d9",
-   "title": "'Details over schorsing Obi: Willem II-huurling had 'misverstand' met Streppel'",
-   "source": "Voetbalprimeur",
-   "link": "https://www.voetbalprimeur.nl/nieuws/2166584/obi-had-misverstand-met-streppel-bij-willem-ii.html",
-   "published": "2026-12-05T12:17:49Z",
-   "clubs": [
-    "willem2"
-   ],
-   "player": null
-  },
-  {
-   "id": "4090eadca026",
-   "title": "'PSV houdt oren gespitst: Tillman mist ex-club en staat open voor terugkeer'",
-   "source": "Voetbalprimeur",
-   "link": "https://www.voetbalprimeur.nl/nieuws/2166564/tillman-staat-open-voor-terugkeer-naar-psv.html",
-   "published": "2026-12-05T11:28:31Z",
-   "clubs": [
-    "psv"
-   ],
-   "player": null
-  },
-  {
-   "id": "58d1f8f4bd72",
-   "title": "Nog meer zorgen om PSV-target Kevin De Bruyne, tijd begint te dringen voor Belg",
-   "source": "Voetbalprimeur",
-   "link": "https://www.voetbalprimeur.nl/nieuws/2166477/psv-target-kevin-de-bruyne-kampt-nog-altijd-met-blessure.html",
-   "published": "2026-12-05T10:50:00Z",
-   "clubs": [
-    "psv"
-   ],
-   "player": {
-    "name": "Kevin De Bruyne",
-    "photo": {
-     "artist": "Bryan Berlin",
-     "license": "CC BY-SA 4.0",
-     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-     "page": "https://commons.wikimedia.org/wiki/File:Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_(cropped).jpg",
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/960px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg",
-     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/500px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg"
-    },
-    "qid": "Q357984"
-   }
-  },
-  {
-   "id": "dd38d8a7aec9",
-   "title": "Surprise bij open training Cambuur voor derby: aanvoerder Baouf verlengt contract",
-   "source": "VI",
-   "link": "https://www.vi.nl/nieuws/surprise-bij-open-training-cambuur-voor-derby-aanvoerder-baouf-verlengt-contract",
-   "published": "2026-12-05T10:41:37Z",
-   "clubs": [
-    "cambuur"
-   ],
-   "player": null
-  },
-  {
-   "id": "a46e258cd412",
-   "title": "Cambuur-steunpilaar tekent onder toeziend oog van duizenden fans nieuw contract",
-   "source": "Voetbalprimeur",
-   "link": "https://www.voetbalprimeur.nl/nieuws/2166550/cambuur-steunpilaar-verrast-fans-met-nieuw-contract.html",
-   "published": "2026-12-05T10:40:49Z",
-   "clubs": [
-    "cambuur"
-   ],
-   "player": null
-  },
-  {
-   "id": "afb5c3e0e900",
-   "title": "Cambuur-smaakmaker Baouf verlengt contract tijdens laatste training voor Friese derby",
-   "source": "ESPN",
-   "link": "https://www.espn.nl/voetbal/artikel/_/id/17603489/ismael-baouf-verlengt-contract-bij-cambuur-op-training",
-   "published": "2026-12-05T10:35:03Z",
-   "clubs": [
-    "cambuur"
-   ],
-   "player": null
-  },
-  {
-   "id": "f20136e95af3",
-   "title": "Winterse transfer Ihattaren voorspeld: 'Zonder hem staat Fortuna vijftiende'",
-   "source": "Voetbalprimeur",
-   "link": "https://www.voetbalprimeur.nl/nieuws/2166527/winters-vertrek-gouden-ei-ihattaren-verwacht-klaar-voor-nederlandse-top.html",
-   "published": "2026-12-05T09:46:42Z",
-   "clubs": [
-    "fortuna"
-   ],
-   "player": null
   }
  ]
 }

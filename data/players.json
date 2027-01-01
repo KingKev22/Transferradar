@@ -67,6 +67,21 @@
   "checked": "2026-12-13T16:26:26+00:00",
   "player": null
  },
+ "alexis sanchez": {
+  "checked": "2027-01-01T11:24:15+00:00",
+  "player": {
+   "name": "Alexis Sánchez",
+   "photo": {
+    "artist": "joshjdss",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Alexis_Sanchez_Arsenal_Vs_Burnley_(24736448805)_(cropped)_(cropped).jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Alexis_Sanchez_Arsenal_Vs_Burnley_%2824736448805%29_%28cropped%29_%28cropped%29.jpg/960px-Alexis_Sanchez_Arsenal_Vs_Burnley_%2824736448805%29_%28cropped%29_%28cropped%29.jpg",
+    "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Alexis_Sanchez_Arsenal_Vs_Burnley_%2824736448805%29_%28cropped%29_%28cropped%29.jpg/500px-Alexis_Sanchez_Arsenal_Vs_Burnley_%2824736448805%29_%28cropped%29_%28cropped%29.jpg"
+   },
+   "qid": "Q180553"
+  }
+ },
  "alfred|nec": {
   "checked": "2026-12-08T15:25:15+00:00",
   "player": null
@@ -360,7 +375,7 @@
   "player": null
  },
  "bosz|psv": {
-  "checked": "2026-12-08T15:24:59+00:00",
+  "checked": "2027-01-01T11:24:30+00:00",
   "player": null
  },
  "boulahrouz|feyenoord": {
@@ -479,6 +494,10 @@
  },
  "carrizo|ajax": {
   "checked": "2026-12-31T21:56:57+00:00",
+  "player": null
+ },
+ "china|groningen": {
+  "checked": "2027-01-01T11:24:27+00:00",
   "player": null
  },
  "cillessen|gae": {
@@ -1901,6 +1920,14 @@
   "checked": "2026-12-21T15:44:55+00:00",
   "player": null
  },
+ "marco rente": {
+  "checked": "2027-01-01T11:24:19+00:00",
+  "player": {
+   "name": "Marco Rente",
+   "photo": null,
+   "qid": "Q96678403"
+  }
+ },
  "marcos leonardo": {
   "checked": "2026-12-14T16:57:59+00:00",
   "player": {
@@ -2717,6 +2744,10 @@
   "checked": "2026-12-20T01:59:26+00:00",
   "player": null
  },
+ "shanghai shenhua fc": {
+  "checked": "2027-01-01T11:24:17+00:00",
+  "player": null
+ },
  "sierhuis|nec": {
   "checked": "2026-12-21T05:53:14+00:00",
   "player": null
@@ -2794,7 +2825,7 @@
   "player": null
  },
  "steijn|feyenoord": {
-  "checked": "2026-12-05T22:05:35+00:00",
+  "checked": "2027-01-01T11:24:25+00:00",
   "player": null
  },
  "steven gerrard": {
@@ -2957,6 +2988,10 @@
   "checked": "2026-12-04T00:03:15+00:00",
   "player": null
  },
+ "toevalstreffer|feyenoord": {
+  "checked": "2027-01-01T11:24:22+00:00",
+  "player": null
+ },
  "toe|fortuna": {
   "checked": "2026-11-18T16:23:19+00:00",
   "player": null
@@ -3009,6 +3044,10 @@
  },
  "transferklapper|twente": {
   "checked": "2026-11-19T01:36:46+00:00",
+  "player": null
+ },
+ "transfermarkt|groningen": {
+  "checked": "2027-01-01T11:24:21+00:00",
   "player": null
  },
  "transferrecord sc": {
@@ -3368,6 +3407,10 @@
  },
  "was|az": {
   "checked": "2026-12-04T19:35:21+00:00",
+  "player": null
+ },
+ "was|psv": {
+  "checked": "2027-01-01T11:24:32+00:00",
   "player": null
  },
  "weghorst|twente": {
