@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T11:24:09Z",
+ "updated": "2027-01-01T20:00:16Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -107,6 +107,182 @@
   }
  ],
  "items": [
+  {
+   "id": "283bd5c100e5",
+   "title": "'Ajax overweegt verhuurperiode af te breken, FC Volendam komt in beeld'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2176148/ajax-overweegt-verhuurperiode-rijkhoff-bij-andorra-af-te-breken.html",
+   "published": "2027-01-01T19:44:21Z",
+   "clubs": [
+    "ajax"
+   ],
+   "player": null
+  },
+  {
+   "id": "5250db2ae6b9",
+   "title": "LIVE: meer details over De Bruyne-bod PSV, Iraola spreekt over Chiesa",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2175467/live-transfers-alle-ontwikkelingen-op-de-winterse-transfermarkt.html",
+   "published": "2027-01-01T17:32:49Z",
+   "clubs": [
+    "psv"
+   ],
+   "player": {
+    "name": "Kevin De Bruyne",
+    "photo": {
+     "artist": "Bryan Berlin",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_(cropped).jpg",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/960px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/500px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg"
+    },
+    "qid": "Q357984"
+   }
+  },
+  {
+   "id": "2e8b3c368932",
+   "title": "TransferTalk | Verdediger verlaat FC Groningen voor Chinees avontuur, Joël Zwarts onderweg naar Parma",
+   "source": "AD",
+   "link": "https://www.ad.nl/voetbal/transfertalk-verdediger-verlaat-fc-groningen-voor-chinees-avontuur-joel-zwarts-onderweg-naar-parma~abfbf81f/",
+   "published": "2027-01-01T16:03:00Z",
+   "clubs": [
+    "groningen"
+   ],
+   "player": {
+    "name": "Joël Zwarts",
+    "qid": "Q61653603",
+    "photo": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Jo%C3%ABl_Zwarts.jpg/960px-Jo%C3%ABl_Zwarts.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Jo%C3%ABl_Zwarts.jpg/500px-Jo%C3%ABl_Zwarts.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Jo%C3%ABl_Zwarts.jpg",
+     "artist": "Biso",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+   }
+  },
+  {
+   "id": "caa2807581d4",
+   "title": "PSV legt nieuw miljoenenbod neer bij Napoli in hoop op akkoord over De Bruyne",
+   "source": "NU.nl",
+   "link": "https://www.nu.nl/voetbal/6421544/psv-legt-nieuw-miljoenenbod-neer-bij-napoli-in-hoop-op-akkoord-over-de-bruyne.html",
+   "published": "2027-01-01T12:43:21Z",
+   "clubs": [
+    "psv"
+   ],
+   "player": {
+    "name": "Kevin De Bruyne",
+    "photo": {
+     "artist": "Bryan Berlin",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_(cropped).jpg",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/960px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/500px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg"
+    },
+    "qid": "Q357984"
+   }
+  },
+  {
+   "id": "92227c010214",
+   "title": "‘Grote naam zet deur open voor winters vertrek bij Feyenoord’",
+   "source": "FCUpdate",
+   "link": "https://www.fcupdate.nl/voetbalnieuws/2027/01/feyenoord-open-voor-winters-vertrek",
+   "published": "2027-01-01T12:43:15Z",
+   "clubs": [
+    "feyenoord"
+   ],
+   "player": null
+  },
+  {
+   "id": "21653b06a1dd",
+   "title": "PSV legt bij Napoli verhoogd bod neer voor Kevin De Bruyne",
+   "source": "De Telegraaf",
+   "link": "https://www.telegraaf.nl/sport/voetbal/psv-legt-bij-napoli-verhoogd-bod-neer-voor-kevin-de-bruyne/166948872.html",
+   "published": "2027-01-01T12:32:04Z",
+   "clubs": [
+    "psv"
+   ],
+   "player": {
+    "name": "Kevin De Bruyne",
+    "photo": {
+     "artist": "Bryan Berlin",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_(cropped).jpg",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/960px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/500px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg"
+    },
+    "qid": "Q357984"
+   }
+  },
+  {
+   "id": "a781741da4db",
+   "title": "PSV schakelt door en brengt nieuw bod uit op Kevin De Bruyne",
+   "source": "FCUpdate",
+   "link": "https://www.fcupdate.nl/voetbalnieuws/2027/01/psv-nieuw-bod-kevin-de-bruyne-napoli",
+   "published": "2027-01-01T12:27:01Z",
+   "clubs": [
+    "psv"
+   ],
+   "player": {
+    "name": "Kevin De Bruyne",
+    "photo": {
+     "artist": "Bryan Berlin",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_(cropped).jpg",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/960px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/500px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg"
+    },
+    "qid": "Q357984"
+   }
+  },
+  {
+   "id": "1cb0433ae2d7",
+   "title": "PSV legt nieuw De Bruyne-bod neer bij Napoli",
+   "source": "VI",
+   "link": "https://www.vi.nl/nieuws/psv-legt-nieuw-de-bruyne-bod-neer-bij-napoli",
+   "published": "2027-01-01T12:10:16Z",
+   "clubs": [
+    "psv"
+   ],
+   "player": {
+    "name": "Kevin De Bruyne",
+    "photo": {
+     "artist": "Bryan Berlin",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_(cropped).jpg",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/960px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/500px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg"
+    },
+    "qid": "Q357984"
+   }
+  },
+  {
+   "id": "e1c0767e53e6",
+   "title": "PSV komt met verhoogd bod op Kevin De Bruyne, Belg mogelijk mee op trainingskamp naar Spanje",
+   "source": "AD",
+   "link": "https://www.ad.nl/voetbal/psv-komt-met-verhoogd-bod-op-kevin-de-bruyne-belg-mogelijk-mee-op-trainingskamp-naar-spanje~a6ba6f32/",
+   "published": "2027-01-01T11:56:00Z",
+   "clubs": [
+    "psv"
+   ],
+   "player": {
+    "name": "Kevin De Bruyne",
+    "photo": {
+     "artist": "Bryan Berlin",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_(cropped).jpg",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/960px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/500px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg"
+    },
+    "qid": "Q357984"
+   }
+  },
   {
    "id": "573a4d1687e6",
    "title": "TransferTalk | Verdediger verlaat FC Groningen voor Chinees avontuur, Alexis Sánchez alweer op weg naar uitgang in MLS",
@@ -9119,160 +9295,6 @@
     "pec"
    ],
    "player": null
-  },
-  {
-   "id": "578b4a72642c",
-   "title": "Mark van Bommel acht kans groot dat De Bruyne in januari vertrekt: \"Zou bij PSV passen\"",
-   "source": "ESPN",
-   "link": "https://www.espn.nl/voetbal/artikel/_/id/17612073/van-bommel-acht-kans-groot-dat-de-bruyne-in-januari-vertrekt-bij-napoli-en-ziet-psv-passen",
-   "published": "2026-12-07T08:37:34Z",
-   "clubs": [
-    "psv"
-   ],
-   "player": {
-    "name": "Mark van Bommel",
-    "qid": "Q151853",
-    "photo": {
-     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/2010_Mark_van_Bommel.jpg_%28cropped%29.jpg/500px-2010_Mark_van_Bommel.jpg_%28cropped%29.jpg",
-     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/2010_Mark_van_Bommel.jpg_%28cropped%29.jpg/500px-2010_Mark_van_Bommel.jpg_%28cropped%29.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:2010_Mark_van_Bommel.jpg_(cropped).jpg",
-     "artist": "Original: TBWABusted Derivative work: Kochel86",
-     "license": "CC BY 2.0",
-     "license_url": "https://creativecommons.org/licenses/by/2.0"
-    }
-   }
-  },
-  {
-   "id": "fcc1ab3d42bb",
-   "title": "Ajax-spits Tolu blokkeerde auto vanwege transfer: 'Hoe weet jij dat?!'",
-   "source": "Voetbalprimeur",
-   "link": "https://www.voetbalprimeur.nl/nieuws/2166937/ajax-spits-tolu-blokkeerde-auto-van-genkse-ceo-voor-transfer-naar-wolves.html",
-   "published": "2026-12-06T23:02:00Z",
-   "clubs": [
-    "ajax"
-   ],
-   "player": null
-  },
-  {
-   "id": "f0bfd133d0f2",
-   "title": "Ünüvar ziet gehuurde concurrent kans krijgen bij Ajax 1: 'Ik doe het goed'",
-   "source": "Voetbalprimeur",
-   "link": "https://www.voetbalprimeur.nl/nieuws/2167138/emre-unuvar-over-kans-concurrent-diego-pugno-bij-ajax-1.html",
-   "published": "2026-12-06T22:59:00Z",
-   "clubs": [
-    "ajax"
-   ],
-   "player": null
-  },
-  {
-   "id": "14f5b0bf61f8",
-   "title": "Kenneth Perez trekt vernietigende conclusie over Feyenoord: 'Hopeloos elftal'",
-   "source": "FCUpdate",
-   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/kenneth-perez-trekt-vernietigende-conclusie-over-feyenoord-hopeloos-elftal",
-   "published": "2026-12-06T21:23:29Z",
-   "clubs": [
-    "feyenoord"
-   ],
-   "player": {
-    "name": "Kenneth Pérez",
-    "qid": "Q525400",
-    "photo": {
-     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Kenneth_Perez.jpg/500px-Kenneth_Perez.jpg",
-     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Kenneth_Perez.jpg/500px-Kenneth_Perez.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Kenneth_Perez.jpg",
-     "artist": "Paul Blank",
-     "license": "CC BY 2.5",
-     "license_url": "https://creativecommons.org/licenses/by/2.5"
-    }
-   }
-  },
-  {
-   "id": "664e2c790c87",
-   "title": "Van der Vaart waarschuwt Ajax: 'Dan maakt hij geen grote transfer'",
-   "source": "Voetbalprimeur",
-   "link": "https://www.voetbalprimeur.nl/nieuws/2167056/rafael-van-der-vaart-waarschuwt-ajax-voor-positiewissel-youri-baas.html",
-   "published": "2026-12-06T21:09:00Z",
-   "clubs": [
-    "ajax"
-   ],
-   "player": {
-    "name": "Rafael van der Vaart",
-    "qid": "Q163974",
-    "photo": {
-     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Rafael_van_der_Vaart_Holland_crop.jpg/500px-Rafael_van_der_Vaart_Holland_crop.jpg",
-     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Rafael_van_der_Vaart_Holland_crop.jpg/500px-Rafael_van_der_Vaart_Holland_crop.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Rafael_van_der_Vaart_Holland_crop.jpg",
-     "artist": "Tsutomu Takasu",
-     "license": "CC BY 2.0",
-     "license_url": "https://creativecommons.org/licenses/by/2.0"
-    }
-   }
-  },
-  {
-   "id": "b0f91129602a",
-   "title": "Perez haalt hard uit naar Míchel na beelden bij Ajax: 'Compleet crazy'",
-   "source": "Voetbalprimeur",
-   "link": "https://www.voetbalprimeur.nl/nieuws/2167085/perez-haalt-hard-uit-naar-michel-na-beelden-bij-ajax.html",
-   "published": "2026-12-06T20:27:11Z",
-   "clubs": [
-    "ajax"
-   ],
-   "player": {
-    "name": "Míchel",
-    "photo": {
-     "artist": "HulkMadridista",
-     "license": "CC BY-SA 3.0",
-     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-     "page": "https://commons.wikimedia.org/wiki/File:Michel09.jpg",
-     "src": "https://upload.wikimedia.org/wikipedia/commons/9/90/Michel09.jpg",
-     "src_small": "https://upload.wikimedia.org/wikipedia/commons/9/90/Michel09.jpg"
-    },
-    "qid": "Q558689"
-   }
-  },
-  {
-   "id": "1b16ddfaa633",
-   "title": "Zerrouki haalt hard uit na pijnlijke nederlaag FC Twente: 'Onacceptabel'",
-   "source": "FCUpdate",
-   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/zerrouki-haalt-hard-uit-na-pijnlijke-nederlaag-fc-twente-onacceptabel",
-   "published": "2026-12-06T17:22:53Z",
-   "clubs": [
-    "twente"
-   ],
-   "player": null
-  },
-  {
-   "id": "56d17e3f3255",
-   "title": "Uitgedund Fortuna hunkert naar winterstop: 'Lig 's nachts te puzzelen'",
-   "source": "VI",
-   "link": "https://www.vi.nl/nieuws/uitgedund-fortuna-sittard-hunkert-naar-winterstop-lig-s-nachts-te-puzzelen",
-   "published": "2026-12-06T12:02:00Z",
-   "clubs": [
-    "fortuna"
-   ],
-   "player": null
-  },
-  {
-   "id": "e921574d0c61",
-   "title": "Bosnische media hopen op vertrek van Ivan Perisic bij PSV",
-   "source": "FCUpdate",
-   "link": "https://www.fcupdate.nl/voetbalnieuws/2026/12/psv-ivan-perisic-transfer-as-roma-esmir-bajraktarevic",
-   "published": "2026-12-06T05:25:00Z",
-   "clubs": [
-    "psv"
-   ],
-   "player": {
-    "name": "Ivan Perišić",
-    "qid": "Q161054",
-    "photo": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Ivan_Perisic_Croatia_v_Portugal_2_July_2026-033.jpg/960px-Ivan_Perisic_Croatia_v_Portugal_2_July_2026-033.jpg",
-     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Ivan_Perisic_Croatia_v_Portugal_2_July_2026-033.jpg/500px-Ivan_Perisic_Croatia_v_Portugal_2_July_2026-033.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Ivan_Perisic_Croatia_v_Portugal_2_July_2026-033.jpg",
-     "artist": "Bryan Berlin",
-     "license": "CC BY-SA 4.0",
-     "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
-    }
-   }
   }
  ]
 }

@@ -978,6 +978,10 @@
   "checked": "2026-12-03T21:18:48+00:00",
   "player": null
  },
+ "fc volendam": {
+  "checked": "2027-01-01T20:00:20+00:00",
+  "player": null
+ },
  "fc|ajax,feyenoord": {
   "checked": "2026-11-23T19:23:34+00:00",
   "player": null
@@ -1210,6 +1214,10 @@
  },
  "grote|ajax": {
   "checked": "2026-11-25T11:17:40+00:00",
+  "player": null
+ },
+ "grote|feyenoord": {
+  "checked": "2027-01-01T20:00:26+00:00",
   "player": null
  },
  "gudelj|ajax": {
@@ -1527,6 +1535,21 @@
     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Deportivo_da_Coru%C3%B1a_-_CD_Castell%C3%B3n%2C_ida_da_final_da_Primeira_RFEF_2023-24_-_13_%28Jes%C3%BAs_de_Miguel%29.jpg/500px-Deportivo_da_Coru%C3%B1a_-_CD_Castell%C3%B3n%2C_ida_da_final_da_Primeira_RFEF_2023-24_-_13_%28Jes%C3%BAs_de_Miguel%29.jpg"
    },
    "qid": "Q116992476"
+  }
+ },
+ "joel zwarts": {
+  "checked": "2027-01-01T20:00:23+00:00",
+  "player": {
+   "name": "Joël Zwarts",
+   "photo": {
+    "artist": "Biso",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Jo%C3%ABl_Zwarts.jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Jo%C3%ABl_Zwarts.jpg/960px-Jo%C3%ABl_Zwarts.jpg",
+    "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Jo%C3%ABl_Zwarts.jpg/500px-Jo%C3%ABl_Zwarts.jpg"
+   },
+   "qid": "Q61653603"
   }
  },
  "johan cruijff": {
