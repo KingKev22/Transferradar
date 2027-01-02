@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T07:54:18Z",
+ "updated": "2027-01-02T15:28:33Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -107,6 +107,139 @@
   }
  ],
  "items": [
+  {
+   "id": "05701fa697d8",
+   "title": "ADO Den Haag neemt ook afscheid van Finn de Bruin",
+   "source": "VI",
+   "link": "https://www.vi.nl/nieuws/ado-den-haag-neemt-afscheid-van-finn-de-bruin",
+   "published": "2027-01-02T15:25:25Z",
+   "clubs": [
+    "ado"
+   ]
+  },
+  {
+   "id": "157c91967626",
+   "title": "TransferTalk | Tweede doelman AZ onderweg naar Duitsland, ‘Ajax wil Noa Lang huren’",
+   "source": "AD",
+   "link": "https://www.ad.nl/voetbal/transfertalk-tweede-doelman-az-onderweg-naar-duitsland-ajax-wil-noa-lang-huren~abfbf81f/",
+   "published": "2027-01-02T14:32:00Z",
+   "clubs": [
+    "ajax",
+    "az"
+   ]
+  },
+  {
+   "id": "4ba07eeb0079",
+   "title": "'Cambuur krijgt concurrentie voor smaakmaker Ferrah, die gaat vertrekken bij Pisa'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2176336/cambuur-target-ferrah-gaat-vertrekken-bij-pisa.html",
+   "published": "2027-01-02T14:18:01Z",
+   "clubs": [
+    "cambuur"
+   ]
+  },
+  {
+   "id": "127d1f30d648",
+   "title": "Romano heeft nieuws over uitgaande AZ-transfer: vertrek naar Hannover 96 dichtbij",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2176341/owusu-oduro-dicht-bij-vertrek-naar-hannover-96.html",
+   "published": "2027-01-02T13:59:49Z",
+   "clubs": [
+    "az"
+   ]
+  },
+  {
+   "id": "d7e02609ae60",
+   "title": "'AZ wijst Fenerbahçe-bod van twintig miljoen op Meerdink af, vraagprijs bekend'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2176342/az-wijst-fenerbahce-bod-van-twintig-miljoen-op-meerdink-af.html",
+   "published": "2027-01-02T13:51:15Z",
+   "clubs": [
+    "az"
+   ]
+  },
+  {
+   "id": "75cda1ea97ff",
+   "title": "ADO neemt na slechts vier duels vroegtijdig afscheid van Spaans international",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2176330/ado-neemt-vroegtijdig-afscheid-van-pozo.html",
+   "published": "2027-01-02T13:22:59Z",
+   "clubs": [
+    "ado"
+   ]
+  },
+  {
+   "id": "fe72fdd8a453",
+   "title": "'Weg naar Ajax lijkt vrij: Poku wil naar Amsterdam en nadert Besiktas-vertrek'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2176325/weg-naar-ajax-lijkt-open-te-liggen-poku-wil-naar-amsterdam.html",
+   "published": "2027-01-02T13:18:08Z",
+   "clubs": [
+    "ajax"
+   ]
+  },
+  {
+   "id": "c4a9e988a94c",
+   "title": "PSV zonder Jerdy Schouten naar trainingskamp, beoogde aanwinst De Bruyne meldt zich mogelijk later",
+   "source": "De Telegraaf",
+   "link": "https://www.telegraaf.nl/sport/voetbal/psv-zonder-jerdy-schouten-naar-trainingskamp-beoogde-aanwinst-de-bruyne-meldt-zich-mogelijk-later/166970359.html",
+   "published": "2027-01-02T12:27:46Z",
+   "clubs": [
+    "psv"
+   ]
+  },
+  {
+   "id": "e4c0cf87e38f",
+   "title": "FC Utrecht licht clausule en haalt El Arguioui terug",
+   "source": "ESPN",
+   "link": "https://www.espn.nl/voetbal/artikel/_/id/17693044/fc-utrecht-cambuur-el-arguoui",
+   "published": "2027-01-02T11:21:46Z",
+   "clubs": [
+    "utrecht"
+   ]
+  },
+  {
+   "id": "1d1bf6744cc6",
+   "title": "LIVE Transfermarkt | FC Utrecht haalt Rafik El Arguioui terug van SC Cambuur",
+   "source": "De Telegraaf",
+   "link": "https://www.telegraaf.nl/sport/voetbal/live-transfermarkt-fc-utrecht-haalt-rafik-el-arguioui-terug-van-sc-cambuur/166943151.html",
+   "published": "2027-01-02T11:16:05Z",
+   "clubs": [
+    "utrecht",
+    "cambuur"
+   ]
+  },
+  {
+   "id": "f70a9197d801",
+   "title": "FC Utrecht haalt smaakmaker van de Eredivisie naar De Galgenwaard",
+   "source": "FCUpdate",
+   "link": "https://www.fcupdate.nl/voetbalnieuws/2027/01/fc-utrecht-haalt-rafik-el-arguioui-terug-van-sc-cambuur",
+   "published": "2027-01-02T11:13:00Z",
+   "clubs": [
+    "utrecht"
+   ]
+  },
+  {
+   "id": "a2d359cf69b7",
+   "title": "Domper voor SC Cambuur: FC Utrecht haalt uitblinker El Arguioui terug",
+   "source": "VI",
+   "link": "https://www.vi.nl/nieuws/domper-voor-sc-cambuur-fc-utrecht-haalt-uitblinker-el-arguioui-terug",
+   "published": "2027-01-02T11:00:21Z",
+   "clubs": [
+    "utrecht",
+    "cambuur"
+   ]
+  },
+  {
+   "id": "d3dba7ca972f",
+   "title": "Mats Deijl kan Feyenoord na één jaar verlaten: binnenlandse transfer lonkt",
+   "source": "FCUpdate",
+   "link": "https://www.fcupdate.nl/voetbalnieuws/2027/01/mats-deijl-kan-feyenoord-na-een-jaar-verlaten-binnenlandse-transfer-lonkt",
+   "published": "2027-01-02T10:28:00Z",
+   "clubs": [
+    "feyenoord"
+   ]
+  },
   {
    "id": "d5d7e7e66265",
    "title": "Ten Hag wil toeslaan op transfermarkt met Twente: 'Zullen we niet nalaten'",
@@ -9138,205 +9271,6 @@
    "published": "2026-12-08T12:25:28Z",
    "clubs": [
     "twente"
-   ],
-   "player": null
-  },
-  {
-   "id": "e3e3acc429da",
-   "title": "NEC zonder Schreuder naar Armenië, ook broer Alfred keert terug naar Nederland",
-   "source": "Voetbalprimeur",
-   "link": "https://www.voetbalprimeur.nl/nieuws/2167693/dick-schreuder-vanwege-familieomstandigheden-niet-met-nec-naar-armenie.html",
-   "published": "2026-12-08T11:43:50Z",
-   "clubs": [
-    "nec"
-   ],
-   "player": null
-  },
-  {
-   "id": "89e833722385",
-   "title": "Dick Schreuder vanwege familie-omstandigheden niet met NEC mee naar Armenië, broer Alfred keert terug uit Turkije",
-   "source": "De Telegraaf",
-   "link": "https://www.telegraaf.nl/sport/voetbal/dick-schreuder-vanwege-familie-omstandigheden-niet-met-nec-mee-naar-armenie-broer-alfred-keert-terug-uit-turkije/165716282.html",
-   "published": "2026-12-08T11:30:20Z",
-   "clubs": [
-    "nec"
-   ],
-   "player": {
-    "name": "Dick Schreuder",
-    "qid": "Q2212041",
-    "photo": null
-   }
-  },
-  {
-   "id": "ce5e0736dc35",
-   "title": "TransferTalk | Declan Rice langer bij Arsenal, Cambuur-aanvoerder verlengt contract",
-   "source": "AD",
-   "link": "https://www.ad.nl/voetbal/transfertalk-declan-rice-langer-bij-arsenal-cambuur-aanvoerder-verlengt-contract~abfbf81f/",
-   "published": "2026-12-08T11:13:00Z",
-   "clubs": [
-    "cambuur"
-   ],
-   "player": {
-    "name": "Declan Rice",
-    "qid": "Q30007142",
-    "photo": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Declan_Rice_England_v_Ghana_23_June_2026-150_%28cropped%29.jpg/960px-Declan_Rice_England_v_Ghana_23_June_2026-150_%28cropped%29.jpg",
-     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Declan_Rice_England_v_Ghana_23_June_2026-150_%28cropped%29.jpg/500px-Declan_Rice_England_v_Ghana_23_June_2026-150_%28cropped%29.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Declan_Rice_England_v_Ghana_23_June_2026-150_(cropped).jpg",
-     "artist": "Bryan Berlin",
-     "license": "CC BY-SA 4.0",
-     "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
-    }
-   }
-  },
-  {
-   "id": "740dd1248112",
-   "title": "Cruijff reageert op transfergeruchten rond Ajax: 'Hebben niet met hen gesproken'",
-   "source": "Voetbalprimeur",
-   "link": "https://www.voetbalprimeur.nl/nieuws/2167635/cruijff-reageert-op-geruchten-over-bisiwu-en-baas-rond-ajax.html",
-   "published": "2026-12-08T09:22:53Z",
-   "clubs": [
-    "ajax"
-   ],
-   "player": {
-    "name": "Jesjua Angoy i Cruijff",
-    "photo": null,
-    "qid": "Q16727324"
-   }
-  },
-  {
-   "id": "a3380eced768",
-   "title": "Stewart baalt van één PSV-transfer: 'Zijn situatie is wel tegengevallen...'",
-   "source": "Voetbalprimeur",
-   "link": "https://www.voetbalprimeur.nl/nieuws/2167623/psv-directeur-stewart-baalt-van-situatie-van-sami-ouaissa.html",
-   "published": "2026-12-08T09:05:00Z",
-   "clubs": [
-    "psv"
-   ],
-   "player": null
-  },
-  {
-   "id": "8eea60c7af19",
-   "title": "Verbeek haalt uit na uitspraken Twente-uitblinker: 'Mag geen excuus zijn'",
-   "source": "Voetbalprimeur",
-   "link": "https://www.voetbalprimeur.nl/nieuws/2167613/verbeek-werpt-uitspraken-zerrouki-van-tafel.html",
-   "published": "2026-12-08T08:59:38Z",
-   "clubs": [
-    "twente"
-   ],
-   "player": {
-    "name": "Gertjan Verbeek",
-    "photo": {
-     "artist": "Садовников Дмитрий",
-     "license": "CC BY-SA 3.0",
-     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-     "page": "https://commons.wikimedia.org/wiki/File:Gertjan_Verbeek_2012.jpg",
-     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Gertjan_Verbeek_2012.jpg/500px-Gertjan_Verbeek_2012.jpg",
-     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Gertjan_Verbeek_2012.jpg/500px-Gertjan_Verbeek_2012.jpg"
-    },
-    "qid": "Q1094306"
-   }
-  },
-  {
-   "id": "062a6998e840",
-   "title": "'PSV favoriet om De Bruyne te contracteren, kans op winters vertrek enorm hoog'",
-   "source": "Voetbalprimeur",
-   "link": "https://www.voetbalprimeur.nl/nieuws/2167601/romano-psv-favoriet-voor-kevin-de-bruyne.html",
-   "published": "2026-12-08T08:18:07Z",
-   "clubs": [
-    "psv"
-   ],
-   "player": {
-    "name": "Kevin De Bruyne",
-    "photo": {
-     "artist": "Bryan Berlin",
-     "license": "CC BY-SA 4.0",
-     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-     "page": "https://commons.wikimedia.org/wiki/File:Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_(cropped).jpg",
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/960px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg",
-     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/500px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg"
-    },
-    "qid": "Q357984"
-   }
-  },
-  {
-   "id": "ffc15fd89584",
-   "title": "Cruijff spreekt zich uit over Ajax-huurling: 'We hopen hem hier te houden'",
-   "source": "Voetbalprimeur",
-   "link": "https://www.voetbalprimeur.nl/nieuws/2167605/cruijff-over-ter-stegen-en-zijn-toekomst-bij-ajax.html",
-   "published": "2026-12-08T08:13:38Z",
-   "clubs": [
-    "ajax"
-   ],
-   "player": {
-    "name": "Jesjua Angoy i Cruijff",
-    "photo": null,
-    "qid": "Q16727324"
-   }
-  },
-  {
-   "id": "c9f429536216",
-   "title": "PSV grijpt in na mislukte transfers en wijzigt werkwijze: 'Situaties voorkomen'",
-   "source": "Voetbalprimeur",
-   "link": "https://www.voetbalprimeur.nl/nieuws/2167593/stewart-wijzigt-beleid-psv-na-mislukte-transfers.html",
-   "published": "2026-12-08T07:34:12Z",
-   "clubs": [
-    "psv"
-   ],
-   "player": null
-  },
-  {
-   "id": "35af7e2c3a83",
-   "title": "PSV heeft beleid gewijzigd na vier uitgaande transfers die alsnog stukliepen na de medische keuring",
-   "source": "De Telegraaf",
-   "link": "https://www.telegraaf.nl/sport/voetbal/psv-heeft-beleid-gewijzigd-na-vier-uitgaande-transfers-die-alsnog-stukliepen-na-de-medische-keuring/165699126.html",
-   "published": "2026-12-08T06:44:00Z",
-   "clubs": [
-    "psv"
-   ],
-   "player": null
-  },
-  {
-   "id": "41ecee663d22",
-   "title": "Ajax hoeft volgens huurling niet te vrezen in België: 'Moeten hier overheen lopen'",
-   "source": "Voetbalprimeur",
-   "link": "https://www.voetbalprimeur.nl/nieuws/2167557/don-angelo-konadu-voorspelt-zege-ajax-op-stvv-in-conference-league.html",
-   "published": "2026-12-07T22:57:00Z",
-   "clubs": [
-    "ajax"
-   ],
-   "player": null
-  },
-  {
-   "id": "7e8a48cd3cd1",
-   "title": "Boulahrouz haalt snoeihard uit: 'Feyenoord-ploeggenoten slaan hem bewust over'",
-   "source": "Voetbalprimeur",
-   "link": "https://www.voetbalprimeur.nl/nieuws/2167543/boulahrouz-janssen-en-gullit-bekritiseren-spits-ferri-en-feyenoord-voorhoede.html",
-   "published": "2026-12-07T21:15:53Z",
-   "clubs": [
-    "feyenoord"
-   ],
-   "player": {
-    "name": "Khalid Boulahrouz",
-    "qid": "Q191848",
-    "photo": {
-     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Khalid_Boulahrouz.jpg/500px-Khalid_Boulahrouz.jpg",
-     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Khalid_Boulahrouz.jpg/500px-Khalid_Boulahrouz.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Khalid_Boulahrouz.jpg",
-     "artist": "Paul Blank",
-     "license": "CC BY 2.5",
-     "license_url": "https://creativecommons.org/licenses/by/2.5"
-    }
-   }
-  },
-  {
-   "id": "1c0d29e94ec4",
-   "title": "Tolu speelde rol bij vertrek Ajax-talent: 'Dat was ook al fijn om te horen'",
-   "source": "Voetbalprimeur",
-   "link": "https://www.voetbalprimeur.nl/nieuws/2167454/don-angelo-konadu-kreeg-transferadvies-van-ajax-spits-tolu-arokodare.html",
-   "published": "2026-12-07T19:59:00Z",
-   "clubs": [
-    "ajax"
    ],
    "player": null
   }
