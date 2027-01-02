@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T01:16:21Z",
+ "updated": "2027-01-02T07:54:18Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -152,6 +152,28 @@
    }
   },
   {
+   "id": "2938363c2bc2",
+   "title": "TransferTalk | Willem II laat huurling terugkeren naar Manchester United, Joël Zwarts onderweg naar Serie A",
+   "source": "AD",
+   "link": "https://www.ad.nl/voetbal/transfertalk-willem-ii-laat-huurling-terugkeren-naar-manchester-united-joel-zwarts-onderweg-naar-serie-a~abfbf81f/",
+   "published": "2027-01-01T20:09:00Z",
+   "clubs": [
+    "willem2"
+   ],
+   "player": {
+    "name": "Joël Zwarts",
+    "photo": {
+     "artist": "Biso",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Jo%C3%ABl_Zwarts.jpg",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Jo%C3%ABl_Zwarts.jpg/960px-Jo%C3%ABl_Zwarts.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Jo%C3%ABl_Zwarts.jpg/500px-Jo%C3%ABl_Zwarts.jpg"
+    },
+    "qid": "Q61653603"
+   }
+  },
+  {
    "id": "283bd5c100e5",
    "title": "'Ajax overweegt verhuurperiode af te breken, FC Volendam komt in beeld'",
    "source": "Voetbalprimeur",
@@ -161,6 +183,28 @@
     "ajax"
    ],
    "player": null
+  },
+  {
+   "id": "1aac37225187",
+   "title": "PSV bijt zich vast: Napoli ontvangt verhoogd bod op De Bruyne",
+   "source": "ESPN",
+   "link": "https://www.espn.nl/voetbal/artikel/_/id/17691231/psv-houdt-vast-en-doet-nieuw-bod-op-de-bruyne",
+   "published": "2027-01-01T19:10:38Z",
+   "clubs": [
+    "psv"
+   ],
+   "player": {
+    "name": "Kevin De Bruyne",
+    "photo": {
+     "artist": "Bryan Berlin",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_(cropped).jpg",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/960px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/500px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg"
+    },
+    "qid": "Q357984"
+   }
   },
   {
    "id": "5250db2ae6b9",
@@ -9291,28 +9335,6 @@
    "source": "Voetbalprimeur",
    "link": "https://www.voetbalprimeur.nl/nieuws/2167454/don-angelo-konadu-kreeg-transferadvies-van-ajax-spits-tolu-arokodare.html",
    "published": "2026-12-07T19:59:00Z",
-   "clubs": [
-    "ajax"
-   ],
-   "player": null
-  },
-  {
-   "id": "26accf148148",
-   "title": "'NAC wil meewerken aan vroegtijdig vertrek van voormalig Ajax-parel'",
-   "source": "Voetbalprimeur",
-   "link": "https://www.voetbalprimeur.nl/nieuws/2167483/gabriel-misehouy-lijkt-nac-breda-vroegtijdig-te-verlaten.html",
-   "published": "2026-12-07T17:53:00Z",
-   "clubs": [
-    "ajax"
-   ],
-   "player": null
-  },
-  {
-   "id": "e795b12ce76f",
-   "title": "NAC werkt mee aan versneld vertrek van voormalig Ajax-talent Misehouy",
-   "source": "VI",
-   "link": "https://www.vi.nl/nieuws/voormalig-ajax-talent-misehouy-ook-bij-nac-op-dood-spoor",
-   "published": "2026-12-07T17:37:00Z",
    "clubs": [
     "ajax"
    ],
