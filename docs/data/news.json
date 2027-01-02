@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T20:00:16Z",
+ "updated": "2027-01-02T01:16:21Z",
  "clubs": [
   {
    "slug": "ajax",
@@ -107,6 +107,50 @@
   }
  ],
  "items": [
+  {
+   "id": "d5d7e7e66265",
+   "title": "Ten Hag wil toeslaan op transfermarkt met Twente: 'Zullen we niet nalaten'",
+   "source": "Voetbalprimeur",
+   "link": "https://www.voetbalprimeur.nl/nieuws/2176046/erik-ten-hag-gaat-met-fc-twente-winterse-transfermarkt-op.html",
+   "published": "2027-01-01T20:33:00Z",
+   "clubs": [
+    "twente"
+   ],
+   "player": {
+    "name": "Erik ten Hag",
+    "photo": {
+     "artist": "Olga Shcherbytska",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D1%82%D0%B0%D1%8F_%D1%82%D1%80%D0%B5%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B0_%C2%AB%D0%90%D1%8F%D0%BA%D1%81%D0%B0%C2%BB_%D0%BF%D0%B5%D1%80%D0%B5%D0%B4_%D0%BC%D0%B0%D1%82%D1%87%D0%B5%D0%BC_%D1%81_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB._27_%D0%B0%D0%B2%D0%B3%D1%83%D1%81%D1%82%D0%B0_2018_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_900304_(Erik_ten_Hag).jpg",
+     "src": "https://upload.wikimedia.org/wikipedia/commons/f/fc/%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D1%82%D0%B0%D1%8F_%D1%82%D1%80%D0%B5%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B0_%C2%AB%D0%90%D1%8F%D0%BA%D1%81%D0%B0%C2%BB_%D0%BF%D0%B5%D1%80%D0%B5%D0%B4_%D0%BC%D0%B0%D1%82%D1%87%D0%B5%D0%BC_%D1%81_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB._27_%D0%B0%D0%B2%D0%B3%D1%83%D1%81%D1%82%D0%B0_2018_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_900304_%28Erik_ten_Hag%29.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/f/fc/%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D1%82%D0%B0%D1%8F_%D1%82%D1%80%D0%B5%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B0_%C2%AB%D0%90%D1%8F%D0%BA%D1%81%D0%B0%C2%BB_%D0%BF%D0%B5%D1%80%D0%B5%D0%B4_%D0%BC%D0%B0%D1%82%D1%87%D0%B5%D0%BC_%D1%81_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB._27_%D0%B0%D0%B2%D0%B3%D1%83%D1%81%D1%82%D0%B0_2018_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_900304_%28Erik_ten_Hag%29.jpg"
+    },
+    "qid": "Q2844569"
+   }
+  },
+  {
+   "id": "07311f0a4053",
+   "title": "TransferTalk | Willem II laat huurling terugkeren naar Manchester United, Joël Zwarts onderweg naar Parma",
+   "source": "AD",
+   "link": "https://www.ad.nl/voetbal/transfertalk-willem-ii-laat-huurling-terugkeren-naar-manchester-united-joel-zwarts-onderweg-naar-parma~abfbf81f/",
+   "published": "2027-01-01T20:09:00Z",
+   "clubs": [
+    "willem2"
+   ],
+   "player": {
+    "name": "Joël Zwarts",
+    "photo": {
+     "artist": "Biso",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Jo%C3%ABl_Zwarts.jpg",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Jo%C3%ABl_Zwarts.jpg/960px-Jo%C3%ABl_Zwarts.jpg",
+     "src_small": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Jo%C3%ABl_Zwarts.jpg/500px-Jo%C3%ABl_Zwarts.jpg"
+    },
+    "qid": "Q61653603"
+   }
+  },
   {
    "id": "283bd5c100e5",
    "title": "'Ajax overweegt verhuurperiode af te breken, FC Volendam komt in beeld'",
@@ -9271,28 +9315,6 @@
    "published": "2026-12-07T17:37:00Z",
    "clubs": [
     "ajax"
-   ],
-   "player": null
-  },
-  {
-   "id": "a8f387db4f97",
-   "title": "Feyenoord zonder Hadj Moussa naar Noorwegen, Zechiël keert terug",
-   "source": "Voetbalprimeur",
-   "link": "https://www.voetbalprimeur.nl/nieuws/2167452/feyenoord-mist-anis-hadj-moussa-tegen-viking.html",
-   "published": "2026-12-07T16:42:00Z",
-   "clubs": [
-    "feyenoord"
-   ],
-   "player": null
-  },
-  {
-   "id": "0c6359a7563a",
-   "title": "Transfervrije Paal duikt op bij PEC Zwolle en traint mee met beloften",
-   "source": "VI",
-   "link": "https://www.vi.nl/nieuws/transfervrije-paal-duikt-op-bij-pec-zwolle-en-traint-mee-met-beloften",
-   "published": "2026-12-07T15:29:29Z",
-   "clubs": [
-    "pec"
    ],
    "player": null
   }
